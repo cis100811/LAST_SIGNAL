@@ -1,0 +1,962 @@
+{
+ "desk_pc": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "desk_pc_off": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "desk_pc_err": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "desk_papers": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "desk_radio": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "desk": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "chair_up": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "chair_down": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "locker": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "locker_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "filing": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "shelf": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "shelf_b": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "shelf_empty": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "crate": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "crate_stack": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "drum_blue": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "drum_red": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "drum_yellow": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "sofa": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "table": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "table_small": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "vending": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "cooler": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "plant": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "trash": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "bed": {
+  "foot": [
+   1,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "bed_messy": {
+  "foot": [
+   1,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "bed_body": {
+  "foot": [
+   1,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "iv_stand": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "wheelchair": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "med_cabinet": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "op_table": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "curtain": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "server0": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "server1": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "server2": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "console": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "console_off": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "console_wide": {
+  "foot": [
+   3,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "console_red": {
+  "foot": [
+   3,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "terminal": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "terminal_off": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "terminal_red": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "lab_table0": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "lab_table1": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "tank": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "tank_broken": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "obs_chair": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "speaker": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "generator": {
+  "foot": [
+   3,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "generator_on": {
+  "foot": [
+   3,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "fuel_tank": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "valve_red": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "valve_blue": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "pump": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "pump_on": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "panel_wall": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "panel_wall_on": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "pipes_h": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "cable0": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "cable1": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "cable2": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "door_metal": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_metal_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_office": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_office_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_lab": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_lab_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_med": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_med_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_security": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_security_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_heavy": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "door_heavy_open": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "elevator": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "elevator_open": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "pod": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "pod_broken": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "core": {
+  "foot": [
+   3,
+   2
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "corpse0": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "corpse1": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "corpse2": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "bodybag": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "radio_floor": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_key": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_fuse": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_fuel": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_battery": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_medicine": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_document": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_card": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_drive": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_coil": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_flashlight": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_tools": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "sign_exit": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "poster0": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "poster1": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "poster2": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "clock": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "vent": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "extinguisher": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "emergency_light": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "window_obs": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "board": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "cctv": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "blood_writing": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "trap": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "item_trap": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "item_valve": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "ysort"
+ },
+ "sluice": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "sluice_open": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "below"
+ },
+ "drain_pump": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "drain_pump_on": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "lever_bank": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "lever_bank_on": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": true,
+  "layer": "ysort"
+ },
+ "stairs_down": {
+  "foot": [
+   2,
+   2
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "outlet": {
+  "foot": [
+   1,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ },
+ "nest": {
+  "foot": [
+   2,
+   1
+  ],
+  "solid": false,
+  "layer": "below"
+ }
+}

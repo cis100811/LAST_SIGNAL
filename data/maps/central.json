@@ -1,0 +1,11645 @@
+{
+"id": "central",
+"name": "중앙 구역 · 지하 1층",
+"w": 52,
+"h": 36,
+"legend": {
+"a": "w_office",
+"b": "f_carpet",
+"c": "f_wood",
+"d": "f_carpet_red",
+"e": "f_concrete",
+"f": "w_concrete",
+"g": "f_lab",
+"h": "w_metal",
+"i": "f_concrete_dark",
+"j": "f_metal"
+},
+"terrain": [
+"                                                    ",
+"  aaaaaaaaaaaa   aaaaaaaaaaaaaa   aaaaaaaaaaaaaa    ",
+" aaaaaaaaaaaaaa aaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaa   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+" abbbbbbbbbbbba acccccccccccccca adddddddddddddda   ",
+"  aaaaaaeaaaaa   aaaaaaeaaaaaaa   aaaaaaeaaaaaaa    ",
+" fffffffeffffffffffffffeffffffffffffffffeffffffffff ",
+"ffffffffeffffffffffffffeffffffffffffffffefffffffffff",
+"feeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeef",
+"feeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeef",
+"feeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeef",
+"feeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeef",
+" fffffffefffffffffffffggggfffffffffffffffefffffffff ",
+" fhhhhhhehhhhhffffffffggggffffffffhhhhhhhehhhhhhfff ",
+" hhhhhhhehhhhhh ffffffggggffffff hhhhhhhhehhhhhhh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+" hiiiiiiiiiiiih fggggggggggggggf hjjjjjjjjjjjjjjh   ",
+"  hhhhhhhhhhhh   ffffffffffffff   hhhhhhhhhhhhhh    ",
+"  hhhhhhhhhhhh   ffffffffffffff   hhhhhhhhhhhhhh    ",
+"                                                    "
+],
+"objects": [
+{
+"spr": "desk_radio",
+"x": 19,
+"y": 24
+},
+{
+"spr": "chair_down",
+"x": 20,
+"y": 23,
+"solid": false
+},
+{
+"spr": "plant",
+"x": 17,
+"y": 23
+},
+{
+"spr": "plant",
+"x": 30,
+"y": 23
+},
+{
+"spr": "sofa",
+"x": 26,
+"y": 30
+},
+{
+"spr": "table_small",
+"x": 28,
+"y": 29
+},
+{
+"spr": "trash",
+"x": 17,
+"y": 32
+},
+{
+"spr": "sign_exit",
+"x": 21,
+"y": 21
+},
+{
+"spr": "board",
+"x": 27,
+"y": 21
+},
+{
+"spr": "clock",
+"x": 18,
+"y": 21
+},
+{
+"spr": "terminal_off",
+"x": 29,
+"y": 25
+},
+{
+"spr": "emergency_light",
+"x": 12,
+"y": 14
+},
+{
+"spr": "emergency_light",
+"x": 36,
+"y": 14
+},
+{
+"spr": "extinguisher",
+"x": 20,
+"y": 14
+},
+{
+"spr": "vent",
+"x": 28,
+"y": 14
+},
+{
+"spr": "poster1",
+"x": 44,
+"y": 14
+},
+{
+"spr": "cctv",
+"x": 26,
+"y": 14
+},
+{
+"spr": "locker",
+"x": 2,
+"y": 16
+},
+{
+"spr": "drum_red",
+"x": 50,
+"y": 19
+},
+{
+"spr": "crate",
+"x": 50,
+"y": 16
+},
+{
+"spr": "blood_writing",
+"x": 1,
+"y": 14
+},
+{
+"spr": "sign_exit",
+"x": 31,
+"y": 14
+},
+{
+"spr": "sign_exit",
+"x": 16,
+"y": 14
+},
+{
+"spr": "console_wide",
+"x": 3,
+"y": 4
+},
+{
+"spr": "desk_pc_err",
+"x": 9,
+"y": 6
+},
+{
+"spr": "chair_up",
+"x": 10,
+"y": 7,
+"solid": false
+},
+{
+"spr": "desk_papers",
+"x": 3,
+"y": 9
+},
+{
+"spr": "chair_up",
+"x": 4,
+"y": 10,
+"solid": false
+},
+{
+"spr": "filing",
+"x": 12,
+"y": 3
+},
+{
+"spr": "filing",
+"x": 13,
+"y": 3
+},
+{
+"spr": "locker",
+"x": 2,
+"y": 12
+},
+{
+"spr": "cctv",
+"x": 7,
+"y": 1
+},
+{
+"spr": "poster0",
+"x": 10,
+"y": 1
+},
+{
+"spr": "sofa",
+"x": 22,
+"y": 9
+},
+{
+"spr": "table",
+"x": 22,
+"y": 7
+},
+{
+"spr": "vending",
+"x": 28,
+"y": 3
+},
+{
+"spr": "cooler",
+"x": 30,
+"y": 3
+},
+{
+"spr": "plant",
+"x": 17,
+"y": 12
+},
+{
+"spr": "table_small",
+"x": 26,
+"y": 11
+},
+{
+"spr": "chair_down",
+"x": 27,
+"y": 10,
+"solid": false
+},
+{
+"spr": "filing",
+"x": 25,
+"y": 3
+},
+{
+"spr": "poster2",
+"x": 22,
+"y": 1
+},
+{
+"spr": "clock",
+"x": 26,
+"y": 1
+},
+{
+"spr": "desk_pc",
+"x": 35,
+"y": 5
+},
+{
+"spr": "desk_pc_off",
+"x": 39,
+"y": 5
+},
+{
+"spr": "desk_papers",
+"x": 43,
+"y": 5
+},
+{
+"spr": "chair_up",
+"x": 36,
+"y": 6,
+"solid": false
+},
+{
+"spr": "chair_up",
+"x": 40,
+"y": 6,
+"solid": false
+},
+{
+"spr": "chair_up",
+"x": 44,
+"y": 6,
+"solid": false
+},
+{
+"spr": "shelf",
+"x": 35,
+"y": 9
+},
+{
+"spr": "shelf_b",
+"x": 38,
+"y": 9
+},
+{
+"spr": "filing",
+"x": 46,
+"y": 9
+},
+{
+"spr": "filing",
+"x": 47,
+"y": 9
+},
+{
+"spr": "board",
+"x": 41,
+"y": 1
+},
+{
+"spr": "poster1",
+"x": 37,
+"y": 1
+},
+{
+"spr": "clock",
+"x": 45,
+"y": 1
+},
+{
+"spr": "shelf",
+"x": 2,
+"y": 24
+},
+{
+"spr": "shelf_b",
+"x": 5,
+"y": 24
+},
+{
+"spr": "shelf_empty",
+"x": 10,
+"y": 24
+},
+{
+"spr": "crate_stack",
+"x": 2,
+"y": 30
+},
+{
+"spr": "crate",
+"x": 3,
+"y": 31
+},
+{
+"spr": "crate",
+"x": 12,
+"y": 31
+},
+{
+"spr": "drum_yellow",
+"x": 13,
+"y": 28
+},
+{
+"spr": "drum_blue",
+"x": 12,
+"y": 28
+},
+{
+"spr": "fuel_tank",
+"x": 7,
+"y": 31
+},
+{
+"spr": "pipes_h",
+"x": 4,
+"y": 21
+},
+{
+"spr": "pipes_h",
+"x": 5,
+"y": 21
+},
+{
+"spr": "pipes_h",
+"x": 6,
+"y": 21
+},
+{
+"spr": "cable1",
+"x": 9,
+"y": 29
+},
+{
+"spr": "crate_stack",
+"x": 34,
+"y": 31
+},
+{
+"spr": "crate",
+"x": 35,
+"y": 32
+},
+{
+"spr": "drum_blue",
+"x": 47,
+"y": 31
+},
+{
+"spr": "shelf_empty",
+"x": 43,
+"y": 31
+},
+{
+"spr": "emergency_light",
+"x": 43,
+"y": 21
+},
+{
+"spr": "cable0",
+"x": 38,
+"y": 26
+},
+{
+"spr": "cable2",
+"x": 39,
+"y": 26
+},
+{
+"spr": "speaker",
+"x": 39,
+"y": 21
+},
+{
+"spr": "cctv",
+"x": 46,
+"y": 21
+}
+],
+"decals": [
+{
+"spr": "blood1",
+"x": 23,
+"y": 27,
+"dx": -6
+},
+{
+"spr": "blood_trail",
+"x": 21,
+"y": 28,
+"dx": 8
+},
+{
+"spr": "papers1",
+"x": 25,
+"y": 25
+},
+{
+"spr": "papers0",
+"x": 19,
+"y": 30
+},
+{
+"spr": "footprints",
+"x": 24,
+"y": 29
+},
+{
+"spr": "hazard",
+"x": 31,
+"y": 16
+},
+{
+"spr": "blood0",
+"x": 3,
+"y": 18
+},
+{
+"spr": "crack",
+"x": 17,
+"y": 18
+},
+{
+"spr": "papers2",
+"x": 34,
+"y": 19
+},
+{
+"spr": "puddle0",
+"x": 44,
+"y": 18
+},
+{
+"spr": "papers0",
+"x": 7,
+"y": 10
+},
+{
+"spr": "papers1",
+"x": 24,
+"y": 6
+},
+{
+"spr": "papers2",
+"x": 41,
+"y": 8
+},
+{
+"spr": "blood2",
+"x": 44,
+"y": 11
+},
+{
+"spr": "puddle1",
+"x": 6,
+"y": 27
+},
+{
+"spr": "hazard",
+"x": 35,
+"y": 24
+},
+{
+"spr": "blood3",
+"x": 44,
+"y": 28
+},
+{
+"spr": "hazard",
+"x": 37,
+"y": 24
+},
+{
+"spr": "footprints",
+"x": 42,
+"y": 26
+},
+{
+"spr": "papers2",
+"x": 45,
+"y": 26
+},
+{
+"spr": "crack",
+"x": 41,
+"y": 30
+},
+{
+"spr": "puddle1",
+"x": 38,
+"y": 30
+}
+],
+"events": [
+{
+"id": "noise_hunter",
+"x": 28,
+"y": 16,
+"name": "noise_hunter",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "noise_c"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.06,
+"monster": {
+"sight": 8,
+"speed": 1.5,
+"chase_speed": 2.3,
+"idle": "wander",
+"lose_time": 200,
+"despawn": true,
+"recall": "noise_c",
+"delay": 40,
+"track": 300
+}
+}
+]
+},
+{
+"id": "intro",
+"x": 0,
+"y": 0,
+"name": "intro",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": false
+},
+{
+"op": "fade_in",
+"frames": 90
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "…통제실?",
+"voice": "p_wakeup"
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "차가운 타일 바닥. 꺼진 형광등. 안내 데스크와 소파. …로비다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "로비…? 난 격납실에 있었는데.",
+"voice": "i_lobby"
+},
+{
+"op": "text",
+"who": "",
+"text": "차단 패널. 손끝에서 튀던 불꽃. 무전기에서 흘러나오던 내 목소리. 그다음은— 아무것도 없다."
+},
+{
+"op": "text",
+"who": "",
+"text": "손을 내려다본다. 화상 자국 하나 없다."
+},
+{
+"op": "text",
+"who": "",
+"text": "벽시계가 08:16을 가리키고 있다. 여섯 시간이 지났다. 사람 소리는 하나도 들리지 않는다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "다들 대피한 건가. …여기서 나가야 해.",
+"voice": "p_leave"
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "sw",
+"name": "intro_done",
+"value": true
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제1장",
+"title": "통제팀의 마지막 호출",
+"sub": "중앙 구역 · 지하 1층"
+}
+},
+{
+"op": "controls"
+}
+],
+"cond": {
+"nsw": "intro_done"
+}
+}
+]
+},
+{
+"id": "c5_card",
+"x": 0,
+"y": 0,
+"name": "c5_card",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "코일을 가져왔어. 그런데 직원실 메모대로라면… 승강기 배선 표식은 07이 다 벗겨 버렸어. 색만 남았다고."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "07은 작업할 때마다 통제실에 무전으로 보고했어. 통제층 녹음 장치에 남아 있을 거야."
+},
+{
+"op": "notify",
+"text": "복도 북쪽 비상 계단 → 통제층",
+"icon": null
+},
+{
+"op": "sw",
+"name": "c5_card",
+"value": true
+}
+],
+"cond": {
+"item": "relay_coil",
+"nsw": "c5_card"
+}
+}
+]
+},
+{
+"id": "c6_card",
+"x": 0,
+"y": 0,
+"name": "c6_card",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제6장",
+"title": "B-3 승강 회로",
+"sub": "중앙 구역 · 승강기실",
+"recap": [
+"07은 승강기 배선의 노랑과 파랑을 바꿔 물렸다. 도면은 틀렸다.",
+"03시 12분, 로비에서 문을 두드리던 '나'에게 아무도 대답하지 않았다."
+]
+}
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "코일을 끼우고, 07이 바꿔 놓은 대로 배선을 맞추면 B-3로 내려갈 수 있어."
+},
+{
+"op": "sw",
+"name": "c6_card",
+"value": true
+}
+],
+"cond": {
+"sw": "ctrl_done",
+"nsw": "c6_card"
+}
+}
+]
+},
+{
+"id": "door_ctrl",
+"x": 31,
+"y": 15,
+"name": "door_ctrl",
+"pages": [
+{
+"img": "props/door_security",
+"trigger": "action",
+"priority": "same",
+"hint": "통제층 비상 계단",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "c5_card"
+},
+"then": [
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "if",
+"cond": {
+"nsw": "ctrl_entered"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "정비 열쇠로 비상 계단 문을 연다."
+}
+],
+"else": []
+},
+{
+"op": "transfer",
+"map": "ctrl",
+"x": 4,
+"y": 21,
+"fade": "black",
+"se": "door_open",
+"dir": "up"
+}
+],
+"else": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "«통제층 비상 계단 — 관계자 외 출입 금지». 잠겨 있다."
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "flashlight",
+"x": 19,
+"y": 24,
+"name": "flashlight",
+"pages": [
+{
+"img": "props/item_flashlight",
+"trigger": "action",
+"priority": "same",
+"through": true,
+"offset_y": 18,
+"hint": "손전등",
+"cmds": [
+{
+"op": "se",
+"name": "item",
+"vol": 1.0
+},
+{
+"op": "give",
+"item": "flashlight",
+"n": 1,
+"notify": false
+},
+{
+"op": "flashlight",
+"give": true,
+"on": true
+},
+{
+"op": "se",
+"name": "flashlight",
+"vol": 1.0
+},
+{
+"op": "notify",
+"text": "손전등 획득 — F 키로 켜고 끈다",
+"icon": "flashlight"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "정비용 손전등이다. 아직 배터리가 남아 있다."
+},
+{
+"op": "objective",
+"id": "c1_light"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "memo",
+"x": 20,
+"y": 24,
+"name": "memo",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "lobby_memo"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "발전기… 승강기실 정비 출입문 쪽이군."
+},
+{
+"op": "objective",
+"id": "c1_light"
+}
+],
+"hint": "안내 메모"
+}
+]
+},
+{
+"id": "radio",
+"x": 23,
+"y": 26,
+"name": "radio",
+"pages": [
+{
+"img": "props/radio_floor",
+"glow": "props/radio_floor_glow",
+"trigger": "action",
+"priority": "below",
+"hint": "무전기",
+"cmds": [
+{
+"op": "se",
+"name": "static",
+"vol": 0.8
+},
+{
+"op": "pic",
+"id": "cg",
+"img": "pictures/cg_radio",
+"fade": 30,
+"center": true,
+"wait": true,
+"opacity": 255
+},
+{
+"op": "text",
+"who": "",
+"text": "바닥에 무전기가 떨어져 있다. 잡음 사이로 숫자 하나가 반복된다. …07. …07."
+},
+{
+"op": "pic_hide",
+"id": "cg",
+"fade": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "내 무전기다. 호출 번호 07. …격납실에서 쓰던 건데, 왜 로비 바닥에 있지?"
+},
+{
+"op": "give",
+"item": "radio",
+"n": 1,
+"notify": true
+},
+{
+"op": "objective",
+"id": "c1_radio"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "통제실, 들립니까? …응답하세요."
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "…지지직……"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "foresee",
+"text": "…방금 그 소리. 복도 쪽에서 뭔가 떨어졌어.",
+"frames": 660,
+"show": true,
+"short": "복도 쪽에서 무언가 떨어진다",
+"then": [
+{
+"op": "se",
+"name": "debris",
+"vol": 0.9
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 18,
+"wait": false
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…방금 그 소리. 복도 쪽에서 뭔가 떨어졌어."
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…잠깐. 이건 방금 무전에서 나온 말이야. 한 글자도 안 틀리고."
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 화면: «수신 08:16:31 · 발신 08:16:42». 수신이 11초 먼저다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "무전기가 11초 뒤의 내 목소리를 먼저 받고 있어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…그럼 무전이 들리면, 11초 안에 그 일이 일어난다는 거야. 미리 피할 수 있어."
+},
+{
+"op": "notify",
+"text": "선행 신호: 무전기는 11초 뒤의 내 목소리를 먼저 받는다 · 우측 상단에 남은 시간 표시",
+"icon": "radio"
+},
+{
+"op": "sw",
+"name": "lead_learned",
+"value": true
+}
+]
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "무전기 화면에 초가 줄어들고 있어. …뭐지?"
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "lobby_terminal",
+"x": 29,
+"y": 25,
+"name": "lobby_terminal",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "안내 단말기. 전원이 꺼져 있다."
+}
+],
+"hint": "안내 단말기"
+},
+{
+"cond": {
+"sw": "power_on"
+},
+"trigger": "action",
+"priority": "below",
+"hint": "안내 단말기",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "«시설 안내 — 중앙: 지하 1층 / 발전: 동측 정비 통로 / 연구동: 동쪽 끝 / 의료동: 서쪽 연결 통로 / B-3: 공개 도면에 없음»"
+}
+]
+}
+]
+},
+{
+"id": "lobby_board",
+"x": 27,
+"y": 22,
+"name": "lobby_board",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "게시판. 야간 근무표가 붙어 있다. «정비: 07 — B-3 원격 폐쇄 점검». 내 번호다."
+}
+],
+"hint": "게시판"
+}
+]
+},
+{
+"id": "hall_locker",
+"x": 13,
+"y": 16,
+"name": "hall_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "hall_locker2",
+"x": 33,
+"y": 16,
+"name": "hall_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "hall_writing",
+"x": 1,
+"y": 15,
+"name": "hall_writing",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "벽에 손가락으로 쓴 숫자. «11». 그 옆에 다섯 줄씩 묶은 표식이 끝없이 이어진다."
+}
+],
+"hint": "벽의 글씨"
+}
+]
+},
+{
+"id": "door_sec",
+"x": 8,
+"y": 15,
+"name": "door_sec",
+"pages": [
+{
+"img": "props/door_office",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_office_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_lng",
+"x": 23,
+"y": 15,
+"name": "door_lng",
+"pages": [
+{
+"img": "props/door_office",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_office_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_adm",
+"x": 40,
+"y": 15,
+"name": "door_adm",
+"pages": [
+{
+"img": "props/door_office",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_office_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_sto",
+"x": 8,
+"y": 22,
+"name": "door_sto",
+"pages": [
+{
+"img": "props/door_metal",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_metal_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_elv",
+"x": 41,
+"y": 22,
+"name": "door_elv",
+"pages": [
+{
+"img": "props/door_security",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_security_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "exit",
+"x": 32,
+"y": 15,
+"name": "exit",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"hint": "지상 출입문",
+"cmds": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "두꺼운 방화문. 잠금 표시등이 붉게 깜빡인다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "열리지 않는다. 전력이 들어오지 않고 있어."
+},
+{
+"op": "if",
+"cond": {
+"noitem": "radio"
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "통제실에 연락해야 해. …무전기. 깨어난 자리 근처에 떨어뜨렸나?"
+}
+],
+"else": []
+},
+{
+"op": "if",
+"cond": {
+"nsw": "c1_radio_call",
+"item": "radio"
+},
+"then": [
+{
+"op": "objective",
+"id": "c1_exit"
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "알 수 없는 무전",
+"face": "unknown",
+"text": "듣고 있다면…",
+"style": "danger",
+"voice": "last_listen"
+},
+{
+"op": "text",
+"who": "알 수 없는 무전",
+"face": "unknown",
+"text": "전력을… 비상 발전기를…",
+"style": "danger",
+"voice": "last_power"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…이 목소리. 격납실에서 무전기로 들었던 그거야."
+},
+{
+"op": "text",
+"who": "알 수 없는 무전",
+"face": "unknown",
+"text": "그리고 절대로…",
+"style": "danger",
+"voice": "last_never"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "…무전은 거기서 끊겼다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "내 목소리야. 그런데 나는 이 말을 한 기억이 없어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…일단 시키는 대로 하자. 출구가 잠긴 건 주전원이 나가서야. 비상 발전기를 돌리면 열릴 거야."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "발전 구역은 승강기실 정비 출입문 너머. 열쇠와 퓨즈, 연료가 필요해."
+},
+{
+"op": "sw",
+"name": "c1_radio_call",
+"value": true
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제2장",
+"title": "비상 회선 복구",
+"sub": "중앙 구역",
+"recap": [
+"나는 B-3 격납실에서 감전됐다. 그런데 여섯 시간 뒤 로비에서 깨어났다.",
+"무전기에서 내 목소리가 들린다. 내가 말하기 11초 전에."
+]
+}
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"sw": "core_decided"
+},
+"img": "props/door_heavy_open",
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "출구가 열려 있다."
+}
+]
+}
+]
+},
+{
+"id": "door_med",
+"x": 15,
+"y": 15,
+"name": "door_med",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"hint": "의료동 연결 통로",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"item": "medical_card"
+},
+"then": [
+{
+"op": "se",
+"name": "card_ok",
+"vol": 1.0
+},
+{
+"op": "transfer",
+"map": "medical",
+"x": 3,
+"y": 4,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+],
+"else": [
+{
+"op": "se",
+"name": "card_ng",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "카드 판독기. «의료동 — 승인된 출입 카드 필요»"
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "door_res",
+"x": 49,
+"y": 15,
+"name": "door_res",
+"pages": [
+{
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"hint": "연구동 통로",
+"cmds": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "연구동으로 가는 자동문. 전원이 끊겨 움직이지 않는다."
+}
+]
+},
+{
+"cond": {
+"sw": "power_on"
+},
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"hint": "연구동 통로",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "objective",
+"id": "c3_enter"
+},
+{
+"op": "transfer",
+"map": "research",
+"x": 14,
+"y": 19,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+]
+}
+]
+},
+{
+"id": "rcv_intro",
+"x": 45,
+"y": 18,
+"name": "rcv_intro",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "rcv_intro_on"
+},
+"sheet": "receiver",
+"priority": "same",
+"through": true,
+"dir": "left",
+"move": {
+"type": "fixed",
+"speed": 1.0
+},
+"jitter": 0.1
+},
+{
+"cond": {
+"sw": "rcv_intro_gone"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "first_sight_6_16",
+"x": 6,
+"y": 16,
+"name": "first_sight_6_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_7_16",
+"x": 7,
+"y": 16,
+"name": "first_sight_7_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_8_16",
+"x": 8,
+"y": 16,
+"name": "first_sight_8_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_9_16",
+"x": 9,
+"y": 16,
+"name": "first_sight_9_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_10_16",
+"x": 10,
+"y": 16,
+"name": "first_sight_10_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_11_16",
+"x": 11,
+"y": 16,
+"name": "first_sight_11_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_6_17",
+"x": 6,
+"y": 17,
+"name": "first_sight_6_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_7_17",
+"x": 7,
+"y": 17,
+"name": "first_sight_7_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_8_17",
+"x": 8,
+"y": 17,
+"name": "first_sight_8_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_9_17",
+"x": 9,
+"y": 17,
+"name": "first_sight_9_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_10_17",
+"x": 10,
+"y": 17,
+"name": "first_sight_10_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_11_17",
+"x": 11,
+"y": 17,
+"name": "first_sight_11_17",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_6_18",
+"x": 6,
+"y": 18,
+"name": "first_sight_6_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_7_18",
+"x": 7,
+"y": 18,
+"name": "first_sight_7_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_8_18",
+"x": 8,
+"y": 18,
+"name": "first_sight_8_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_9_18",
+"x": 9,
+"y": 18,
+"name": "first_sight_9_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_10_18",
+"x": 10,
+"y": 18,
+"name": "first_sight_10_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_11_18",
+"x": 11,
+"y": 18,
+"name": "first_sight_11_18",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_6_19",
+"x": 6,
+"y": 19,
+"name": "first_sight_6_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_7_19",
+"x": 7,
+"y": 19,
+"name": "first_sight_7_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_8_19",
+"x": 8,
+"y": 19,
+"name": "first_sight_8_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_9_19",
+"x": 9,
+"y": 19,
+"name": "first_sight_9_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_10_19",
+"x": 10,
+"y": 19,
+"name": "first_sight_10_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "first_sight_11_19",
+"x": 11,
+"y": 19,
+"name": "first_sight_11_19",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_first_sight_done",
+"value": true
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.7
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…방금, 발소리?"
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_on",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "rcv_intro",
+"frames": 70
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 비상등 아래에 누군가 서 있다. 키가 너무 크다. 목이 비정상적으로 길다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그리고 머리가 있어야 할 자리에는… 아무것도 없다. 꺼진 텔레비전 같은 잡음만 지지직거리며 끓고 있다."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_left",
+"wait:50"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "monster_breath",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "잡음 속에서 붉은 점 하나가 떠올라 이쪽을 향한다. 긴 목이 천천히 기울어진다. 마치 주파수를 맞추는 것처럼."
+},
+{
+"op": "move",
+"target": "rcv_intro",
+"route": [
+"turn_right",
+"right",
+"right",
+"right",
+"through",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "sw",
+"name": "rcv_intro_gone",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 50
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…작업복을 입고 있었어. 우리 팀 거야. 정비팀은 나 혼자일 텐데."
+},
+{
+"op": "text",
+"who": "",
+"text": "심장이 빠르게 뛴다. 무언가가 이 층에 있다."
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+16
+],
+"frames": 20
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_breath",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "…등 뒤에서, 지지직거리는 소리가 난다. 아주 가까이에서."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "……"
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "catch_scene"
+},
+{
+"op": "se",
+"name": "rewind",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 70,
+"power": 1.8,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+60,
+0,
+0
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 70
+},
+{
+"op": "fade_out",
+"frames": 10
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ambient",
+"color": [
+30,
+32,
+42
+],
+"frames": 1
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 1,
+"wait": false
+},
+{
+"op": "title_card",
+"text": "11초 전",
+"sub": "되감기"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "……!! 하아, 하아…"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "나… 방금 죽었어. 목이, 그 손이… 분명히 느꼈어."
+},
+{
+"op": "text",
+"who": "",
+"text": "손목의 무전기가 지지직거린다. 내 목소리다. 아까보다 훨씬 다급하다."
+},
+{
+"op": "sw",
+"name": "ambush_armed",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"sw": "got_key",
+"nsw": "central_first_sight_done"
+}
+}
+]
+},
+{
+"id": "ambush_run",
+"x": 0,
+"y": 0,
+"name": "ambush_run",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "ambush_armed",
+"nsw": "ambush_done"
+},
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "foresee",
+"text": "…그게 환풍구에서 내려와. 뛰지 말고 사물함에 숨어. 문 앞에 서면 숨 참아. 숨소리를 들어.",
+"frames": 660,
+"show": true,
+"short": "환풍구에서 내려온다 · 사물함에 숨어 · 문 앞에선 숨 참기",
+"then": [
+{
+"op": "se",
+"name": "metal",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 4,
+"frames": 20,
+"wait": false
+},
+{
+"op": "sw",
+"name": "ambush_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 2
+},
+{
+"op": "se",
+"name": "signal_lock",
+"vol": 1.0
+},
+{
+"op": "chase",
+"on": true,
+"event": "ambusher"
+}
+]
+},
+{
+"op": "notify",
+"text": "문 앞에 서면 Shift: 숨 참기",
+"icon": null
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "ambusher",
+"x": 28,
+"y": 16,
+"name": "ambusher",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "ambush_on",
+"nsw": "ambush_done"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.06,
+"monster": {
+"sight": 8,
+"speed": 1.5,
+"chase_speed": 2.3,
+"idle": "wander",
+"lose_time": 200,
+"despawn": true,
+"delay": 40,
+"track": 240,
+"on_gone": "ambush_done"
+}
+}
+]
+},
+{
+"id": "stalker",
+"x": 44,
+"y": 18,
+"name": "stalker",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": [
+"power_on",
+"chase_power_done"
+],
+"nsw": "research_entered"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.05,
+"monster": {
+"sight": 5,
+"speed": 1.4,
+"chase_speed": 2.5,
+"idle": "route",
+"lose_time": 300,
+"route": [
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:60",
+"turn_up",
+"wait:40",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:80",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:50",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:60"
+]
+}
+}
+]
+},
+{
+"id": "sec_locker",
+"x": 3,
+"y": 12,
+"name": "sec_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cctv_console",
+"x": 4,
+"y": 4,
+"name": "cctv_console",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "glitch",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "감시 화면 대부분은 잡음뿐이다. 마지막 화면 하나에 «B-3 / 격납» 표시가 남아 있다."
+},
+{
+"op": "glitch",
+"frames": 16,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "화면 속 복도 끝에 누군가 서 있다. 이쪽을 보고 있다. …카메라를 보고 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "저 작업복… 우리 팀 거야."
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "화면이 꺼졌다."
+}
+],
+"hint": "감시 화면"
+}
+]
+},
+{
+"id": "sec_key",
+"x": 9,
+"y": 6,
+"name": "sec_key",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "책상 서랍",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "책상 서랍이 반쯤 열려 있다. 열쇠고리 하나가 걸려 있다. «정비 출입 · 승강기실»"
+},
+{
+"op": "if",
+"cond": {
+"noitem": "radio"
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "정비 열쇠… 그보다 연락부터 해야 해. 무전기가 깨어난 자리 근처에 있을 거야."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "정비 열쇠. 나가는 길이 막혔다면 필요하겠지. …먼저 출입문부터 확인하자."
+}
+]
+}
+]
+},
+{
+"cond": {
+"sw": "c1_radio_call"
+},
+"trigger": "action",
+"priority": "below",
+"hint": "책상 서랍",
+"cmds": [
+{
+"op": "se",
+"name": "drop",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "책상 서랍이 반쯤 열려 있다. 열쇠고리 하나가 걸려 있다."
+},
+{
+"op": "give",
+"item": "security_key",
+"n": 1,
+"notify": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "정비 출입 열쇠. 승강기실 정비 출입문에 맞을 거야."
+},
+{
+"op": "objective",
+"id": "c2_key"
+},
+{
+"op": "sw",
+"name": "got_key",
+"value": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "빈 서랍이다."
+}
+]
+}
+]
+},
+{
+"id": "sec_shift",
+"x": 3,
+"y": 9,
+"name": "sec_shift",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "security_shift"
+}
+],
+"hint": "출입 기록"
+}
+]
+},
+{
+"id": "sec_battery",
+"x": 12,
+"y": 11,
+"name": "sec_battery",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "save_lounge",
+"x": 19,
+"y": 4,
+"name": "save_lounge",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "lounge_note",
+"x": 25,
+"y": 3,
+"name": "lounge_note",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "lounge_diary"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 질문에 묻기도 전에 대답한다고?"
+}
+],
+"hint": "냉장고 메모"
+}
+]
+},
+{
+"id": "lng_trap",
+"x": 26,
+"y": 11,
+"name": "lng_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "탁자 위에 낯선 장치가 놓여 있다. 무전기 스피커에 콘덴서가 엮여 있다."
+},
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "lng_bat",
+"x": 17,
+"y": 6,
+"name": "lng_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "vending",
+"x": 28,
+"y": 3,
+"name": "vending",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "자판기 불빛만 살아 있다. 동전 투입구에 누군가 숫자를 긁어 놓았다. «07»"
+}
+],
+"hint": "자판기"
+}
+]
+},
+{
+"id": "lounge_enter",
+"x": 23,
+"y": 12,
+"name": "lounge_enter",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "central_lounge_enter_done",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "휴게실. 이곳만은 이상하게 조용하다. 비상 통신기의 초록 불빛이 깜빡인다."
+},
+{
+"op": "notify",
+"text": "비상 통신기에서 진행을 기록할 수 있다",
+"icon": "radio"
+}
+],
+"cond": {
+"nsw": "central_lounge_enter_done"
+}
+}
+]
+},
+{
+"id": "calendar",
+"x": 45,
+"y": 2,
+"name": "calendar",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "admin_code"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "통제팀의 마지막 정상 기록 시각이라… 시설 시계 기준이겠지."
+}
+],
+"hint": "달력"
+}
+]
+},
+{
+"id": "safe",
+"x": 47,
+"y": 9,
+"name": "safe",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "소형 금고 (선택)",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "서류함 맨 아래 칸에 작은 금고가 붙어 있다. 네 자리 번호 잠금."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "꼭 열어야 하는 건 아니야. 번호를 알게 되면 그때 와도 돼."
+},
+{
+"op": "puzzle",
+"kind": "keypad",
+"args": {
+"code": "0209",
+"title": "소형 금고 (선택 · 진행에 필요 없음)",
+"strike_var": "strike_safe",
+"strike_if": "ambush_done",
+"hint": "네 자리 번호. 달력 뒤 쪽지: '정상'이었던 마지막 출입 기록의 시각.",
+"fail_text": "번호가 맞지 않는다. '정상'이었던 마지막 기록… 보안실 출입 기록을 다시 떠올린다."
+},
+"branches": {
+"ok": [
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "금고가 열렸다."
+},
+{
+"op": "doc",
+"id": "safe_note"
+},
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…11초 전에 녹음되어 있었다고?"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"fail": [
+{
+"op": "se",
+"name": "alarm",
+"vol": 0.6
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "경보음이 복도까지 울려 퍼진다. 복도 쪽 환풍구에서 철판이 휘는 소리가 났다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…소리를 너무 냈어. 그게 온다."
+},
+{
+"op": "sw",
+"name": "noise_c",
+"value": true
+},
+{
+"op": "wait",
+"frames": 2
+},
+{
+"op": "chase",
+"on": true,
+"event": "noise_hunter"
+},
+{
+"op": "notify",
+"text": "그것이 소리를 듣고 온다 · 숨거나 달린다",
+"icon": null
+}
+],
+"cancel": []
+}
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "비어 있는 금고."
+}
+]
+}
+]
+},
+{
+"id": "adm_pc",
+"x": 35,
+"y": 5,
+"name": "adm_pc",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "화면에 메일 하나가 열려 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "«수신: 통제팀 / 제목: 07번 무전 녹취 — 같은 문장이 두 번 녹음됨. 첫 번째가 11초 먼저.»"
+}
+],
+"hint": "컴퓨터"
+}
+]
+},
+{
+"id": "panel_storage",
+"x": 11,
+"y": 22,
+"name": "panel_storage",
+"pages": [
+{
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"hint": "비상 배전반",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "창고 비상 배전반. 덮개 안쪽에 정비 진입로 도면이 붙어 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "«승강기실 정비 출입문 → 발전 구역. 시동: 압력 배출 → 부하 배분 → 퓨즈·연료 투입 → 열쇠로 시동»"
+},
+{
+"op": "doc",
+"id": "generator_manual"
+}
+]
+}
+]
+},
+{
+"id": "fuse",
+"x": 6,
+"y": 26,
+"name": "fuse",
+"pages": [
+{
+"img": "props/item_fuse",
+"trigger": "action",
+"priority": "below",
+"hint": "퓨즈",
+"cmds": [
+{
+"op": "give",
+"item": "fuse",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"item": "fuel_can"
+},
+"then": [
+{
+"op": "objective",
+"id": "c2_supplies"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "퓨즈와 연료. 이제 발전 구역으로."
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "fuel",
+"x": 9,
+"y": 30,
+"name": "fuel",
+"pages": [
+{
+"img": "props/item_fuel",
+"trigger": "action",
+"priority": "below",
+"hint": "연료통",
+"cmds": [
+{
+"op": "give",
+"item": "fuel_can",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"item": "fuse"
+},
+"then": [
+{
+"op": "objective",
+"id": "c2_supplies"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "퓨즈와 연료. 이제 발전 구역으로."
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "toolbox",
+"x": 13,
+"y": 25,
+"name": "toolbox",
+"pages": [
+{
+"img": "props/item_tools",
+"trigger": "action",
+"priority": "below",
+"hint": "공구함",
+"cmds": [
+{
+"op": "give",
+"item": "toolbox",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "내 공구함이다. 손잡이에 이름이 새겨져 있어. …내가 여기 둔 기억이 없는데."
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "sto_locker",
+"x": 9,
+"y": 24,
+"name": "sto_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "elevator",
+"x": 35,
+"y": 22,
+"name": "elevator",
+"pages": [
+{
+"img": "props/elevator",
+"offset_x": 16,
+"trigger": "action",
+"priority": "same",
+"hint": "지하 승강기",
+"cmds": [
+{
+"op": "se",
+"name": "device_ng",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "지하 승강기. 공개 도면에는 B-2까지만 표시되어 있지만, 호출 버튼 옆에 B-3 단추가 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "회로 패널의 표시등이 꺼져 있다. 릴레이가 빠져 있는 것 같다."
+}
+]
+},
+{
+"cond": {
+"sw": "lift_online"
+},
+"img": "props/elevator_open",
+"offset_x": 16,
+"trigger": "action",
+"priority": "same",
+"hint": "지하 승강기 · 탑승",
+"cmds": [
+{
+"op": "se",
+"name": "ding",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "승강기가 도착했다. 문 너머로 차가운 공기가 올라온다."
+},
+{
+"op": "choice",
+"options": [
+"B-3로 내려간다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "se",
+"name": "elevator",
+"vol": 1.0
+},
+{
+"op": "fade_out",
+"frames": 40
+},
+{
+"op": "objective",
+"id": "c5_ride"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "if",
+"cond": {
+"sw": "drain_done"
+},
+"then": [
+{
+"op": "transfer",
+"map": "basement",
+"x": 6,
+"y": 7,
+"fade": "black",
+"se": null,
+"dir": "down"
+}
+],
+"else": [
+{
+"op": "transfer",
+"map": "drain",
+"x": 6,
+"y": 6,
+"fade": "black",
+"se": null,
+"dir": "down"
+}
+]
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "lift_panel",
+"x": 38,
+"y": 22,
+"name": "lift_panel",
+"pages": [
+{
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"hint": "승강기 회로 패널",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"item": "relay_coil"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "빈 릴레이 소켓에 코일을 끼운다."
+},
+{
+"op": "take",
+"item": "relay_coil",
+"n": 1
+},
+{
+"op": "se",
+"name": "metal",
+"vol": 1.0
+},
+{
+"op": "sw",
+"name": "relay_installed",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"sw": "ctrl_report"
+},
+"then": [
+{
+"op": "puzzle",
+"kind": "wiring",
+"args": {
+"wires": [
+[
+"빨강",
+[
+200,
+60,
+50
+]
+],
+[
+"노랑",
+[
+220,
+200,
+80
+]
+],
+[
+"파랑",
+[
+80,
+150,
+220
+]
+],
+[
+"검정",
+[
+58,
+58,
+64
+]
+]
+],
+"terms": [
+[
+"coil",
+"릴레이 코일 구동"
+],
+[
+"motor",
+"승강 모터"
+],
+[
+"guard",
+"냉각 보호 감지"
+],
+[
+"earth",
+"비상 접지"
+]
+],
+"answer": {
+"빨강": "coil",
+"파랑": "motor",
+"노랑": "guard",
+"검정": "earth"
+},
+"title": "지하 승강기 회로 패널 · 표식 없음",
+"strike_var": "strike_lift",
+"hint": "표식 피복이 벗겨져 색만 남았다. 패널 도면: 노랑=승강 모터, 파랑=냉각 보호 감지. 07이 손대기 전의 도면이다.",
+"fail_text": "검전 실패. 단락 흔적이 남았다."
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "lift_online",
+"value": true
+},
+{
+"op": "objective",
+"id": "c5_wire"
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.5
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "ding",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "승강기 쪽에서 «딩» 소리. 문이 열려 있다."
+},
+{
+"op": "notify",
+"text": "승강기가 도착했다 · 승강기 앞에서 Z",
+"icon": null
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "냉각, 릴레이, 승강, 접지. 회로가 안정됐다. B-3로 내려갈 수 있어."
+}
+],
+"fail": [
+{
+"op": "se",
+"name": "alarm",
+"vol": 0.6
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "경보음이 복도까지 울려 퍼진다. 복도 쪽 환풍구에서 철판이 휘는 소리가 났다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…소리를 너무 냈어. 그게 온다."
+},
+{
+"op": "sw",
+"name": "noise_c",
+"value": true
+},
+{
+"op": "wait",
+"frames": 2
+},
+{
+"op": "chase",
+"on": true,
+"event": "noise_hunter"
+},
+{
+"op": "notify",
+"text": "그것이 소리를 듣고 온다 · 숨거나 달린다",
+"icon": null
+}
+],
+"cancel": []
+}
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "출력선 네 가닥. 표식 피복이 전부 벗겨져 색만 남았다. 빨강, 노랑, 파랑, 검정."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "도면대로 꽂았다간 회로가 탈 거야. 07이 뭘 바꿨는지부터 알아야 해."
+}
+]
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "지하 승강기 회로 패널. 릴레이 소켓이 비어 있다."
+},
+{
+"op": "if",
+"cond": {
+"sw": "c3_done"
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "릴레이 코일… 의료동에 분리 보관했다고 했지."
+}
+],
+"else": []
+}
+]
+}
+]
+},
+{
+"cond": {
+"sw": "relay_installed"
+},
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"hint": "승강기 회로 패널",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "ctrl_report"
+},
+"then": [
+{
+"op": "puzzle",
+"kind": "wiring",
+"args": {
+"wires": [
+[
+"빨강",
+[
+200,
+60,
+50
+]
+],
+[
+"노랑",
+[
+220,
+200,
+80
+]
+],
+[
+"파랑",
+[
+80,
+150,
+220
+]
+],
+[
+"검정",
+[
+58,
+58,
+64
+]
+]
+],
+"terms": [
+[
+"coil",
+"릴레이 코일 구동"
+],
+[
+"motor",
+"승강 모터"
+],
+[
+"guard",
+"냉각 보호 감지"
+],
+[
+"earth",
+"비상 접지"
+]
+],
+"answer": {
+"빨강": "coil",
+"파랑": "motor",
+"노랑": "guard",
+"검정": "earth"
+},
+"title": "지하 승강기 회로 패널 · 표식 없음",
+"strike_var": "strike_lift",
+"hint": "표식 피복이 벗겨져 색만 남았다. 패널 도면: 노랑=승강 모터, 파랑=냉각 보호 감지. 07이 손대기 전의 도면이다.",
+"fail_text": "검전 실패. 단락 흔적이 남았다."
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "lift_online",
+"value": true
+},
+{
+"op": "objective",
+"id": "c5_wire"
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.5
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "ding",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "승강기 쪽에서 «딩» 소리. 문이 열려 있다."
+},
+{
+"op": "notify",
+"text": "승강기가 도착했다 · 승강기 앞에서 Z",
+"icon": null
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "회로가 안정됐다. B-3로 내려갈 수 있어."
+}
+],
+"fail": [
+{
+"op": "se",
+"name": "alarm",
+"vol": 0.6
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "경보음이 복도까지 울려 퍼진다. 복도 쪽 환풍구에서 철판이 휘는 소리가 났다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…소리를 너무 냈어. 그게 온다."
+},
+{
+"op": "sw",
+"name": "noise_c",
+"value": true
+},
+{
+"op": "wait",
+"frames": 2
+},
+{
+"op": "chase",
+"on": true,
+"event": "noise_hunter"
+},
+{
+"op": "notify",
+"text": "그것이 소리를 듣고 온다 · 숨거나 달린다",
+"icon": null
+}
+],
+"cancel": []
+}
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "표식 없는 출력선 네 가닥. 색만 남았다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "07의 작업 보고를 먼저 찾아야 해. 통제층 녹음 장치에."
+}
+]
+}
+]
+},
+{
+"cond": {
+"sw": "lift_online"
+},
+"img": "props/panel_wall_on",
+"glow": "props/panel_wall_on_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "네 회로 모두 정상."
+}
+]
+}
+]
+},
+{
+"id": "maint_door",
+"x": 45,
+"y": 22,
+"name": "maint_door",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"hint": "정비 출입문",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"item": "security_key"
+},
+"then": [
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "정비 열쇠로 기계식 잠금을 돌린다."
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "if",
+"cond": {
+"not": {
+"item": [
+"fuse",
+"fuel_can"
+]
+}
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "발전기를 돌리려면 퓨즈와 연료가 있어야 해. 창고부터 들르자."
+}
+],
+"else": []
+},
+{
+"op": "transfer",
+"map": "power",
+"x": 4,
+"y": 5,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+],
+"else": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "정비 출입문. 정전으로 기계식 잠금이 걸렸다. 열쇠가 필요하다."
+}
+]
+}
+]
+}
+]
+},
+{
+"id": "elv_locker",
+"x": 47,
+"y": 24,
+"name": "elv_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "elv_g_lead",
+"x": 36,
+"y": 23,
+"name": "elv_g_lead",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "elv_echo_on",
+"nsw": "elv_echo_off"
+},
+"sheet": "ghost_controller",
+"priority": "same",
+"through": true,
+"trigger": "none",
+"dir": "down",
+"jitter": 0.15,
+"opacity": 170,
+"move": {
+"type": "fixed",
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "elv_g_07",
+"x": 35,
+"y": 23,
+"name": "elv_g_07",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "elv_echo_on",
+"nsw": "elv_echo_off"
+},
+"sheet": "ghost_hero",
+"priority": "same",
+"through": true,
+"trigger": "none",
+"dir": "down",
+"jitter": 0.15,
+"opacity": 150,
+"move": {
+"type": "fixed",
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "elv_note",
+"x": 44,
+"y": 28,
+"name": "elv_note",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "핏자국이 승강기 앞에서 시작해 로비 쪽으로 이어진다. 누군가를 업거나 끌고 간 흔적이다."
+},
+{
+"op": "text",
+"who": "",
+"text": "그을린 작업복 천 조각이 문틀에 걸려 있다. 주황색 반사띠."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…우리 팀 작업복이야. 누가 다친 사람을 데리고 지하에서 올라왔어."
+},
+{
+"op": "if",
+"cond": {
+"nsw": "elv_echo_seen"
+},
+"then": [
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:29 · 승강기실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "elv_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "camera",
+"x": 38,
+"y": 24,
+"target": null,
+"frames": 40
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "공칠! 정신 차려. 거의 다 왔어.",
+"style": "future",
+"voice": "e1_lead1",
+"face": "controller_worried"
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "통제실… 들립니까….",
+"style": "future",
+"voice": "e1_07_1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "그래, 들려. 다 들려. 이제 무전기 내려놔.",
+"style": "future",
+"voice": "e1_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "elv_g_lead",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "elv_g_07",
+"route": [
+"wait:8",
+"right",
+"right",
+"right",
+"right",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "대답하지 마. 내 목소리에….",
+"style": "future",
+"voice": "e1_07_2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "말하지 마. 숨만 쉬어. 의료동까지만 가면 돼.",
+"style": "future",
+"voice": "e1_lead3",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "elv_g_lead",
+"route": [
+"up",
+"opacity:110",
+"up",
+"opacity:50",
+"up",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "elv_g_07",
+"route": [
+"right",
+"up",
+"opacity:100",
+"up",
+"opacity:40",
+"up",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "elv_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "elv_echo_seen",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…02시 29분. 저 사람이 07을… 나를 부축해서 지하에서 올라왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "이 시설의 수신기들이 그날 밤의 신호를 아직 붙잡고 있어. 그게 지금 내 눈앞에서 다시 재생된 거야."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"else": []
+}
+],
+"hint": "핏자국"
+}
+]
+}
+],
+"lights": [
+{
+"x": 19,
+"y": 24,
+"r": 70,
+"color": [
+200,
+70,
+60
+],
+"flicker": 0.4,
+"nsw": "power_on"
+},
+{
+"x": 24,
+"y": 27,
+"r": 150,
+"color": [
+255,
+222,
+170
+],
+"flicker": 0.05,
+"sw": "power_on"
+},
+{
+"x": 24,
+"y": 31,
+"r": 120,
+"color": [
+255,
+222,
+170
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 6,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 6,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0,
+"sw": "power_on"
+},
+{
+"x": 14,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 14,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0,
+"sw": "power_on"
+},
+{
+"x": 22,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 22,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0,
+"sw": "power_on"
+},
+{
+"x": 30,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 30,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0.08,
+"sw": "power_on"
+},
+{
+"x": 38,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 38,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0,
+"sw": "power_on"
+},
+{
+"x": 46,
+"y": 16,
+"r": 54,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.15,
+"nsw": "power_on"
+},
+{
+"x": 46,
+"y": 17,
+"r": 140,
+"color": [
+235,
+230,
+215
+],
+"flicker": 0,
+"sw": "power_on"
+},
+{
+"x": 5,
+"y": 4,
+"r": 80,
+"color": [
+90,
+150,
+140
+],
+"flicker": 0.3
+},
+{
+"x": 7,
+"y": 8,
+"r": 150,
+"color": [
+240,
+230,
+210
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 23,
+"y": 7,
+"r": 150,
+"color": [
+255,
+196,
+130
+],
+"flicker": 0.02
+},
+{
+"x": 28,
+"y": 4,
+"r": 50,
+"color": [
+120,
+140,
+200
+],
+"flicker": 0.0
+},
+{
+"x": 41,
+"y": 7,
+"r": 140,
+"color": [
+240,
+230,
+210
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 36,
+"y": 5,
+"r": 50,
+"color": [
+90,
+150,
+140
+],
+"flicker": 0.0
+},
+{
+"x": 7,
+"y": 27,
+"r": 60,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.5,
+"nsw": "power_on"
+},
+{
+"x": 7,
+"y": 27,
+"r": 150,
+"color": [
+230,
+230,
+220
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 36,
+"y": 24,
+"r": 70,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.3,
+"nsw": "power_on"
+},
+{
+"x": 40,
+"y": 27,
+"r": 150,
+"color": [
+220,
+230,
+240
+],
+"flicker": 0.0,
+"sw": "power_on"
+}
+],
+"regions": [
+{
+"name": "보안실",
+"rect": [
+2,
+3,
+12,
+10
+]
+},
+{
+"name": "휴게실",
+"rect": [
+17,
+3,
+14,
+10
+],
+"bgm": "safe"
+},
+{
+"name": "관리실",
+"rect": [
+34,
+3,
+14,
+10
+]
+},
+{
+"name": "중앙 복도",
+"rect": [
+1,
+16,
+50,
+4
+]
+},
+{
+"name": "창고",
+"rect": [
+2,
+23,
+12,
+10
+]
+},
+{
+"name": "로비",
+"rect": [
+17,
+23,
+14,
+10
+]
+},
+{
+"name": "승강기실",
+"rect": [
+34,
+23,
+14,
+10
+]
+}
+],
+"block": [],
+"ambient": [
+30,
+32,
+42
+],
+"bgm": "facility",
+"bgs": "tone_central",
+"bgs_vol": 0.8,
+"ambient_by_sw": [
+[
+"power_on",
+[
+92,
+92,
+104
+]
+]
+]
+}

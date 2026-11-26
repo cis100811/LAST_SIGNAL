@@ -1,0 +1,217 @@
+{
+ "f_concrete": {
+  "kind": "floor",
+  "img": "terrain/f_concrete",
+  "variants": 6,
+  "weights": [
+   8,
+   8,
+   1,
+   0.6,
+   3,
+   0.25
+  ]
+ },
+ "f_concrete_dark": {
+  "kind": "floor",
+  "img": "terrain/f_concrete_dark",
+  "variants": 5,
+  "weights": [
+   6,
+   1,
+   1,
+   3,
+   6
+  ]
+ },
+ "f_lab": {
+  "kind": "floor",
+  "img": "terrain/f_lab",
+  "variants": 4
+ },
+ "f_lab_dark": {
+  "kind": "floor",
+  "img": "terrain/f_lab_dark",
+  "variants": 4
+ },
+ "f_med": {
+  "kind": "floor",
+  "img": "terrain/f_med",
+  "variants": 4
+ },
+ "f_checker": {
+  "kind": "floor",
+  "img": "terrain/f_checker",
+  "variants": 3
+ },
+ "f_grate": {
+  "kind": "floor",
+  "img": "terrain/f_grate",
+  "variants": 3
+ },
+ "f_carpet": {
+  "kind": "floor",
+  "img": "terrain/f_carpet",
+  "variants": 3
+ },
+ "f_carpet_red": {
+  "kind": "floor",
+  "img": "terrain/f_carpet_red",
+  "variants": 3
+ },
+ "f_tunnel": {
+  "kind": "floor",
+  "img": "terrain/f_tunnel",
+  "variants": 6,
+  "weights": [
+   5,
+   5,
+   2,
+   2,
+   1,
+   5
+  ]
+ },
+ "f_metal": {
+  "kind": "floor",
+  "img": "terrain/f_metal",
+  "variants": 2
+ },
+ "f_wood": {
+  "kind": "floor",
+  "img": "terrain/f_wood",
+  "variants": 3
+ },
+ "f_core": {
+  "kind": "floor",
+  "img": "terrain/f_core",
+  "variants": 2
+ },
+ "f_outdoor": {
+  "kind": "floor",
+  "img": "terrain/f_outdoor",
+  "variants": 4
+ },
+ "w_concrete": {
+  "kind": "wall",
+  "face": "terrain/w_concrete_face",
+  "top": [
+   26,
+   27,
+   30
+  ],
+  "rim": [
+   75,
+   78,
+   84
+  ]
+ },
+ "w_office": {
+  "kind": "wall",
+  "face": "terrain/w_office_face",
+  "top": [
+   28,
+   27,
+   26
+  ],
+  "rim": [
+   85,
+   83,
+   76
+  ]
+ },
+ "w_lab": {
+  "kind": "wall",
+  "face": "terrain/w_lab_face",
+  "top": [
+   29,
+   32,
+   34
+  ],
+  "rim": [
+   106,
+   114,
+   118
+  ]
+ },
+ "w_med": {
+  "kind": "wall",
+  "face": "terrain/w_med_face",
+  "top": [
+   27,
+   32,
+   30
+  ],
+  "rim": [
+   109,
+   125,
+   118
+  ]
+ },
+ "w_metal": {
+  "kind": "wall",
+  "face": "terrain/w_metal_face",
+  "top": [
+   22,
+   23,
+   26
+  ],
+  "rim": [
+   74,
+   78,
+   82
+  ]
+ },
+ "w_block": {
+  "kind": "wall",
+  "face": "terrain/w_block_face",
+  "top": [
+   21,
+   20,
+   19
+  ],
+  "rim": [
+   69,
+   67,
+   62
+  ]
+ },
+ "w_core": {
+  "kind": "wall",
+  "face": "terrain/w_core_face",
+  "top": [
+   15,
+   16,
+   19
+  ],
+  "rim": [
+   58,
+   63,
+   72
+  ]
+ },
+ "void": {
+  "kind": "wall",
+  "face": null,
+  "top": [
+   6,
+   6,
+   8
+  ],
+  "rim": [
+   6,
+   6,
+   8
+  ]
+ },
+ "f_water": {
+  "kind": "floor",
+  "img": "terrain/f_water",
+  "variants": 4
+ },
+ "f_drain": {
+  "kind": "floor",
+  "img": "terrain/f_drain",
+  "variants": 4
+ }
+}

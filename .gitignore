@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+saves/
+*.log
+legacy/
+release/
+tools/rclone_dl/
+tools/audio/_voice_tmp/

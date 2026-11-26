@@ -1,0 +1,2580 @@
+{
+"id": "research",
+"name": "연구동",
+"w": 46,
+"h": 32,
+"legend": {
+"a": "w_lab",
+"b": "w_metal",
+"c": "f_lab",
+"d": "f_metal",
+"e": "f_lab_dark",
+"f": "f_checker",
+"g": "f_med",
+"h": "f_carpet",
+"i": "w_med",
+"j": "w_office"
+},
+"terrain": [
+"                                              ",
+"  aaaaaaaaaa        bbbbbbbbbb    aaaaaaaaaa  ",
+" aaaaaaaaaaaa      bbbbbbbbbbbb  aaaaaaaaaaaa ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+" acccccccccca      bddddddddddb  aeeeeeeeeeea ",
+"  aaaacaaaaa        bbbbcbbbbb    aaaacaaaaa  ",
+"  aaaacaaaaaaaaaaaaaaaaacaaaaaaaaaaaaacaaaaa  ",
+" aaaaacaaaaaaaaaaaaaaaaacaaaaaaaaaaaaacaaaaaa ",
+" acccccccccccccccccccccccccccccccccccccccccca ",
+" acccccccccccccccccccccccccccccccccccccccccca ",
+" acccccccccccccccccccccccccccccccccccccccccca ",
+"  aaaacaaaaaaaaaffffaaaaaaaagaaaaaaaaaahaaaa  ",
+"  aaaacaaaaaaaaaffffaaaaaiiigiiiaaajjjjhjjjj  ",
+" aaaaacaaaaaaaaaffffaaa iiiigiiii jjjjjhjjjjj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+" aeeeeeeeeeeaaffffffffa igggggggi jhhhhhhhhhj ",
+"  aaaaaaaaaa affffffffa  iiiiiii   jjjjjjjjj  ",
+"  aaaaaaaaaa affffffffa  iiiiiii   jjjjjjjjj  ",
+"              aaaaaaaa                        ",
+"              aaaaaaaa                        ",
+"                                              "
+],
+"objects": [
+{
+"spr": "plant",
+"x": 14,
+"y": 25
+},
+{
+"spr": "plant",
+"x": 21,
+"y": 19
+},
+{
+"spr": "sofa",
+"x": 15,
+"y": 27
+},
+{
+"spr": "table_small",
+"x": 19,
+"y": 27
+},
+{
+"spr": "board",
+"x": 20,
+"y": 17
+},
+{
+"spr": "sign_exit",
+"x": 15,
+"y": 17
+},
+{
+"spr": "emergency_light",
+"x": 10,
+"y": 11
+},
+{
+"spr": "poster0",
+"x": 15,
+"y": 11
+},
+{
+"spr": "vent",
+"x": 18,
+"y": 12
+},
+{
+"spr": "poster2",
+"x": 31,
+"y": 11
+},
+{
+"spr": "cctv",
+"x": 20,
+"y": 11
+},
+{
+"spr": "extinguisher",
+"x": 33,
+"y": 11
+},
+{
+"spr": "cooler",
+"x": 43,
+"y": 13
+},
+{
+"spr": "lab_table0",
+"x": 2,
+"y": 4
+},
+{
+"spr": "lab_table1",
+"x": 6,
+"y": 4
+},
+{
+"spr": "lab_table0",
+"x": 2,
+"y": 8
+},
+{
+"spr": "shelf",
+"x": 9,
+"y": 8
+},
+{
+"spr": "filing",
+"x": 11,
+"y": 3
+},
+{
+"spr": "tank",
+"x": 10,
+"y": 4
+},
+{
+"spr": "window_obs",
+"x": 4,
+"y": 1
+},
+{
+"spr": "server2",
+"x": 20,
+"y": 3
+},
+{
+"spr": "server1",
+"x": 22,
+"y": 3
+},
+{
+"spr": "server0",
+"x": 24,
+"y": 3
+},
+{
+"spr": "server2",
+"x": 26,
+"y": 3
+},
+{
+"spr": "server1",
+"x": 28,
+"y": 3
+},
+{
+"spr": "server1",
+"x": 20,
+"y": 8
+},
+{
+"spr": "server2",
+"x": 21,
+"y": 8
+},
+{
+"spr": "console",
+"x": 26,
+"y": 8
+},
+{
+"spr": "cable0",
+"x": 23,
+"y": 6
+},
+{
+"spr": "cable1",
+"x": 26,
+"y": 5
+},
+{
+"spr": "console_wide",
+"x": 35,
+"y": 3
+},
+{
+"spr": "desk_papers",
+"x": 40,
+"y": 6
+},
+{
+"spr": "chair_up",
+"x": 41,
+"y": 7,
+"solid": false
+},
+{
+"spr": "server0",
+"x": 43,
+"y": 3
+},
+{
+"spr": "filing",
+"x": 34,
+"y": 8
+},
+{
+"spr": "cable2",
+"x": 37,
+"y": 7
+},
+{
+"spr": "obs_chair",
+"x": 6,
+"y": 22
+},
+{
+"spr": "console",
+"x": 2,
+"y": 19
+},
+{
+"spr": "terminal",
+"x": 10,
+"y": 19
+},
+{
+"spr": "window_obs",
+"x": 3,
+"y": 17
+},
+{
+"spr": "speaker",
+"x": 9,
+"y": 17
+},
+{
+"spr": "cable0",
+"x": 5,
+"y": 24
+},
+{
+"spr": "cable1",
+"x": 7,
+"y": 23
+},
+{
+"spr": "pod",
+"x": 25,
+"y": 20
+},
+{
+"spr": "pod_broken",
+"x": 29,
+"y": 20
+},
+{
+"spr": "tank",
+"x": 31,
+"y": 19
+},
+{
+"spr": "op_table",
+"x": 26,
+"y": 24
+},
+{
+"spr": "iv_stand",
+"x": 30,
+"y": 24
+},
+{
+"spr": "cable2",
+"x": 28,
+"y": 22
+},
+{
+"spr": "shelf",
+"x": 35,
+"y": 19
+},
+{
+"spr": "shelf_b",
+"x": 37,
+"y": 19
+},
+{
+"spr": "shelf",
+"x": 41,
+"y": 19
+},
+{
+"spr": "shelf_b",
+"x": 35,
+"y": 23
+},
+{
+"spr": "filing",
+"x": 43,
+"y": 23
+},
+{
+"spr": "desk_pc",
+"x": 39,
+"y": 24
+},
+{
+"spr": "chair_up",
+"x": 40,
+"y": 25,
+"solid": false
+}
+],
+"decals": [
+{
+"spr": "papers0",
+"x": 18,
+"y": 23
+},
+{
+"spr": "blood2",
+"x": 20,
+"y": 25
+},
+{
+"spr": "footprints",
+"x": 26,
+"y": 14
+},
+{
+"spr": "papers2",
+"x": 33,
+"y": 14
+},
+{
+"spr": "papers1",
+"x": 5,
+"y": 7
+},
+{
+"spr": "crack",
+"x": 8,
+"y": 6
+},
+{
+"spr": "tape_circle",
+"x": 6,
+"y": 22
+},
+{
+"spr": "blood_trail",
+"x": 26,
+"y": 22
+},
+{
+"spr": "blood1",
+"x": 29,
+"y": 23
+},
+{
+"spr": "handprint",
+"x": 31,
+"y": 25
+},
+{
+"spr": "papers0",
+"x": 37,
+"y": 22
+},
+{
+"spr": "papers2",
+"x": 42,
+"y": 26
+}
+],
+"events": [
+{
+"id": "door_central",
+"x": 14,
+"y": 18,
+"name": "door_central",
+"pages": [
+{
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"hint": "중앙 구역",
+"cmds": [
+{
+"op": "transfer",
+"map": "central",
+"x": 49,
+"y": 16,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+]
+}
+]
+},
+{
+"id": "arrive",
+"x": 0,
+"y": 0,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "research_entered",
+"value": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제3장",
+"title": "살아난 연구 회선",
+"sub": "연구동",
+"recap": [
+"무전기는 11초 뒤의 내 목소리를 먼저 받는다.",
+"머리 대신 잡음이 끓는 그것이 07의 작업복을 입고 돌아다닌다."
+]
+}
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "연구동은 전원이 살아 있다. 형광등 소리가 귀에 거슬려."
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.7
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "관찰 세션을 계속하십시오."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "방송은 관찰실 쪽에서 나오는 것 같아."
+}
+],
+"cond": {
+"nsw": "research_entered"
+}
+}
+]
+},
+{
+"id": "save_research",
+"x": 21,
+"y": 21,
+"name": "save_research",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "res_board",
+"x": 20,
+"y": 18,
+"name": "res_board",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "층 안내도. «연구실 · 서버실 · 보안 연구실 / 관찰실 · 실험실 · 자료실»"
+},
+{
+"op": "text",
+"who": "",
+"text": "누군가 «자료실» 위에 빨간 펜으로 동그라미를 쳐 놓았다."
+}
+],
+"hint": "안내도"
+}
+]
+},
+{
+"id": "pa_loop",
+"x": 0,
+"y": 0,
+"name": "pa_loop",
+"pages": [
+{
+"trigger": "parallel",
+"priority": "below",
+"cmds": [
+{
+"op": "wait_rand",
+"min": 1500,
+"max": 2400
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "notify",
+"text": "방송: …관찰 세션을 계속하십시오…",
+"icon": null
+}
+],
+"cond": {
+"nsw": "research_isolated"
+}
+}
+]
+},
+{
+"id": "cor_locker",
+"x": 12,
+"y": 13,
+"name": "cor_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cor_locker2",
+"x": 31,
+"y": 13,
+"name": "cor_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "door_lab",
+"x": 6,
+"y": 12,
+"name": "door_lab",
+"pages": [
+{
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_lab_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_srv",
+"x": 24,
+"y": 12,
+"name": "door_srv",
+"pages": [
+{
+"img": "props/door_metal",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_metal_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_sec",
+"x": 38,
+"y": 12,
+"name": "door_sec",
+"pages": [
+{
+"img": "props/door_security",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_security_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_obs",
+"x": 6,
+"y": 18,
+"name": "door_obs",
+"pages": [
+{
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_lab_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_exp",
+"x": 28,
+"y": 18,
+"name": "door_exp",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_med_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "stalker",
+"x": 26,
+"y": 14,
+"name": "stalker",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "c3_heard"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.05,
+"monster": {
+"sight": 5,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"lose_time": 280,
+"route": [
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:50",
+"turn_up",
+"wait:30",
+"se:metal",
+"through:on",
+"hide",
+"wait:480",
+"show",
+"through:off",
+"se:metal",
+"turn_right",
+"wait:30",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:60",
+"turn_down",
+"wait:30",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:40"
+]
+}
+},
+{
+"cond": {
+"sw": "c3_done"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "lab_warning",
+"x": 6,
+"y": 4,
+"name": "lab_warning",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "lab_warning"
+},
+{
+"op": "objective",
+"id": "ev_lab_warning"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "다음 질문을… 먼저 재생했다고?"
+}
+],
+"hint": "관찰 로그"
+}
+]
+},
+{
+"id": "lab_bat",
+"x": 8,
+"y": 9,
+"name": "lab_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "isolate",
+"x": 29,
+"y": 7,
+"name": "isolate",
+"pages": [
+{
+"img": "props/panel_wall_on",
+"glow": "props/panel_wall_on_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "연구 회선 격리 스위치",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "연구 회선 격리 스위치. 내리면 연구동 주회선이 0V가 된다. 조명과 자동문도 꺼진다."
+},
+{
+"op": "choice",
+"options": [
+"회선을 격리한다",
+"그대로 둔다"
+],
+"branches": [
+[
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 20,
+"wait": false
+},
+{
+"op": "sw",
+"name": "research_isolated",
+"value": true
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.3
+},
+{
+"op": "text",
+"who": "",
+"text": "주회선 전압이 0으로 떨어졌다. 비상등만 남았다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "방송이 멎었어. 그런데… 독립 수신기는 별도 전원이라고 했지."
+},
+{
+"op": "if",
+"cond": {
+"sw": "arch_foreseen",
+"nsw": "dev_research"
+},
+"then": [
+{
+"op": "sw",
+"name": "dev_research",
+"value": true
+},
+{
+"op": "var",
+"name": "dev",
+"value": 1,
+"set": "+"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "text",
+"who": "무전 · 11초 뒤의 나",
+"face": "radio",
+"text": "…지지직… 문을… 열었… 아니… 기록과… 다르…",
+"style": "normal"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "무전이 엉켰어. 내가 예고와 다르게 움직이니까, 신호가 나를 못 따라와."
+},
+{
+"op": "notify",
+"text": "기록 이탈 — 예고와 다르게 움직였다",
+"icon": "radio"
+}
+],
+"else": []
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+},
+{
+"cond": {
+"sw": "research_isolated"
+},
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "연구 회선: 격리. 자료실 자동문은 수동으로 열어야 한다."
+},
+{
+"op": "choice",
+"options": [
+"다시 통전한다",
+"그대로 둔다"
+],
+"branches": [
+[
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "sw",
+"name": "research_isolated",
+"value": false
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "srv_bc",
+"x": 26,
+"y": 8,
+"name": "srv_bc",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "서버실 방송기",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "서버실 지정 방송기. 송출 원본: «관찰실 단말 07»."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "07…? 내 호출 번호랑 같아."
+}
+]
+}
+]
+},
+{
+"id": "receiver_term",
+"x": 36,
+"y": 3,
+"name": "receiver_term",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "독립 수신기",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"nodoc": "lab_schedule"
+},
+"then": [
+{
+"op": "doc",
+"id": "lab_schedule"
+}
+],
+"else": []
+},
+{
+"op": "text",
+"who": "",
+"text": "독립 수신기 / 현장 검증 단말. 별도 전원으로 동작한다."
+},
+{
+"op": "puzzle",
+"kind": "signal",
+"args": {
+"title": "독립 수신기 / 현장 검증 단말",
+"ok_text": "파형 일치 · 수신 선행 11초"
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "c3_verified",
+"value": true
+},
+{
+"op": "objective",
+"id": "c3_verify"
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "doc",
+"id": "reversal_log"
+},
+{
+"op": "objective",
+"id": "ev_reversal"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "수신 02:16:08, 발신 02:16:19. 내가 말하기 11초 전에… 이미 내 목소리가 들어와 있었어."
+},
+{
+"op": "doc",
+"id": "lead_theory"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…나는 악보를 따라 연주되는 소리야. 07이 끝내 말하지 못한 11초를, 11초 늦게 따라가고 있어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "그래도 예고와 다르게 움직이면 신호가 흔들린다고 했어. 그럼 나는… 녹음이 아닐 수 있어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "원본은 자료실 기록 드라이브에 있다고 했지."
+}
+],
+"fail": [],
+"cancel": []
+}
+}
+]
+},
+{
+"cond": {
+"sw": "c3_verified"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "화면에 두 파형이 겹쳐 있다. 수신 선행 11초."
+}
+]
+}
+]
+},
+{
+"id": "sec_desk",
+"x": 40,
+"y": 6,
+"name": "sec_desk",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "책상 위에 녹음기가 놓여 있다. 재생 버튼을 누른다."
+},
+{
+"op": "se",
+"name": "static",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "녹음기",
+"face": "radio",
+"text": "…통제실, 들립니까?",
+"style": "normal"
+},
+{
+"op": "text",
+"who": "",
+"text": "내 목소리다. 그런데 나는 이걸 녹음한 기억이 없다."
+}
+],
+"hint": "녹음기"
+}
+]
+},
+{
+"id": "obs_bc",
+"x": 10,
+"y": 19,
+"name": "obs_bc",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "static",
+"vol": 0.8
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "관찰 세션을 계속하십시오. 관찰 세션을… 계속하십시오."
+},
+{
+"op": "text",
+"who": "",
+"text": "관찰실 방송 단말. 송출 버튼이 눌린 채 고정되어 있다. 마이크 앞에는 아무도 없다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "누가 지금 대답하는 걸까. 독립 기록과 실제 회선 반응을 비교해 봐야 해."
+},
+{
+"op": "text",
+"who": "",
+"text": "화면 구석: «독립 수신기 — 보안 연구실»"
+},
+{
+"op": "objective",
+"id": "c3_broadcast"
+},
+{
+"op": "sw",
+"name": "c3_heard",
+"value": true
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.6
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…복도에서 무슨 소리가."
+}
+],
+"hint": "방송 단말"
+}
+]
+},
+{
+"id": "ghost",
+"x": 6,
+"y": 24,
+"name": "ghost",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "ghost_obs_on",
+"nsw": "ghost_obs_off"
+},
+"sheet": "ghost_researcher",
+"priority": "same",
+"through": true,
+"dir": "up",
+"jitter": 0.2,
+"opacity": 180
+}
+]
+},
+{
+"id": "ghost_scene_6_20",
+"x": 6,
+"y": 20,
+"name": "ghost_scene_6_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "research_ghost_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "ghost_obs_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.8
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.4,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "…다음 질문을 준비했어요. 그런데 수신기가 먼저 말해 버려요.",
+"style": "danger",
+"face": "researcher_worried"
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "제 목소리로요. 제가 아직 하지 않은 말을.",
+"style": "danger",
+"face": "researcher_sad"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "거기 누구…!"
+},
+{
+"op": "glitch",
+"frames": 16,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "sw",
+"name": "ghost_obs_off",
+"value": true
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…사라졌어. 환각인가."
+}
+],
+"cond": {
+"sw": "c3_broadcast",
+"nsw": "research_ghost_scene_done"
+}
+}
+]
+},
+{
+"id": "ghost_scene_7_20",
+"x": 7,
+"y": 20,
+"name": "ghost_scene_7_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "research_ghost_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "ghost_obs_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.8
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.4,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "…다음 질문을 준비했어요. 그런데 수신기가 먼저 말해 버려요.",
+"style": "danger",
+"face": "researcher_worried"
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "제 목소리로요. 제가 아직 하지 않은 말을.",
+"style": "danger",
+"face": "researcher_sad"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "거기 누구…!"
+},
+{
+"op": "glitch",
+"frames": 16,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "sw",
+"name": "ghost_obs_off",
+"value": true
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…사라졌어. 환각인가."
+}
+],
+"cond": {
+"sw": "c3_broadcast",
+"nsw": "research_ghost_scene_done"
+}
+}
+]
+},
+{
+"id": "ghost_scene_8_20",
+"x": 8,
+"y": 20,
+"name": "ghost_scene_8_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "research_ghost_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "ghost_obs_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.8
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.4,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "…다음 질문을 준비했어요. 그런데 수신기가 먼저 말해 버려요.",
+"style": "danger",
+"face": "researcher_worried"
+},
+{
+"op": "text",
+"who": "연구원",
+"text": "제 목소리로요. 제가 아직 하지 않은 말을.",
+"style": "danger",
+"face": "researcher_sad"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "거기 누구…!"
+},
+{
+"op": "glitch",
+"frames": 16,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "sw",
+"name": "ghost_obs_off",
+"value": true
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…사라졌어. 환각인가."
+}
+],
+"cond": {
+"sw": "c3_broadcast",
+"nsw": "research_ghost_scene_done"
+}
+}
+]
+},
+{
+"id": "experiment",
+"x": 26,
+"y": 24,
+"name": "experiment",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "experiment_report"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "관측 장치와 복도의 형체… 같은 주기의 금속음."
+}
+],
+"hint": "실험 기록"
+}
+]
+},
+{
+"id": "pod_broken_ex",
+"x": 29,
+"y": 20,
+"name": "pod_broken_ex",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "깨진 관측 캡슐. 안쪽 유리에 손자국이 가득하다. 안에서 밖으로 밀어낸 자국이다."
+}
+],
+"hint": "깨진 캡슐"
+}
+]
+},
+{
+"id": "exp_trap",
+"x": 31,
+"y": 26,
+"name": "exp_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "door_arch",
+"x": 39,
+"y": 18,
+"name": "door_arch",
+"pages": [
+{
+"img": "props/door_lab",
+"trigger": "action",
+"priority": "same",
+"hint": "자료실",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"nsw": "c3_verified"
+},
+"then": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "자료실 자동문. «검증 절차 완료 후 개방»"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "먼저 호출을 검증해야 열리는 것 같아."
+}
+],
+"else": [
+{
+"op": "if",
+"cond": {
+"sw": "research_isolated"
+},
+"then": [
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "회선이 격리되어 자동문이 풀려 있다. 손으로 조용히 밀어 연다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 0.4
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "자동문이 통전 중이다. 열면 경보음이 울릴 것 같다."
+},
+{
+"op": "if",
+"cond": {
+"nsw": "arch_foreseen"
+},
+"then": [
+{
+"op": "foresee",
+"text": "…문을 그대로 열었어. 경보가 울렸고, 복도 동쪽 끝에서 그게 왔어.",
+"frames": 660,
+"show": true,
+"short": "문을 열면 경보 · 동쪽 끝에서 그것이 온다"
+},
+{
+"op": "sw",
+"name": "arch_foreseen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "예고대로라면 문을 열자마자 놈이 와. …예고와 다르게 할 수도 있어. 서버실에서 회선을 끊으면."
+}
+],
+"else": []
+},
+{
+"op": "choice",
+"options": [
+"그대로 연다 (예고대로)",
+"그만둔다 (서버실에서 회선을 격리할 수 있다)"
+],
+"branches": [
+[
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "alarm",
+"vol": 0.7
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "경보음이 복도를 따라 울려 퍼진다."
+},
+{
+"op": "sw",
+"name": "arch_alarm",
+"value": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_lab_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "archive_unit",
+"x": 39,
+"y": 24,
+"name": "archive_unit",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "원본 기록 장치",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "arch_alarm"
+},
+"then": [
+{
+"op": "checkpoint"
+}
+],
+"else": []
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "원본 기록 장치 / 인계함. 드라이브와 카드 한 장이 함께 봉인되어 있다."
+},
+{
+"op": "give",
+"item": "archive_drive",
+"n": 1,
+"notify": true
+},
+{
+"op": "objective",
+"id": "ev_drive"
+},
+{
+"op": "give",
+"item": "medical_card",
+"n": 1,
+"notify": true
+},
+{
+"op": "doc",
+"id": "log_basement"
+},
+{
+"op": "objective",
+"id": "c3_drive"
+},
+{
+"op": "sw",
+"name": "c3_done",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "의료동 출입 카드… 그리고 B-3로 내려가는 릴레이는 의료동에 있다."
+},
+{
+"op": "if",
+"cond": {
+"sw": "arch_alarm"
+},
+"then": [
+{
+"op": "se",
+"name": "monster_alert",
+"vol": 1.0
+},
+{
+"op": "sw",
+"name": "arch_hunter",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "arch_hunter",
+"frames": 50
+},
+{
+"op": "text",
+"who": "",
+"text": "경보를 따라 복도 동쪽 끝에 그것이 나타났다."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 30
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…온다! 놈이 문 앞에 닿기 전에 서쪽으로!"
+},
+{
+"op": "notify",
+"text": "Shift: 달리기 · 복도 서쪽으로 · 막히면 사물함에 숨는다",
+"icon": null
+},
+{
+"op": "chase",
+"on": true,
+"event": "arch_hunter"
+}
+],
+"else": []
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "인계함은 비어 있다."
+}
+]
+}
+]
+},
+{
+"id": "arch_hunter",
+"x": 43,
+"y": 14,
+"name": "arch_hunter",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "arch_hunter"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"dir": "left",
+"monster": {
+"sight": 9,
+"speed": 1.6,
+"chase_speed": 2.4,
+"idle": "wander",
+"lose_time": 240,
+"despawn": true,
+"delay": 120,
+"track": 150
+}
+}
+]
+},
+{
+"id": "arch_locker",
+"x": 43,
+"y": 19,
+"name": "arch_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "srv_locker",
+"x": 29,
+"y": 3,
+"name": "srv_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "sec_locker",
+"x": 42,
+"y": 3,
+"name": "sec_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "exp_locker",
+"x": 25,
+"y": 19,
+"name": "exp_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "lab_locker",
+"x": 10,
+"y": 3,
+"name": "lab_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "obs_locker",
+"x": 3,
+"y": 19,
+"name": "obs_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+}
+],
+"lights": [
+{
+"x": 17,
+"y": 23,
+"r": 150,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0.04,
+"nsw": "research_isolated"
+},
+{
+"x": 5,
+"y": 14,
+"r": 130,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0,
+"nsw": "research_isolated"
+},
+{
+"x": 5,
+"y": 14,
+"r": 40,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.2,
+"sw": "research_isolated"
+},
+{
+"x": 13,
+"y": 14,
+"r": 130,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0,
+"nsw": "research_isolated"
+},
+{
+"x": 13,
+"y": 14,
+"r": 40,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.2,
+"sw": "research_isolated"
+},
+{
+"x": 21,
+"y": 14,
+"r": 130,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0.06,
+"nsw": "research_isolated"
+},
+{
+"x": 21,
+"y": 14,
+"r": 40,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.2,
+"sw": "research_isolated"
+},
+{
+"x": 29,
+"y": 14,
+"r": 130,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0,
+"nsw": "research_isolated"
+},
+{
+"x": 29,
+"y": 14,
+"r": 40,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.2,
+"sw": "research_isolated"
+},
+{
+"x": 37,
+"y": 14,
+"r": 130,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0,
+"nsw": "research_isolated"
+},
+{
+"x": 37,
+"y": 14,
+"r": 40,
+"color": [
+190,
+40,
+30
+],
+"flicker": 0.2,
+"sw": "research_isolated"
+},
+{
+"x": 6,
+"y": 6,
+"r": 120,
+"color": [
+210,
+236,
+236
+],
+"flicker": 0.0,
+"nsw": "research_isolated"
+},
+{
+"x": 10,
+"y": 4,
+"r": 50,
+"color": [
+60,
+200,
+140
+],
+"flicker": 0.0
+},
+{
+"x": 25,
+"y": 6,
+"r": 110,
+"color": [
+120,
+180,
+220
+],
+"flicker": 0.0,
+"nsw": "research_isolated"
+},
+{
+"x": 37,
+"y": 5,
+"r": 90,
+"color": [
+120,
+220,
+190
+],
+"flicker": 0.0
+},
+{
+"x": 40,
+"y": 7,
+"r": 110,
+"color": [
+220,
+236,
+240
+],
+"flicker": 0.0,
+"nsw": "research_isolated"
+},
+{
+"x": 6,
+"y": 22,
+"r": 90,
+"color": [
+230,
+240,
+240
+],
+"flicker": 0.15,
+"nsw": "research_isolated"
+},
+{
+"x": 10,
+"y": 20,
+"r": 50,
+"color": [
+90,
+220,
+170
+],
+"flicker": 0.0
+},
+{
+"x": 27,
+"y": 21,
+"r": 80,
+"color": [
+60,
+200,
+150
+],
+"flicker": 0.0
+},
+{
+"x": 28,
+"y": 24,
+"r": 100,
+"color": [
+230,
+240,
+240
+],
+"flicker": 0.4,
+"nsw": "research_isolated"
+},
+{
+"x": 39,
+"y": 22,
+"r": 120,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.05,
+"nsw": "research_isolated"
+}
+],
+"regions": [
+{
+"name": "연구실",
+"rect": [
+2,
+3,
+10,
+7
+]
+},
+{
+"name": "서버실",
+"rect": [
+20,
+3,
+10,
+7
+]
+},
+{
+"name": "보안 연구실",
+"rect": [
+34,
+3,
+10,
+7
+]
+},
+{
+"name": "연구동 복도",
+"rect": [
+2,
+13,
+42,
+3
+]
+},
+{
+"name": "관찰실",
+"rect": [
+2,
+19,
+10,
+8
+]
+},
+{
+"name": "연구동 입구",
+"rect": [
+14,
+19,
+8,
+10
+]
+},
+{
+"name": "실험실",
+"rect": [
+25,
+19,
+7,
+8
+]
+},
+{
+"name": "자료실",
+"rect": [
+35,
+19,
+9,
+8
+]
+}
+],
+"block": [],
+"ambient": [
+50,
+58,
+66
+],
+"bgm": "research",
+"bgs": "tone_research",
+"bgs_vol": 0.9,
+"card": [
+"연구동",
+"관찰 · 수신 연구 구역"
+],
+"ambient_by_sw": [
+[
+"research_isolated",
+[
+18,
+20,
+26
+]
+]
+]
+}

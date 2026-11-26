@@ -1,0 +1,2748 @@
+{
+"id": "basement",
+"name": "지하 B-3",
+"w": 48,
+"h": 33,
+"legend": {
+"a": "w_metal",
+"b": "f_grate",
+"c": "f_metal",
+"d": "f_concrete_dark",
+"e": "w_block",
+"f": "f_tunnel",
+"g": "f_core",
+"h": "w_core"
+},
+"terrain": [
+"                                                ",
+"                          aaaaaaaaaaa           ",
+"   aaaaaaaa   aaaaaaaa   aaaaaaaaaaaaa          ",
+"  aaaaaaaaaa aaaaaaaaaa  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"  acccccccca adddddddda  abbbbbbbbbbba          ",
+"   aaaccaaa   aaadaaaa    aaaaabaaaaa           ",
+"   eeecceeeeeeeeedeeeeeeeeeeeeebeeeeeeeeeeeee   ",
+"  eeeecceeeeeeeeedeeeeeeeeeeeeebeeeeeeeeeeeeee  ",
+"  effffffffffffffffffffffffffffffffffffffffffe  ",
+"  effffffffffffffffffffffffffffffffffffffffffe  ",
+"  effffffffffffffffffffffffffffffffffffffffffe  ",
+"   eeeeefeeeeeeeeeeeeeeeeeeeegeeeeeeeeeeeeeee   ",
+"   eeeeefeeeeeeeeeeeehhhhhhhhghhhhhhheeeeeeee   ",
+"  eeeeeefeeeee      hhhhhhhhhghhhhhhhh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"  effffffffffe      hggggggggggggggggh          ",
+"   eeeeeeeeee       hggggggggggggggggh          ",
+"   eeeeeeeeee       hggggggggggggggggh          ",
+"                    hggggggggggggggggh          ",
+"                    hggggggggggggggggh          ",
+"                     hhhhhhhhhhhhhhhh           ",
+"                     hhhhhhhhhhhhhhhh           ",
+"                                                "
+],
+"objects": [
+{
+"spr": "emergency_light",
+"x": 9,
+"y": 2
+},
+{
+"spr": "crate",
+"x": 3,
+"y": 8
+},
+{
+"spr": "drum_red",
+"x": 10,
+"y": 8
+},
+{
+"spr": "pipes_h",
+"x": 11,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 19,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 25,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 35,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 41,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 12,
+"y": 11
+},
+{
+"spr": "pipes_h",
+"x": 36,
+"y": 11
+},
+{
+"spr": "cable0",
+"x": 15,
+"y": 14
+},
+{
+"spr": "cable1",
+"x": 26,
+"y": 13
+},
+{
+"spr": "cable2",
+"x": 39,
+"y": 15
+},
+{
+"spr": "drum_blue",
+"x": 44,
+"y": 13
+},
+{
+"spr": "crate_stack",
+"x": 3,
+"y": 13
+},
+{
+"spr": "console_off",
+"x": 18,
+"y": 4
+},
+{
+"spr": "server2",
+"x": 21,
+"y": 4
+},
+{
+"spr": "filing",
+"x": 14,
+"y": 8
+},
+{
+"spr": "cable1",
+"x": 19,
+"y": 7
+},
+{
+"spr": "pump",
+"x": 27,
+"y": 3
+},
+{
+"spr": "valve_red",
+"x": 30,
+"y": 4
+},
+{
+"spr": "valve_blue",
+"x": 32,
+"y": 4
+},
+{
+"spr": "fuel_tank",
+"x": 34,
+"y": 3
+},
+{
+"spr": "drum_blue",
+"x": 36,
+"y": 8
+},
+{
+"spr": "pipes_h",
+"x": 27,
+"y": 1
+},
+{
+"spr": "pipes_h",
+"x": 28,
+"y": 1
+},
+{
+"spr": "pipes_h",
+"x": 33,
+"y": 1
+},
+{
+"spr": "shelf",
+"x": 3,
+"y": 19
+},
+{
+"spr": "shelf_empty",
+"x": 6,
+"y": 19
+},
+{
+"spr": "crate_stack",
+"x": 11,
+"y": 19
+},
+{
+"spr": "drum_yellow",
+"x": 12,
+"y": 24
+},
+{
+"spr": "crate",
+"x": 3,
+"y": 24
+},
+{
+"spr": "pod",
+"x": 22,
+"y": 20
+},
+{
+"spr": "pod_broken",
+"x": 25,
+"y": 20
+},
+{
+"spr": "pod",
+"x": 33,
+"y": 20
+},
+{
+"spr": "tank_broken",
+"x": 36,
+"y": 19
+},
+{
+"spr": "console_red",
+"x": 22,
+"y": 27
+},
+{
+"spr": "cable0",
+"x": 27,
+"y": 24
+},
+{
+"spr": "cable1",
+"x": 30,
+"y": 25
+},
+{
+"spr": "cable2",
+"x": 33,
+"y": 26
+},
+{
+"spr": "cable0",
+"x": 25,
+"y": 28
+}
+],
+"decals": [
+{
+"spr": "hazard",
+"x": 5,
+"y": 9
+},
+{
+"spr": "puddle0",
+"x": 10,
+"y": 14
+},
+{
+"spr": "puddle1",
+"x": 33,
+"y": 14
+},
+{
+"spr": "blood_trail",
+"x": 22,
+"y": 14
+},
+{
+"spr": "footprints",
+"x": 40,
+"y": 14
+},
+{
+"spr": "crack",
+"x": 28,
+"y": 15
+},
+{
+"spr": "puddle0",
+"x": 29,
+"y": 6
+},
+{
+"spr": "puddle1",
+"x": 33,
+"y": 7
+},
+{
+"spr": "blood1",
+"x": 7,
+"y": 22
+},
+{
+"spr": "tape_circle",
+"x": 29,
+"y": 24
+},
+{
+"spr": "blood_trail",
+"x": 29,
+"y": 26
+},
+{
+"spr": "blood2",
+"x": 31,
+"y": 22
+}
+],
+"events": [
+{
+"id": "elevator",
+"x": 5,
+"y": 3,
+"name": "elevator",
+"pages": [
+{
+"img": "props/elevator_open",
+"offset_x": 16,
+"trigger": "action",
+"priority": "same",
+"hint": "승강기",
+"cmds": [
+{
+"op": "choice",
+"options": [
+"중앙 구역으로 올라간다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "se",
+"name": "elevator",
+"vol": 1.0
+},
+{
+"op": "fade_out",
+"frames": 30
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "transfer",
+"map": "central",
+"x": 35,
+"y": 23,
+"fade": "black",
+"se": null,
+"dir": "down"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "arrive",
+"x": 0,
+"y": 0,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "basement_entered",
+"value": true
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제8장",
+"title": "도면 아래의 층",
+"sub": "지하 B-3",
+"recap": [
+"«지하에 가지 마»는 나보다 먼저 깨어난 나의 목소리였다.",
+"모든 것은 B-3 격납실, 02:16에 시작됐다."
+]
+}
+},
+{
+"op": "se",
+"name": "drip1",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "공기가 차갑다. 냉각 회로가 망가졌다고 했지."
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 0.5
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…여기 있어. 그것도 여기 있어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "냉각소부터. 통로 북쪽 어딘가에 있을 거야."
+},
+{
+"op": "notify",
+"text": "하나가 정비 통로를 오간다 · 지나가는 걸 사물함에서 기다렸다가 움직인다 · 숨은 채 Shift로 숨을 참는다",
+"icon": null
+}
+],
+"cond": {
+"nsw": "basement_entered"
+}
+}
+]
+},
+{
+"id": "landing_locker",
+"x": 10,
+"y": 4,
+"name": "landing_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "tun_locker1",
+"x": 12,
+"y": 13,
+"name": "tun_locker1",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "tun_locker2",
+"x": 24,
+"y": 13,
+"name": "tun_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "tun_locker3",
+"x": 36,
+"y": 13,
+"name": "tun_locker3",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "tun_locker4",
+"x": 43,
+"y": 15,
+"name": "tun_locker4",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "ambience",
+"x": 0,
+"y": 0,
+"name": "ambience",
+"pages": [
+{
+"trigger": "parallel",
+"priority": "below",
+"cmds": [
+{
+"op": "wait_rand",
+"min": 160,
+"max": 420
+},
+{
+"op": "se_rand",
+"names": [
+"drip1",
+"drip2",
+"mstep2",
+"chitter",
+"metal",
+"rumble"
+],
+"vol": 0.4
+}
+]
+}
+]
+},
+{
+"id": "tunnel_rcv",
+"x": 40,
+"y": 14,
+"name": "tunnel_rcv",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "basement_entered",
+"nsw": "core_open"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.07,
+"monster": {
+"sight": 6,
+"speed": 1.5,
+"chase_speed": 2.55,
+"idle": "route",
+"lose_time": 300,
+"sound": "chitter",
+"route": [
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:80",
+"turn_up",
+"wait:30",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"left",
+"wait:100",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:80",
+"turn_down",
+"wait:40"
+]
+}
+}
+]
+},
+{
+"id": "save_b3",
+"x": 15,
+"y": 4,
+"name": "save_b3",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "valve_order",
+"x": 18,
+"y": 4,
+"name": "valve_order",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "valve_order"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "A는 공급, B는 복귀. 둘 다 열고 펌프와 복귀 조절로 압력을 맞춘다."
+}
+],
+"hint": "냉각 회로 표"
+}
+]
+},
+{
+"id": "rel_bat",
+"x": 21,
+"y": 9,
+"name": "rel_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "door_relay",
+"x": 17,
+"y": 12,
+"name": "door_relay",
+"pages": [
+{
+"img": "props/door_metal",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": "릴레이실 · 기록"
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_metal_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_cool",
+"x": 31,
+"y": 12,
+"name": "door_cool",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": "냉각소"
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_heavy_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "coolant",
+"x": 28,
+"y": 4,
+"name": "coolant",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "냉각 펌프와 차압 계기",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "냉각소 펌프와 차압 계기. 공급 압력이 붉은 구간에서 떨고 있다."
+},
+{
+"op": "puzzle",
+"kind": "coolant",
+"args": {
+"title": "냉각소 펌프와 차압 계기"
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "coolant_ok",
+"value": true
+},
+{
+"op": "objective",
+"id": "c6_cool"
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "순환 확인. 격납실의 냉각 안전 잠금이 풀렸을 거야."
+}
+],
+"fail": [],
+"cancel": []
+}
+}
+]
+},
+{
+"cond": {
+"sw": "coolant_ok"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "공급 52kPa · 복귀 48kPa. 순환 정상."
+}
+]
+}
+]
+},
+{
+"id": "door_store",
+"x": 8,
+"y": 18,
+"name": "door_store",
+"pages": [
+{
+"img": "props/door_metal",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": "배관 창고"
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_metal_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "b3_log",
+"x": 9,
+"y": 23,
+"name": "b3_log",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "basement_log"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "같은 목소리. 같은 숨소리. 수신이 먼저."
+}
+],
+"hint": "출입 기록",
+"img": "props/item_document"
+}
+]
+},
+{
+"id": "sto_trap",
+"x": 4,
+"y": 22,
+"name": "sto_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "sto_bat",
+"x": 11,
+"y": 23,
+"name": "sto_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "sto_locker",
+"x": 10,
+"y": 19,
+"name": "sto_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cool_locker",
+"x": 36,
+"y": 3,
+"name": "cool_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "relay_locker",
+"x": 20,
+"y": 4,
+"name": "relay_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cont_locker",
+"x": 31,
+"y": 19,
+"name": "cont_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "door_cont",
+"x": 29,
+"y": 18,
+"name": "door_cont",
+"pages": [
+{
+"img": "props/door_security",
+"trigger": "action",
+"priority": "same",
+"hint": "격납실",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "coolant_ok"
+},
+"then": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"else": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "«냉각 안전 잠금 — 순환 검증 후 개방»"
+}
+]
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_security_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "core_shutdown",
+"x": 23,
+"y": 27,
+"name": "core_shutdown",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "core_shutdown"
+}
+],
+"hint": "차단 절차"
+}
+]
+},
+{
+"id": "b3_g_07",
+"x": 29,
+"y": 23,
+"name": "b3_g_07",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "b3_echo_on",
+"nsw": "b3_echo_off"
+},
+"sheet": "ghost_hero",
+"priority": "same",
+"through": true,
+"trigger": "none",
+"dir": "up",
+"jitter": 0.15,
+"opacity": 170,
+"move": {
+"type": "fixed",
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "b3_echo_t_28_20",
+"x": 28,
+"y": 20,
+"name": "b3_echo_t_28_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "basement_b3_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:16:21 · 격납실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "b3_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "camera",
+"x": 29,
+"y": 23,
+"target": null,
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "통제실, 차단 패널 열었어요. 회선 끊을게요.",
+"style": "future",
+"voice": "e4_07_1"
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "당직 책임자 (무전) · 잔상",
+"face": "radio",
+"text": "공칠! 당장 손 놓고 올라와!",
+"voice": "o_lead_out",
+"style": "future"
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+220,
+230,
+255
+],
+"frames": 16,
+"wait": false
+},
+{
+"op": "shake",
+"power": 6,
+"frames": 30,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.4,
+"wait": false
+},
+{
+"op": "se",
+"name": "rumble_heavy",
+"vol": 0.8
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"jump:8",
+"opacity:90",
+"wait:10",
+"opacity:200",
+"wait:6",
+"opacity:70",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "들려. 내 목소리가… 먼저 들려.",
+"style": "future",
+"voice": "e4_07_2"
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"opacity:40",
+"wait:16",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "b3_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "b3_echo_seen",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "여기야. 내 기억이 끝나는 곳."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…저 기록기. 그 사람이 쓰러진 채 마지막에 남긴 말이 저기 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "basement_b3_echo_t_done"
+}
+}
+]
+},
+{
+"id": "b3_echo_t_29_20",
+"x": 29,
+"y": 20,
+"name": "b3_echo_t_29_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "basement_b3_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:16:21 · 격납실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "b3_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "camera",
+"x": 29,
+"y": 23,
+"target": null,
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "통제실, 차단 패널 열었어요. 회선 끊을게요.",
+"style": "future",
+"voice": "e4_07_1"
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "당직 책임자 (무전) · 잔상",
+"face": "radio",
+"text": "공칠! 당장 손 놓고 올라와!",
+"voice": "o_lead_out",
+"style": "future"
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+220,
+230,
+255
+],
+"frames": 16,
+"wait": false
+},
+{
+"op": "shake",
+"power": 6,
+"frames": 30,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.4,
+"wait": false
+},
+{
+"op": "se",
+"name": "rumble_heavy",
+"vol": 0.8
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"jump:8",
+"opacity:90",
+"wait:10",
+"opacity:200",
+"wait:6",
+"opacity:70",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "들려. 내 목소리가… 먼저 들려.",
+"style": "future",
+"voice": "e4_07_2"
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"opacity:40",
+"wait:16",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "b3_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "b3_echo_seen",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "여기야. 내 기억이 끝나는 곳."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…저 기록기. 그 사람이 쓰러진 채 마지막에 남긴 말이 저기 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "basement_b3_echo_t_done"
+}
+}
+]
+},
+{
+"id": "b3_echo_t_30_20",
+"x": 30,
+"y": 20,
+"name": "b3_echo_t_30_20",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "basement_b3_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:16:21 · 격납실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "b3_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "camera",
+"x": 29,
+"y": 23,
+"target": null,
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "통제실, 차단 패널 열었어요. 회선 끊을게요.",
+"style": "future",
+"voice": "e4_07_1"
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "당직 책임자 (무전) · 잔상",
+"face": "radio",
+"text": "공칠! 당장 손 놓고 올라와!",
+"voice": "o_lead_out",
+"style": "future"
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+220,
+230,
+255
+],
+"frames": 16,
+"wait": false
+},
+{
+"op": "shake",
+"power": 6,
+"frames": 30,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.4,
+"wait": false
+},
+{
+"op": "se",
+"name": "rumble_heavy",
+"vol": 0.8
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"jump:8",
+"opacity:90",
+"wait:10",
+"opacity:200",
+"wait:6",
+"opacity:70",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 07 · 잔상",
+"text": "들려. 내 목소리가… 먼저 들려.",
+"style": "future",
+"voice": "e4_07_2"
+},
+{
+"op": "move",
+"target": "b3_g_07",
+"route": [
+"opacity:40",
+"wait:16",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "b3_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "b3_echo_seen",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "여기야. 내 기억이 끝나는 곳."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…저 기록기. 그 사람이 쓰러진 채 마지막에 남긴 말이 저기 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "basement_b3_echo_t_done"
+}
+}
+]
+},
+{
+"id": "last_rec",
+"x": 22,
+"y": 27,
+"name": "last_rec",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "격납실 무전 기록기",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "격납실 무전 기록기. 마지막 파일: 02:16:35 — 정비 07. 같은 녹음이 두 개다. 첫 번째 파일이 11초 먼저 시작된다."
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.7
+},
+{
+"op": "text",
+"who": "정비 07 (녹음)",
+"face": "radio",
+"text": "듣고 있다면…",
+"style": "normal",
+"voice": "last_listen"
+},
+{
+"op": "text",
+"who": "정비 07 (녹음)",
+"face": "radio",
+"text": "전력을… 비상 발전기를…",
+"style": "normal",
+"voice": "last_power"
+},
+{
+"op": "text",
+"who": "정비 07 (녹음)",
+"face": "radio",
+"text": "그리고 절대로…",
+"style": "normal",
+"voice": "last_never"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.5,
+"wait": false
+},
+{
+"op": "text",
+"who": "정비 07 (녹음)",
+"face": "radio",
+"text": "…내 목소리에 대답하지 마. 그건 내가 아니야.",
+"style": "normal",
+"voice": "last_dont"
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "doc",
+"id": "last_recording"
+},
+{
+"op": "sw",
+"name": "heard_last",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…끝까지 들은 건 처음이야. 패널 앞에 쓰러져서, 그 사람은 이걸 남겼어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "그리고 그 뒤로 나한테 들려온 목소리는 전부… 그 말을 되풀이한 거였어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+]
+},
+{
+"cond": {
+"sw": "heard_last"
+},
+"trigger": "action",
+"priority": "below",
+"hint": "격납실 무전 기록기",
+"cmds": [
+{
+"op": "doc",
+"id": "last_recording"
+}
+]
+}
+]
+},
+{
+"id": "core_key",
+"x": 35,
+"y": 27,
+"name": "core_key",
+"pages": [
+{
+"img": "props/item_key",
+"trigger": "action",
+"priority": "below",
+"hint": "핵심 제어 열쇠",
+"cmds": [
+{
+"op": "give",
+"item": "core_key",
+"n": 1,
+"notify": true
+},
+{
+"op": "objective",
+"id": "c6_key"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "핵심 제어 열쇠. 이걸로 핵심 전실에 들어갈 수 있어."
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "격납 캡슐 하나가 안쪽에서 두드려진다. 쿵. 쿵. 쿵."
+},
+{
+"op": "se",
+"name": "knock",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 40,
+"wait": false
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…서두르자."
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "hollow",
+"x": 29,
+"y": 21,
+"name": "hollow",
+"pages": [
+{
+"sheet": "hollow",
+"priority": "same",
+"trigger": "action",
+"dir": "down",
+"hint": "…",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "this",
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "작업복 차림의 사람이 서 있다. 얼굴이… 내 얼굴이다. 눈이 없다."
+},
+{
+"op": "text",
+"who": "??",
+"text": "통제실, 들립니까?",
+"style": "danger",
+"voice": "p_hear",
+"face": "hero_blank"
+},
+{
+"op": "foresee",
+"text": "…들려. 나는 대답했어. 그 입이 내 입 모양을 따라 움직였어.",
+"frames": 660,
+"show": true,
+"short": "나는 대답한다 — 기록대로라면"
+},
+{
+"op": "choice",
+"options": [
+"«…들려.» 대답한다",
+"대답하지 않는다"
+],
+"branches": [
+[
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…들려."
+},
+{
+"op": "glitch",
+"frames": 40,
+"power": 1.4,
+"wait": false
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "그것의 입이 내 입 모양을 따라 움직인다. 아니— 내가 그것을 따라 움직이고 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…대답하지 말라고 했는데. 예고 그대로야."
+},
+{
+"op": "sw",
+"name": "answered_echo",
+"value": true
+}
+],
+[
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "",
+"text": "입을 다문다. 그것이 고개를 기울인다. 다음 말을 기다리는 것처럼."
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "무전 · 11초 뒤의 나",
+"face": "radio",
+"text": "…지지직… 다음… 문장이… 없…",
+"style": "normal"
+},
+{
+"op": "var",
+"name": "dev",
+"value": 1,
+"set": "+"
+},
+{
+"op": "sw",
+"name": "dev_hollow",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "기록에 없는 침묵. 이번엔 내가 먼저야."
+},
+{
+"op": "notify",
+"text": "기록 이탈 — 예고와 다르게 움직였다",
+"icon": "radio"
+}
+]
+],
+"cancel": 1
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.2,
+"wait": false
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 1.0
+},
+{
+"op": "erase",
+"perm": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…신호가 만든 또 하나의 나. 끝까지 만들어지지 못한."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "그럼 나는 얼마나 완성된 거지?"
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+]
+}
+]
+},
+{
+"id": "door_core",
+"x": 34,
+"y": 18,
+"name": "door_core",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"hint": "핵심 출입문",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"item": "core_key",
+"doc": "core_shutdown"
+},
+"then": [
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "핵심 제어 열쇠를 꽂고 돌린다. 두꺼운 문이 천천히 열린다."
+},
+{
+"op": "objective",
+"id": "c6_door"
+},
+{
+"op": "sw",
+"name": "core_open",
+"value": true
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "transfer",
+"map": "hall",
+"x": 4,
+"y": 8,
+"fade": "black",
+"se": null,
+"dir": "right"
+}
+],
+"else": [
+{
+"op": "if",
+"cond": {
+"item": "core_key"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "열쇠는 맞는다. 그런데 문 옆 명판에 «차단 절차 확인 후 개방»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "격납실 어딘가에 차단 절차 문서가 있을 거야."
+}
+],
+"else": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "핵심 출입문. 기계식 열쇠 구멍이 있다."
+}
+]
+}
+]
+}
+]
+}
+]
+}
+],
+"lights": [
+{
+"x": 6,
+"y": 6,
+"r": 90,
+"color": [
+200,
+70,
+50
+],
+"flicker": 0.3
+},
+{
+"x": 5,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 5,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 13,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 13,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 21,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 21,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 29,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 29,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 37,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 37,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 43,
+"y": 14,
+"r": 46,
+"color": [
+190,
+50,
+40
+],
+"flicker": 0.5
+},
+{
+"x": 43,
+"y": 14,
+"r": 110,
+"color": [
+170,
+190,
+210
+],
+"flicker": 0.15,
+"sw": "coolant_ok"
+},
+{
+"x": 17,
+"y": 6,
+"r": 110,
+"color": [
+240,
+200,
+150
+],
+"flicker": 0.08
+},
+{
+"x": 30,
+"y": 6,
+"r": 70,
+"color": [
+90,
+160,
+220
+],
+"flicker": 0.3
+},
+{
+"x": 7,
+"y": 22,
+"r": 60,
+"color": [
+200,
+70,
+50
+],
+"flicker": 0.4
+},
+{
+"x": 29,
+"y": 24,
+"r": 120,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.2
+},
+{
+"x": 23,
+"y": 21,
+"r": 70,
+"color": [
+60,
+160,
+180
+],
+"flicker": 0.0
+},
+{
+"x": 34,
+"y": 21,
+"r": 70,
+"color": [
+60,
+160,
+180
+],
+"flicker": 0.0
+}
+],
+"regions": [
+{
+"name": "승강장",
+"rect": [
+3,
+4,
+8,
+6
+]
+},
+{
+"name": "정비 통로",
+"rect": [
+3,
+13,
+42,
+3
+]
+},
+{
+"name": "릴레이실",
+"rect": [
+14,
+4,
+8,
+6
+]
+},
+{
+"name": "냉각소",
+"rect": [
+26,
+3,
+11,
+7
+]
+},
+{
+"name": "배관 창고",
+"rect": [
+3,
+19,
+10,
+7
+]
+},
+{
+"name": "격납실",
+"rect": [
+21,
+19,
+16,
+11
+]
+}
+],
+"block": [
+[
+6,
+3
+]
+],
+"ambient": [
+22,
+24,
+30
+],
+"bgm": "basement",
+"bgs": "tone_basement",
+"bgs_vol": 1.0,
+"card": [
+"지하 B-3",
+"공개 도면에 없는 층"
+],
+"ambient_by_sw": [
+[
+"coolant_ok",
+[
+40,
+46,
+56
+]
+]
+]
+}

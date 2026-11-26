@@ -1,0 +1,1437 @@
+{
+"id": "hall",
+"name": "반향 회랑",
+"w": 48,
+"h": 16,
+"legend": {
+"a": "w_core",
+"b": "f_core",
+"c": "w_metal",
+"d": "f_metal"
+},
+"terrain": [
+"          aaaaaaaaaaaaaaaaaaaaaaaaaaaa          ",
+"         aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa         ",
+"         abbbbbbbbbbbbbbbbbbbbbbbbbbbba         ",
+"  aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbba         ",
+" aaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbba cccccc  ",
+" abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbacccccccc ",
+" abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaddddddc ",
+" abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaddddddc ",
+" abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddc ",
+" abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaddddddc ",
+" abbbbbbbabbbbbbbbbbbbbbbbbbbbbbbbbbbbacddddddc ",
+"  aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbba cccccc  ",
+"  aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbba cccccc  ",
+"         abbbbbbbbbbbbbbbbbbbbbbbbbbbba         ",
+"          aaaaaaaaaaaaaaaaaaaaaaaaaaaa          ",
+"          aaaaaaaaaaaaaaaaaaaaaaaaaaaa          "
+],
+"objects": [
+{
+"spr": "cable0",
+"x": 6,
+"y": 9
+},
+{
+"spr": "drum_red",
+"x": 2,
+"y": 10
+},
+{
+"spr": "pod",
+"x": 12,
+"y": 3
+},
+{
+"spr": "pod",
+"x": 36,
+"y": 12
+},
+{
+"spr": "tank_broken",
+"x": 20,
+"y": 3
+},
+{
+"spr": "cable0",
+"x": 12,
+"y": 11
+},
+{
+"spr": "cable1",
+"x": 16,
+"y": 3
+},
+{
+"spr": "cable2",
+"x": 24,
+"y": 12
+},
+{
+"spr": "cable0",
+"x": 28,
+"y": 3
+},
+{
+"spr": "cable1",
+"x": 32,
+"y": 12
+},
+{
+"spr": "console_red",
+"x": 30,
+"y": 2
+},
+{
+"spr": "drum_red",
+"x": 37,
+"y": 3
+},
+{
+"spr": "emergency_light",
+"x": 41,
+"y": 5
+}
+],
+"decals": [
+{
+"spr": "hazard",
+"x": 41,
+"y": 9
+}
+],
+"events": [
+{
+"id": "arrive",
+"x": 0,
+"y": 0,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "hall_entered",
+"value": true
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제9장",
+"title": "반향 회랑",
+"sub": "핵심 전실 앞",
+"recap": [
+"07의 마지막 녹음: «내 목소리에 대답하지 마. 그건 내가 아니야.»",
+"핵심 코일이 도는 한, 신호는 계속 '나'를 만든다."
+]
+}
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "좁은 회랑에 사람 키를 훌쩍 넘는 형체들이 줄지어 서 있다. 모두 고개를 늘어뜨린 채 움직이지 않는다."
+},
+{
+"op": "text",
+"who": "",
+"text": "머리가 있어야 할 자리마다 잡음이 낮게 끓고 있다. 잠든 숨소리처럼."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…실패한 재구성체들이야. 나보다 먼저 만들어지고, 여기 버려진."
+},
+{
+"op": "camera",
+"x": 24,
+"y": 8,
+"target": null,
+"frames": 90
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "foresee",
+"text": "…바닥에 내 발자국이 빛났어. 11초 앞의 내가 지나간 자리만 밟았어. 한 칸이라도 벗어나자, 그것들이 고개를 들었어.",
+"frames": 660,
+"show": true,
+"short": "빛나는 발자국만 밟는다 — 벗어나면 깨어난다"
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 60
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "11초 앞의 나를 따라가라는 거야. …지금까지 내가 해 온 것처럼."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "notify",
+"text": "미래의 내가 남긴 발자국은 11초 뒤에 사라진다 · 발자국 위만 걸을 것",
+"icon": "radio"
+},
+{
+"op": "sw",
+"name": "hall_live",
+"value": true
+},
+{
+"op": "checkpoint"
+}
+],
+"cond": {
+"nsw": "hall_entered"
+}
+}
+]
+},
+{
+"id": "save_hall",
+"x": 3,
+"y": 5,
+"name": "save_hall",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "hall_locker",
+"x": 8,
+"y": 5,
+"name": "hall_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "future_me",
+"x": 10,
+"y": 8,
+"name": "future_me",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "hall_live",
+"nsw": "hall_done"
+},
+"sheet": "ghost_hero",
+"priority": "below",
+"through": true,
+"dir": "right",
+"opacity": 190,
+"jitter": 0.1,
+"trail": true,
+"move": {
+"type": "route",
+"route": [
+"opacity:0",
+"warp:10,8",
+"turn_right",
+"wait:30",
+"opacity:120",
+"wait:6",
+"opacity:190",
+"wait:20",
+"right",
+"right",
+"right",
+"up",
+"up",
+"up",
+"up",
+"right",
+"right",
+"right",
+"right",
+"right",
+"down",
+"down",
+"down",
+"down",
+"down",
+"down",
+"down",
+"right",
+"right",
+"right",
+"right",
+"right",
+"up",
+"up",
+"up",
+"up",
+"up",
+"right",
+"right",
+"right",
+"right",
+"down",
+"down",
+"down",
+"right",
+"right",
+"right",
+"right",
+"up",
+"up",
+"up",
+"up",
+"right",
+"right",
+"right",
+"down",
+"down",
+"down",
+"right",
+"right",
+"right",
+"wait:20",
+"opacity:110",
+"wait:10",
+"opacity:0",
+"wait:200"
+],
+"repeat": true,
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "sleeper0",
+"x": 15,
+"y": 6,
+"name": "sleeper0",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "down",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_down"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper1",
+"x": 16,
+"y": 9,
+"name": "sleeper1",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "left",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_left"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper2",
+"x": 21,
+"y": 7,
+"name": "sleeper2",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "right",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_right"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper3",
+"x": 20,
+"y": 12,
+"name": "sleeper3",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "up",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_up"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper4",
+"x": 25,
+"y": 9,
+"name": "sleeper4",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "down",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_down"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper5",
+"x": 26,
+"y": 4,
+"name": "sleeper5",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "left",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_left"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper6",
+"x": 29,
+"y": 7,
+"name": "sleeper6",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "right",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_right"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper7",
+"x": 33,
+"y": 9,
+"name": "sleeper7",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "up",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_up"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper8",
+"x": 29,
+"y": 11,
+"name": "sleeper8",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "down",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_down"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "sleeper9",
+"x": 35,
+"y": 4,
+"name": "sleeper9",
+"pages": [
+{
+"cond": {
+"nsw": "hall_done"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "left",
+"jitter": 0.05,
+"footstep": "mstep",
+"monster": {
+"dormant": true,
+"sight": 6,
+"speed": 1.3,
+"chase_speed": 2.45,
+"idle": "route",
+"route": [
+"wait:400",
+"turn_left"
+],
+"react": 40,
+"lose_time": 200,
+"max_chase": 360,
+"sound": "static_breath",
+"no_mimic": true,
+"chase_sheet": "receiver_chase",
+"stun_sheet": "receiver_still"
+}
+}
+]
+},
+{
+"id": "hall_end_40_7",
+"x": 40,
+"y": 7,
+"name": "hall_end_40_7",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "hall_hall_end_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_live",
+"value": false
+},
+{
+"op": "objective",
+"id": "h_cross"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.5
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 잡음이 한꺼번에 잦아든다. 돌아보니 형체들은 처음처럼 고개를 늘어뜨리고 서 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…통과했어. 11초 앞의 내가 없었다면 못 했을 거야."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "그런데 그는… 저 문 너머까지는 가지 않았어. 발자국이 여기서 끊겨."
+}
+],
+"cond": {
+"nsw": "hall_hall_end_done"
+}
+}
+]
+},
+{
+"id": "hall_end_40_8",
+"x": 40,
+"y": 8,
+"name": "hall_end_40_8",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "hall_hall_end_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_live",
+"value": false
+},
+{
+"op": "objective",
+"id": "h_cross"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.5
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 잡음이 한꺼번에 잦아든다. 돌아보니 형체들은 처음처럼 고개를 늘어뜨리고 서 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…통과했어. 11초 앞의 내가 없었다면 못 했을 거야."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "그런데 그는… 저 문 너머까지는 가지 않았어. 발자국이 여기서 끊겨."
+}
+],
+"cond": {
+"nsw": "hall_hall_end_done"
+}
+}
+]
+},
+{
+"id": "hall_end_40_9",
+"x": 40,
+"y": 9,
+"name": "hall_end_40_9",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "hall_hall_end_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "hall_live",
+"value": false
+},
+{
+"op": "objective",
+"id": "h_cross"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.5
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.8,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 잡음이 한꺼번에 잦아든다. 돌아보니 형체들은 처음처럼 고개를 늘어뜨리고 서 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…통과했어. 11초 앞의 내가 없었다면 못 했을 거야."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "그런데 그는… 저 문 너머까지는 가지 않았어. 발자국이 여기서 끊겨."
+}
+],
+"cond": {
+"nsw": "hall_hall_end_done"
+}
+}
+]
+},
+{
+"id": "core_gate",
+"x": 43,
+"y": 5,
+"name": "core_gate",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"hint": "핵심 전실",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "fade_out",
+"frames": 30
+},
+{
+"op": "transfer",
+"map": "final",
+"x": 7,
+"y": 20,
+"fade": "black",
+"se": null,
+"dir": "up"
+}
+]
+}
+]
+}
+],
+"lights": [
+{
+"x": 5,
+"y": 8,
+"r": 80,
+"color": [
+90,
+200,
+170
+],
+"flicker": 0.0
+},
+{
+"x": 5,
+"y": 6,
+"r": 50,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.3
+},
+{
+"x": 10,
+"y": 8,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 13,
+"y": 5,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 18,
+"y": 4,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 18,
+"y": 10,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 23,
+"y": 11,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 24,
+"y": 6,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 27,
+"y": 9,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 31,
+"y": 7,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 34,
+"y": 6,
+"r": 60,
+"color": [
+60,
+120,
+140
+],
+"flicker": 0.25
+},
+{
+"x": 14,
+"y": 12,
+"r": 70,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.35
+},
+{
+"x": 22,
+"y": 3,
+"r": 70,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.35
+},
+{
+"x": 30,
+"y": 12,
+"r": 70,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.35
+},
+{
+"x": 36,
+"y": 6,
+"r": 70,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.35
+},
+{
+"x": 42,
+"y": 8,
+"r": 90,
+"color": [
+200,
+70,
+50
+],
+"flicker": 0.3
+}
+],
+"regions": [
+{
+"name": "회랑 입구",
+"rect": [
+2,
+5,
+7,
+6
+]
+},
+{
+"name": "반향 회랑",
+"rect": [
+10,
+2,
+28,
+12
+]
+},
+{
+"name": "핵심 문 앞",
+"rect": [
+40,
+6,
+6,
+5
+]
+}
+],
+"block": [],
+"ambient": [
+26,
+24,
+34
+],
+"bgm": "core",
+"bgs": "tone_final",
+"bgs_vol": 0.7,
+"card": [
+"반향 회랑",
+"핵심 전실 앞"
+],
+"echo_hall": {
+"rect": [
+10,
+2,
+28,
+12
+],
+"safe": [
+[
+9,
+8
+],
+[
+10,
+8
+],
+[
+11,
+8
+],
+[
+12,
+8
+],
+[
+13,
+4
+],
+[
+13,
+5
+],
+[
+13,
+6
+],
+[
+13,
+7
+],
+[
+13,
+8
+],
+[
+14,
+4
+],
+[
+15,
+4
+],
+[
+16,
+4
+],
+[
+17,
+4
+],
+[
+18,
+4
+],
+[
+18,
+5
+],
+[
+18,
+6
+],
+[
+18,
+7
+],
+[
+18,
+8
+],
+[
+18,
+9
+],
+[
+18,
+10
+],
+[
+18,
+11
+],
+[
+19,
+11
+],
+[
+20,
+11
+],
+[
+21,
+11
+],
+[
+22,
+11
+],
+[
+23,
+6
+],
+[
+23,
+7
+],
+[
+23,
+8
+],
+[
+23,
+9
+],
+[
+23,
+10
+],
+[
+23,
+11
+],
+[
+24,
+6
+],
+[
+25,
+6
+],
+[
+26,
+6
+],
+[
+27,
+6
+],
+[
+27,
+7
+],
+[
+27,
+8
+],
+[
+27,
+9
+],
+[
+28,
+9
+],
+[
+29,
+9
+],
+[
+30,
+9
+],
+[
+31,
+5
+],
+[
+31,
+6
+],
+[
+31,
+7
+],
+[
+31,
+8
+],
+[
+31,
+9
+],
+[
+32,
+5
+],
+[
+33,
+5
+],
+[
+34,
+5
+],
+[
+34,
+6
+],
+[
+34,
+7
+],
+[
+34,
+8
+],
+[
+35,
+8
+],
+[
+36,
+8
+],
+[
+37,
+8
+],
+[
+38,
+8
+],
+[
+39,
+8
+]
+],
+"sw": "hall_live"
+}
+}

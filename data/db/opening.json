@@ -1,0 +1,235 @@
+[
+ {
+  "op": "bgs",
+  "name": "opening_normal",
+  "vol": 0.8
+ },
+ {
+  "op": "stamp",
+  "text": "중앙 통제실 · 야간 근무  02:15:41"
+ },
+ {
+  "op": "wait",
+  "frames": 90
+ },
+ {
+  "op": "line",
+  "voice": "o_rising",
+  "who": "통제실 · 계측 담당",
+  "text": "B-3 코일 출력, 또 올라가요."
+ },
+ {
+  "op": "line",
+  "voice": "b_howmuch",
+  "who": "통제실 · 당직 책임자",
+  "text": "얼마나?"
+ },
+ {
+  "op": "line",
+  "voice": "o_double",
+  "who": "통제실 · 계측 담당",
+  "text": "10분 만에 두 배예요. 허용치 거의 다 왔어요."
+ },
+ {
+  "op": "line",
+  "voice": "o_call07",
+  "who": "통제실 · 당직 책임자",
+  "text": "07 불러 봐."
+ },
+ {
+  "op": "line",
+  "voice": "o_comms_call",
+  "who": "통제실 · 통신 담당",
+  "text": "07, 통제실. 지금 어디예요?"
+ },
+ {
+  "op": "line",
+  "voice": "o_07_where",
+  "who": "정비 기사 07 (무전)",
+  "text": "격납실 도착했어요. 차단 패널 열었어요."
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_order",
+  "who": "통제실 · 당직 책임자",
+  "text": "회선 끊는 대로 바로 보고해. 다른 건 건드리지 말고."
+ },
+ {
+  "op": "line",
+  "voice": "o_07_ok",
+  "who": "정비 기사 07 (무전)",
+  "text": "알겠습니다. 금방 끝나요."
+ },
+ {
+  "op": "stamp",
+  "text": "중앙 통제실 · 야간 근무  02:16:08"
+ },
+ {
+  "op": "line",
+  "voice": "p_hear",
+  "who": "정비 기사 07 (무전)",
+  "text": "통제실, 들립니까?"
+ },
+ {
+  "op": "line",
+  "voice": "o_comms_yes",
+  "who": "통제실 · 통신 담당",
+  "text": "네, 들려요. 말씀하세요."
+ },
+ {
+  "op": "line",
+  "voice": "o_comms_no",
+  "who": "통제실 · 통신 담당",
+  "text": "07? 응답이 없어요."
+ },
+ {
+  "op": "line",
+  "voice": "o_comms_log",
+  "who": "통제실 · 통신 담당",
+  "text": "이상한데요. 방금 무전, 송신 기록이 없어요. 수신 기록만 있어요."
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_what",
+  "who": "통제실 · 당직 책임자",
+  "text": "무슨 소리야. 다 같이 들었잖아."
+ },
+ {
+  "op": "line",
+  "voice": "p_hear",
+  "who": "정비 기사 07 (무전)",
+  "text": "통제실, 들립니까?"
+ },
+ {
+  "op": "line",
+  "voice": "o_same",
+  "who": "통제실 · 계측 담당",
+  "text": "방금이랑 똑같아요. 숨소리까지."
+ },
+ {
+  "op": "line",
+  "voice": "o_eleven",
+  "who": "통제실 · 통신 담당",
+  "text": "11초요. 수신이 송신보다 11초 먼저 들어왔어요."
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_out",
+  "who": "통제실 · 당직 책임자",
+  "text": "07! 당장 손 놓고 올라와!"
+ },
+ {
+  "op": "line",
+  "voice": "o_over",
+  "who": "통제실 · 계측 담당",
+  "text": "코일 출력, 한계치 넘었어요!"
+ },
+ {
+  "op": "se",
+  "name": "rumble_heavy"
+ },
+ {
+  "op": "glitch",
+  "frames": 30
+ },
+ {
+  "op": "bgs",
+  "name": "opening_warning",
+  "vol": 0.9
+ },
+ {
+  "op": "alarm",
+  "on": true
+ },
+ {
+  "op": "line",
+  "voice": "pa_warning",
+  "who": "시설 방송",
+  "text": "경고.",
+  "kind": "방송"
+ },
+ {
+  "op": "line",
+  "voice": "pa_emergency",
+  "who": "시설 방송",
+  "text": "시설 내부 비상 상황이 감지되었습니다.",
+  "kind": "방송"
+ },
+ {
+  "op": "line",
+  "voice": "pa_evacuate",
+  "who": "시설 방송",
+  "text": "모든 인원은 지정된 대피 구역으로 이동하십시오.",
+  "kind": "방송"
+ },
+ {
+  "op": "line",
+  "voice": "staff_door",
+  "who": "대피 중인 직원",
+  "text": "왜 안 열려!"
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_power",
+  "who": "통제실 · 당직 책임자",
+  "text": "주전원이 나가서 잠긴 거야. 수동 개방 키 가져와!"
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_07",
+  "who": "통제실 · 당직 책임자",
+  "text": "07, 응답해. 07!"
+ },
+ {
+  "op": "black",
+  "on": true
+ },
+ {
+  "op": "alarm",
+  "on": false
+ },
+ {
+  "op": "clear"
+ },
+ {
+  "op": "stamp",
+  "text": "지하 B-3 · 격납실  02:16:24"
+ },
+ {
+  "op": "line",
+  "voice": "o_lead_07_r",
+  "who": "당직 책임자 (무전)",
+  "text": "07, 응답해. 07!"
+ },
+ {
+  "op": "line",
+  "voice": "o_07_hurt",
+  "who": "정비 기사 07",
+  "text": "…통제실…"
+ },
+ {
+  "op": "line",
+  "voice": "last_listen",
+  "who": "무전기",
+  "text": "듣고 있다면…"
+ },
+ {
+  "op": "line",
+  "voice": "last_power",
+  "who": "무전기",
+  "text": "전력을… 비상 발전기를…"
+ },
+ {
+  "op": "line",
+  "voice": "last_never",
+  "who": "무전기",
+  "text": "그리고 절대로…"
+ },
+ {
+  "op": "clear"
+ },
+ {
+  "op": "wait",
+  "frames": 90
+ }
+]

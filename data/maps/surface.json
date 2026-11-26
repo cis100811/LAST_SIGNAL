@@ -1,0 +1,642 @@
+{
+"id": "surface",
+"name": "지상 · 비상 출구",
+"w": 26,
+"h": 16,
+"legend": {
+"a": "w_block",
+"b": "f_outdoor"
+},
+"terrain": [
+"                          ",
+"                          ",
+"                          ",
+" aaaaaaaaaaaaaaaaaaaaaaaa ",
+"aaaaaaaaaaaaaaaaaaaaaaaaaa",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+"abbbbbbbbbbbbbbbbbbbbbbbba",
+" aaaaaaaaaaaaaaaaaaaaaaaa "
+],
+"objects": [
+{
+"spr": "sign_exit",
+"x": 8,
+"y": 2
+},
+{
+"spr": "emergency_light",
+"x": 5,
+"y": 2
+},
+{
+"spr": "drum_blue",
+"x": 2,
+"y": 5
+},
+{
+"spr": "crate_stack",
+"x": 1,
+"y": 6
+},
+{
+"spr": "crate",
+"x": 22,
+"y": 5
+}
+],
+"decals": [
+{
+"spr": "hazard",
+"x": 9,
+"y": 9,
+"dx": 0
+},
+{
+"spr": "hazard",
+"x": 13,
+"y": 9,
+"dx": 0
+},
+{
+"spr": "hazard",
+"x": 17,
+"y": 9,
+"dx": 0
+},
+{
+"spr": "hazard",
+"x": 21,
+"y": 9,
+"dx": 0
+},
+{
+"spr": "puddle1",
+"x": 12,
+"y": 11
+},
+{
+"spr": "crack",
+"x": 17,
+"y": 12
+}
+],
+"events": [
+{
+"id": "exit",
+"x": 7,
+"y": 4,
+"name": "exit",
+"pages": [
+{
+"img": "props/door_heavy_open",
+"trigger": "none",
+"priority": "below"
+}
+]
+},
+{
+"id": "officer",
+"x": 18,
+"y": 9,
+"name": "officer",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "ending_witness"
+},
+"sheet": "guard",
+"dir": "left",
+"priority": "same",
+"trigger": "none"
+}
+]
+},
+{
+"id": "officer2",
+"x": 20,
+"y": 10,
+"name": "officer2",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "ending_witness"
+},
+"sheet": "controller",
+"dir": "left",
+"priority": "same",
+"trigger": "none"
+}
+]
+},
+{
+"id": "ep_escape",
+"x": 0,
+"y": 0,
+"name": "ep_escape",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": false
+},
+{
+"op": "bgs",
+"name": "amb_escape",
+"vol": 0.8,
+"fade": 800
+},
+{
+"op": "bgm",
+"name": "ending_escape",
+"fade": 2000
+},
+{
+"op": "fade_in",
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"down",
+"down",
+"right",
+"right",
+"down",
+"right",
+"right",
+"right",
+"wait:40"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "",
+"text": "새벽 공기가 폐로 들어온다. 처음으로 숨을 쉬는 것 같다."
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"right",
+"right",
+"turn_down",
+"wait:60"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "if",
+"cond": {
+"var": [
+"dev",
+">=",
+2
+]
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "…통제실, 들립니까?",
+"voice": "p_hear"
+},
+{
+"op": "wait",
+"frames": 90
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.5
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "한참 뒤에야, 허리춤의 무전기가 같은 문장을 따라 한다."
+},
+{
+"op": "text",
+"who": "무전기",
+"text": "…통제실, 들립니까?",
+"face": "radio"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "…이번엔 내가 먼저였어."
+}
+],
+"else": [
+{
+"op": "se",
+"name": "static",
+"vol": 0.5
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "",
+"text": "허리춤의 무전기가 짧게 울린다."
+},
+{
+"op": "text",
+"who": "무전기",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"face": "radio"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…나는 아직 아무 말도 하지 않았어."
+}
+]
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "fade_out",
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ending",
+"id": "escape"
+}
+],
+"cond": {
+"sw": "ending_escape",
+"nsw": "ep_done"
+}
+}
+]
+},
+{
+"id": "ep_shutdown",
+"x": 0,
+"y": 0,
+"name": "ep_shutdown",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": false
+},
+{
+"op": "bgs",
+"name": "amb_shutdown",
+"vol": 0.8,
+"fade": 800
+},
+{
+"op": "bgm",
+"name": "ending_shutdown",
+"fade": 2000
+},
+{
+"op": "fade_in",
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"down",
+"down",
+"right",
+"right",
+"wait:40"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "",
+"text": "잿빛 아침. 바람 소리 말고는 아무것도 들리지 않는다."
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기를 켠다. 잡음조차 없다."
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"right",
+"right",
+"down"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "opacity",
+"target": "player",
+"value": 150,
+"frames": 90
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "…가벼워."
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"right",
+"right",
+"right"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "opacity",
+"target": "player",
+"value": 0,
+"frames": 200
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_out",
+"frames": 150
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ending",
+"id": "shutdown"
+}
+],
+"cond": {
+"sw": "ending_shutdown",
+"nsw": "ep_done"
+}
+}
+]
+},
+{
+"id": "ep_witness",
+"x": 0,
+"y": 0,
+"name": "ep_witness",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": false
+},
+{
+"op": "bgs",
+"name": "amb_witness",
+"vol": 0.8,
+"fade": 800
+},
+{
+"op": "bgm",
+"name": "ending_witness",
+"fade": 2000
+},
+{
+"op": "fade_in",
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "move",
+"target": "player",
+"route": [
+"down",
+"down",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:30"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "face",
+"target": "officer",
+"dir": "left"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "officer",
+"wait": true
+},
+{
+"op": "text",
+"who": "조사원",
+"text": "LAST SIGNAL 수신 기록, 방금 확인했습니다. …당신이 정비 기사 07입니까?",
+"face": "controller_normal"
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "…07의 마지막 11초요. 그 사람이 끝내 하지 못한 말을, 제가 대신 했어요."
+},
+{
+"op": "text",
+"who": "조사원",
+"text": "무슨 말씀이신지…",
+"face": "controller_worried"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "녹음을 들어 보세요. 대답 전에 11초 동안 아무 소리도 없을 거예요."
+},
+{
+"op": "opacity",
+"target": "player",
+"value": 0,
+"frames": 180
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "officer",
+"wait": true
+},
+{
+"op": "text",
+"who": "조사원",
+"text": "…방금 여기 누가 서 있지 않았나?",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "fade_out",
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "ending",
+"id": "witness"
+}
+],
+"cond": {
+"sw": "ending_witness",
+"nsw": "ep_done"
+}
+}
+]
+}
+],
+"lights": [
+{
+"x": 7,
+"y": 6,
+"r": 90,
+"color": [
+255,
+220,
+170
+],
+"flicker": 0.0
+}
+],
+"regions": [],
+"block": [],
+"ambient": [
+150,
+130,
+120
+],
+"bgm": null,
+"bgs": null,
+"bgs_vol": 1.0,
+"ambient_by_sw": [
+[
+"ending_escape",
+[
+190,
+150,
+130
+]
+],
+[
+"ending_shutdown",
+[
+118,
+120,
+132
+]
+],
+[
+"ending_witness",
+[
+210,
+205,
+190
+]
+]
+]
+}

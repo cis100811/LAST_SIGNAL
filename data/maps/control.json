@@ -1,0 +1,1341 @@
+{
+"id": "control",
+"name": "중앙 통제실",
+"w": 34,
+"h": 15,
+"legend": {
+"a": "w_lab",
+"b": "w_core",
+"c": "f_lab_dark",
+"d": "f_core"
+},
+"terrain": [
+"                                  ",
+"  aaaaaaaaaaaaaaaa   bbbbbbbbbbbb ",
+" aaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+" acccccccccccccccca bddddddddddddb",
+"  aaaaaaaaaaaaaaaa   bbbbbbbbbbbb ",
+"  aaaaaaaaaaaaaaaa   bbbbbbbbbbbb ",
+"                                  "
+],
+"objects": [
+{
+"spr": "console_wide",
+"x": 2,
+"y": 3
+},
+{
+"spr": "console_wide",
+"x": 6,
+"y": 3
+},
+{
+"spr": "console_wide",
+"x": 10,
+"y": 3
+},
+{
+"spr": "server0",
+"x": 14,
+"y": 3
+},
+{
+"spr": "server1",
+"x": 15,
+"y": 3
+},
+{
+"spr": "window_obs",
+"x": 4,
+"y": 1
+},
+{
+"spr": "window_obs",
+"x": 8,
+"y": 1
+},
+{
+"spr": "speaker",
+"x": 12,
+"y": 1
+},
+{
+"spr": "clock",
+"x": 14,
+"y": 1
+},
+{
+"spr": "desk_papers",
+"x": 3,
+"y": 9
+},
+{
+"spr": "table_small",
+"x": 12,
+"y": 9
+},
+{
+"spr": "cooler",
+"x": 17,
+"y": 9
+},
+{
+"spr": "emergency_light",
+"x": 2,
+"y": 1
+},
+{
+"spr": "pod",
+"x": 31,
+"y": 4
+},
+{
+"spr": "pod",
+"x": 22,
+"y": 8
+},
+{
+"spr": "console_red",
+"x": 30,
+"y": 9
+},
+{
+"spr": "cable0",
+"x": 24,
+"y": 6
+},
+{
+"spr": "cable1",
+"x": 25,
+"y": 8
+},
+{
+"spr": "cable2",
+"x": 29,
+"y": 8
+},
+{
+"spr": "emergency_light",
+"x": 31,
+"y": 1
+}
+],
+"decals": [
+{
+"spr": "papers1",
+"x": 9,
+"y": 7
+},
+{
+"spr": "hazard",
+"x": 23,
+"y": 5
+}
+],
+"events": [
+{
+"id": "exit_door",
+"x": 16,
+"y": 2,
+"name": "exit_door",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_heavy_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "b3_panel",
+"x": 23,
+"y": 2,
+"name": "b3_panel",
+"pages": [
+{
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "none",
+"priority": "same",
+"offset_y": -6
+}
+]
+},
+{
+"id": "b3_core",
+"x": 27,
+"y": 6,
+"name": "b3_core",
+"pages": [
+{
+"img": "props/core",
+"glow": "props/core_glow",
+"trigger": "none",
+"priority": "same",
+"light": {
+"r": 90,
+"color": [
+120,
+200,
+220
+],
+"flicker": 0.2,
+"dy": -40
+}
+},
+{
+"cond": {
+"sw": "op_coil"
+},
+"img": "props/core",
+"glow": "props/core_glow",
+"trigger": "none",
+"priority": "same",
+"light": {
+"r": 170,
+"color": [
+230,
+50,
+34
+],
+"flicker": 0.45,
+"dy": -40
+}
+}
+]
+},
+{
+"id": "ctl_a",
+"x": 4,
+"y": 5,
+"name": "ctl_a",
+"pages": [
+{
+"sheet": "controller",
+"dir": "up",
+"priority": "same",
+"trigger": "none",
+"move": {
+"type": "fixed",
+"speed": 2.6
+}
+}
+]
+},
+{
+"id": "ctl_b",
+"x": 8,
+"y": 5,
+"name": "ctl_b",
+"pages": [
+{
+"sheet": "controller",
+"dir": "up",
+"priority": "same",
+"trigger": "none",
+"move": {
+"type": "fixed",
+"speed": 2.6
+}
+}
+]
+},
+{
+"id": "ctl_c",
+"x": 12,
+"y": 5,
+"name": "ctl_c",
+"pages": [
+{
+"sheet": "controller",
+"dir": "up",
+"priority": "same",
+"trigger": "none",
+"move": {
+"type": "fixed",
+"speed": 2.6
+}
+}
+]
+},
+{
+"id": "lead",
+"x": 9,
+"y": 10,
+"name": "lead",
+"pages": [
+{
+"sheet": "guard",
+"dir": "up",
+"priority": "same",
+"trigger": "none",
+"move": {
+"type": "fixed",
+"speed": 2.6
+}
+}
+]
+},
+{
+"id": "staff",
+"x": 15,
+"y": 9,
+"name": "staff",
+"pages": [
+{
+"sheet": "researcher",
+"dir": "left",
+"priority": "same",
+"trigger": "none",
+"move": {
+"type": "fixed",
+"speed": 2.6
+}
+}
+]
+},
+{
+"id": "opening",
+"x": 0,
+"y": 0,
+"name": "opening",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "letterbox",
+"on": true,
+"wait": false
+},
+{
+"op": "player_visible",
+"value": false
+},
+{
+"op": "camera",
+"x": 9,
+"y": 7,
+"target": null,
+"frames": 1
+},
+{
+"op": "fade_in",
+"frames": 80
+},
+{
+"op": "title_card",
+"text": "02:15:41",
+"sub": "중앙 통제실 · 야간 근무"
+},
+{
+"op": "wait",
+"frames": 120
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 0.5
+},
+{
+"op": "face",
+"target": "ctl_b",
+"dir": "down"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "ctl_b",
+"wait": true
+},
+{
+"op": "text",
+"who": "통제실 · 계측 담당",
+"text": "B-3 코일 출력, 또 올라가요.",
+"voice": "o_rising",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "lead",
+"route": [
+"up",
+"up",
+"up",
+"turn_up"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "얼마나?",
+"voice": "b_howmuch",
+"face": "controller_determined"
+},
+{
+"op": "text",
+"who": "통제실 · 계측 담당",
+"text": "10분 만에 두 배예요. 허용치 거의 다 왔어요.",
+"voice": "o_double",
+"face": "controller_worried"
+},
+{
+"op": "face",
+"target": "lead",
+"dir": "right"
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "07 불러 봐.",
+"voice": "o_call07",
+"face": "controller_determined"
+},
+{
+"op": "text",
+"who": "통제실 · 통신 담당",
+"text": "07, 통제실. 지금 어디예요?",
+"voice": "o_comms_call",
+"face": "controller_normal"
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "정비 기사 07 (무전)",
+"face": "radio",
+"text": "격납실 도착했어요. 차단 패널 열었어요.",
+"style": "normal",
+"voice": "o_07_where"
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "회선 끊는 대로 바로 보고해. 다른 건 건드리지 말고.",
+"voice": "o_lead_order",
+"face": "controller_determined"
+},
+{
+"op": "text",
+"who": "정비 기사 07 (무전)",
+"face": "radio",
+"text": "알겠습니다. 금방 끝나요.",
+"style": "normal",
+"voice": "o_07_ok"
+},
+{
+"op": "bgs",
+"name": "opening_unsettling",
+"vol": 0.85,
+"fade": 800
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "title_card",
+"text": "02:16:08",
+"sub": ""
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 8,
+"power": 0.3,
+"wait": false
+},
+{
+"op": "text",
+"who": "정비 기사 07 (무전)",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"style": "normal",
+"voice": "p_hear"
+},
+{
+"op": "text",
+"who": "통제실 · 통신 담당",
+"text": "네, 들려요. 말씀하세요.",
+"voice": "o_comms_yes",
+"face": "controller_normal"
+},
+{
+"op": "wait",
+"frames": 80
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "ctl_c",
+"wait": true
+},
+{
+"op": "text",
+"who": "통제실 · 통신 담당",
+"text": "07? 응답이 없어요.",
+"voice": "o_comms_no",
+"face": "controller_worried"
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "통신 콘솔: «02:16:08 수신 — 정비 07» · 송신 기록 없음"
+},
+{
+"op": "text",
+"who": "통제실 · 통신 담당",
+"text": "이상한데요. 방금 무전, 송신 기록이 없어요. 수신 기록만 있어요.",
+"voice": "o_comms_log",
+"face": "controller_worried"
+},
+{
+"op": "face",
+"target": "lead",
+"dir": "up"
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "무슨 소리야. 다 같이 들었잖아.",
+"voice": "o_lead_what",
+"face": "controller_determined"
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "정비 기사 07 (무전)",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"style": "normal",
+"voice": "p_hear"
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "통신 콘솔: «02:16:19 송신 — 정비 07»"
+},
+{
+"op": "face",
+"target": "ctl_a",
+"dir": "right"
+},
+{
+"op": "face",
+"target": "ctl_b",
+"dir": "right"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "ctl_b",
+"wait": true
+},
+{
+"op": "text",
+"who": "통제실 · 계측 담당",
+"text": "방금이랑 똑같아요. 숨소리까지.",
+"voice": "o_same",
+"face": "controller_worried"
+},
+{
+"op": "text",
+"who": "통제실 · 통신 담당",
+"text": "11초요. 수신이 송신보다 11초 먼저 들어왔어요.",
+"voice": "o_eleven",
+"face": "controller_worried"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "lead",
+"wait": true
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "07! 당장 손 놓고 올라와!",
+"voice": "o_lead_out",
+"style": "danger",
+"face": "controller_determined"
+},
+{
+"op": "se",
+"name": "rumble_heavy",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 50,
+"wait": false
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+255,
+255,
+255
+],
+"frames": 10,
+"wait": false
+},
+{
+"op": "face",
+"target": "ctl_a",
+"dir": "down"
+},
+{
+"op": "face",
+"target": "ctl_b",
+"dir": "down"
+},
+{
+"op": "face",
+"target": "ctl_c",
+"dir": "down"
+},
+{
+"op": "text",
+"who": "통제실 · 계측 담당",
+"text": "코일 출력, 한계치 넘었어요!",
+"voice": "o_over",
+"style": "danger",
+"face": "controller_worried"
+},
+{
+"op": "se",
+"name": "flicker",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+14,
+14,
+20
+],
+"frames": 4
+},
+{
+"op": "wait",
+"frames": 14
+},
+{
+"op": "ambient",
+"color": [
+70,
+82,
+96
+],
+"frames": 6
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "ambient",
+"color": [
+10,
+10,
+14
+],
+"frames": 3
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "alarm",
+"vol": 0.8
+},
+{
+"op": "bgs",
+"name": "opening_warning",
+"vol": 0.9,
+"fade": 800
+},
+{
+"op": "sw",
+"name": "op_alarm",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+150,
+0,
+0,
+60
+],
+"frames": 20,
+"wait": false
+},
+{
+"op": "ambient",
+"color": [
+90,
+30,
+30
+],
+"frames": 20
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "경고.",
+"voice": "pa_warning"
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "시설 내부 비상 상황이 감지되었습니다.",
+"voice": "pa_emergency"
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "모든 인원은 지정된 대피 구역으로 이동하십시오.",
+"voice": "pa_evacuate"
+},
+{
+"op": "bgs",
+"name": "opening_chaos",
+"vol": 1.0,
+"fade": 800
+},
+{
+"op": "move",
+"target": "staff",
+"route": [
+"speed:4",
+"right",
+"up",
+"up",
+"up",
+"up",
+"up",
+"up",
+"turn_up"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "ctl_c",
+"route": [
+"speed:4",
+"wait:14",
+"turn_right",
+"wait:6",
+"up",
+"right",
+"right",
+"right",
+"right",
+"right",
+"turn_left"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "lead",
+"route": [
+"speed:4",
+"wait:6",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"up",
+"up",
+"turn_up"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "ctl_b",
+"route": [
+"speed:4",
+"wait:24",
+"turn_down",
+"wait:8",
+"down",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"up",
+"turn_up"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "ctl_a",
+"route": [
+"speed:4",
+"wait:38",
+"turn_down",
+"wait:6",
+"down",
+"down",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"up",
+"up",
+"turn_up"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "balloon",
+"kind": "anger",
+"target": "staff",
+"wait": true
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "대피 중인 직원",
+"text": "왜 안 열려!",
+"voice": "staff_door",
+"style": "danger"
+},
+{
+"op": "face",
+"target": "lead",
+"dir": "left"
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "주전원이 나가서 잠긴 거야. 수동 개방 키 가져와!",
+"voice": "o_lead_power",
+"face": "controller_determined"
+},
+{
+"op": "face",
+"target": "lead",
+"dir": "down"
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "통제실 · 당직 책임자",
+"text": "07, 응답해. 07!",
+"voice": "o_lead_07",
+"face": "controller_worried"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.5
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "fade_out",
+"frames": 40
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 0,
+"wait": false
+},
+{
+"op": "sw",
+"name": "op_alarm",
+"value": false
+},
+{
+"op": "bgs",
+"name": null,
+"vol": 1.0,
+"fade": 800
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "set_pos",
+"target": "player",
+"x": 23,
+"y": 4,
+"persist": false,
+"dir": "up"
+},
+{
+"op": "player_visible",
+"value": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 1
+},
+{
+"op": "ambient",
+"color": [
+12,
+12,
+18
+],
+"frames": 1
+},
+{
+"op": "sw",
+"name": "op_spark",
+"value": true
+},
+{
+"op": "fade_in",
+"frames": 30
+},
+{
+"op": "title_card",
+"text": "02:16:24",
+"sub": "지하 B-3 · 격납실 · 정비 기사 07"
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+255,
+236,
+190
+],
+"frames": 6,
+"wait": false
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 12,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "se",
+"name": "spark",
+"vol": 0.5
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "당직 책임자 (무전)",
+"face": "radio",
+"text": "07, 응답해. 07!",
+"style": "normal",
+"voice": "o_lead_07_r"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_hurt",
+"text": "…통제실…",
+"voice": "o_07_hurt"
+},
+{
+"op": "text",
+"who": "",
+"text": "손끝이 타는 듯이 저리다. 몸이 말을 듣지 않는다. 열어 둔 패널 안에서 아직 불꽃이 튄다."
+},
+{
+"op": "sw",
+"name": "op_coil",
+"value": true
+},
+{
+"op": "se",
+"name": "core",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 16,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "face",
+"target": "player",
+"dir": "right"
+},
+{
+"op": "text",
+"who": "",
+"text": "격납실 안쪽에서 코일이 붉게 맥동한다. 무전기에 잡음이 차오른다."
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "무전기",
+"face": "radio",
+"text": "듣고 있다면…",
+"style": "normal",
+"voice": "last_listen"
+},
+{
+"op": "text",
+"who": "",
+"text": "내 목소리다. 나는 아직 아무 말도 하지 않았다."
+},
+{
+"op": "text",
+"who": "무전기",
+"face": "radio",
+"text": "전력을… 비상 발전기를…",
+"style": "normal",
+"voice": "last_power"
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "무전기",
+"face": "radio",
+"text": "그리고 절대로…",
+"style": "normal",
+"voice": "last_never"
+},
+{
+"op": "se",
+"name": "stinger",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+160,
+0,
+0
+],
+"frames": 18,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.4,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 12
+},
+{
+"op": "fade_out",
+"frames": 6
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": false
+},
+{
+"op": "sw",
+"name": "op_spark",
+"value": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "title_card",
+"text": "여섯 시간 후",
+"sub": ""
+},
+{
+"op": "bgs",
+"name": "opening_wakeup",
+"vol": 0.8,
+"fade": 800
+},
+{
+"op": "wait",
+"frames": 150
+},
+{
+"op": "sw",
+"name": "opening_done",
+"value": true
+},
+{
+"op": "transfer",
+"map": "central",
+"x": 24,
+"y": 27,
+"fade": "none",
+"se": null,
+"dir": "up"
+}
+],
+"cond": {
+"nsw": "opening_done"
+}
+}
+]
+}
+],
+"lights": [
+{
+"x": 5,
+"y": 5,
+"r": 110,
+"color": [
+120,
+200,
+210
+],
+"flicker": 0.0
+},
+{
+"x": 11,
+"y": 5,
+"r": 110,
+"color": [
+120,
+200,
+210
+],
+"flicker": 0.0
+},
+{
+"x": 9,
+"y": 8,
+"r": 140,
+"color": [
+230,
+236,
+240
+],
+"flicker": 0.02
+},
+{
+"x": 23,
+"y": 3,
+"r": 60,
+"color": [
+255,
+210,
+150
+],
+"flicker": 0.6,
+"sw": "op_spark"
+},
+{
+"x": 31,
+"y": 3,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.4
+}
+],
+"regions": [],
+"block": [
+[
+26,
+5
+],
+[
+27,
+5
+],
+[
+28,
+5
+],
+[
+26,
+6
+],
+[
+28,
+6
+]
+],
+"ambient": [
+70,
+82,
+96
+],
+"bgm": null,
+"bgs": "opening_normal",
+"bgs_vol": 0.8,
+"skip": {
+"map": "central",
+"x": 24,
+"y": 27,
+"dir": 8,
+"switches": []
+}
+}

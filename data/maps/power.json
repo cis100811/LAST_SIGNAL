@@ -1,0 +1,1859 @@
+{
+"id": "power",
+"name": "발전 구역",
+"w": 44,
+"h": 35,
+"legend": {
+"a": "w_metal",
+"b": "w_concrete",
+"c": "f_grate",
+"d": "f_concrete",
+"e": "f_concrete_dark",
+"f": "w_block",
+"g": "f_metal"
+},
+"terrain": [
+"                                            ",
+"                                            ",
+"  aaaa   bbbbbbbbbb   aaaaaaaaaaaaaaaaaa    ",
+" aaaaaa bbbbbbbbbbbb aaaaaaaaaaaaaaaaaaaa   ",
+" acccca bddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" accccaaaddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" accccaaaddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" acccccccddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" accccaaaddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" accccaabddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" acccca bddddddddddb aeeeeeeeeeeeeeeeeeea   ",
+" acccca  bbbbbbbbbb  aeeeeeeeeeeeeeeeeeea   ",
+" acccca  aaaaaaaaaa  aeeeeeeeeeeeeeeeeeea   ",
+" acccca aaaaaaaaaaaa aeeeeeeeeeeeeeeeeeea   ",
+" acccca aeeeeeeeeeea aeeeeeeeeeeeeeeeeeea   ",
+" accccaaaeeeeeeeeeeaaaeeeeeeeeeeeeeeeeeea   ",
+" accccaaaeeeeeeeeeeaaaeeeeeeeeeeeeeeeeeea   ",
+" accccccceeeeeeeeeeeeeeeeeeeeeeeeeeeeeeea   ",
+" accccaaaeeeeeeeeeeaaaeeeeeeeeeeeeeeeeeea   ",
+" accccaaaeeeeeeeeeeaaaeeeeeeeeeeeeeeeeeea   ",
+" acccca aeeeeeeeeeea aeeeeeeeeeeeeeeeeeea   ",
+" acccca  aaaaaaaaaa   aaaaaaaaaeaaaaaaaa    ",
+" acccca  aaaaaaaaaa   fffffffffeffffffff    ",
+" acccca aaaaaaaaaaaa ffffffffffefffffffff   ",
+" acccca agggggggggga fccccccccccccccccccf   ",
+" accccaaagggggggggga fccccccccccccccccccf   ",
+" accccaaaggggggggggaaaccccccccccccccccccf   ",
+" acccccccggggggggggaaaccccccccccccccccccf   ",
+" accccaaagggggggggggggccccccccccccccccccf   ",
+" accccaaaggggggggggaaaccccccccccccccccccf   ",
+" acccca aggggggggggaafccccccccccccccccccf   ",
+" acccca agggggggggga fccccccccccccccccccf   ",
+"  aaaa   aaaaaaaaaa   ffffffffffffffffff    ",
+"  aaaa   aaaaaaaaaa   ffffffffffffffffff    ",
+"                                            "
+],
+"objects": [
+{
+"spr": "pipes_h",
+"x": 2,
+"y": 2
+},
+{
+"spr": "pipes_h",
+"x": 3,
+"y": 2
+},
+{
+"spr": "pipes_h",
+"x": 5,
+"y": 2
+},
+{
+"spr": "emergency_light",
+"x": 2,
+"y": 2
+},
+{
+"spr": "drum_red",
+"x": 2,
+"y": 31
+},
+{
+"spr": "crate",
+"x": 5,
+"y": 31
+},
+{
+"spr": "cable0",
+"x": 3,
+"y": 12
+},
+{
+"spr": "cable2",
+"x": 4,
+"y": 20
+},
+{
+"spr": "desk_papers",
+"x": 13,
+"y": 4
+},
+{
+"spr": "chair_up",
+"x": 14,
+"y": 5,
+"solid": false
+},
+{
+"spr": "shelf",
+"x": 16,
+"y": 8
+},
+{
+"spr": "locker",
+"x": 18,
+"y": 4
+},
+{
+"spr": "table_small",
+"x": 10,
+"y": 9
+},
+{
+"spr": "poster2",
+"x": 15,
+"y": 2
+},
+{
+"spr": "fuel_tank",
+"x": 9,
+"y": 14
+},
+{
+"spr": "fuel_tank",
+"x": 12,
+"y": 14
+},
+{
+"spr": "drum_yellow",
+"x": 17,
+"y": 14
+},
+{
+"spr": "drum_yellow",
+"x": 18,
+"y": 15
+},
+{
+"spr": "drum_red",
+"x": 9,
+"y": 20
+},
+{
+"spr": "pipes_h",
+"x": 15,
+"y": 12
+},
+{
+"spr": "pipes_h",
+"x": 16,
+"y": 12
+},
+{
+"spr": "console_off",
+"x": 9,
+"y": 24
+},
+{
+"spr": "server0",
+"x": 12,
+"y": 24
+},
+{
+"spr": "server1",
+"x": 13,
+"y": 24
+},
+{
+"spr": "filing",
+"x": 17,
+"y": 24
+},
+{
+"spr": "chair_up",
+"x": 10,
+"y": 25,
+"solid": false
+},
+{
+"spr": "cable1",
+"x": 14,
+"y": 28
+},
+{
+"spr": "fuel_tank",
+"x": 23,
+"y": 4
+},
+{
+"spr": "drum_blue",
+"x": 38,
+"y": 4
+},
+{
+"spr": "drum_blue",
+"x": 39,
+"y": 5
+},
+{
+"spr": "crate_stack",
+"x": 22,
+"y": 19
+},
+{
+"spr": "crate",
+"x": 23,
+"y": 20
+},
+{
+"spr": "shelf_empty",
+"x": 36,
+"y": 18
+},
+{
+"spr": "console",
+"x": 34,
+"y": 4
+},
+{
+"spr": "pipes_h",
+"x": 25,
+"y": 2
+},
+{
+"spr": "pipes_h",
+"x": 26,
+"y": 2
+},
+{
+"spr": "pipes_h",
+"x": 27,
+"y": 2
+},
+{
+"spr": "pipes_h",
+"x": 33,
+"y": 2
+},
+{
+"spr": "emergency_light",
+"x": 30,
+"y": 2
+},
+{
+"spr": "sign_exit",
+"x": 22,
+"y": 2
+},
+{
+"spr": "cable0",
+"x": 28,
+"y": 13
+},
+{
+"spr": "cable1",
+"x": 32,
+"y": 13
+},
+{
+"spr": "cable2",
+"x": 30,
+"y": 15
+},
+{
+"spr": "speaker",
+"x": 28,
+"y": 2
+},
+{
+"spr": "panel_wall",
+"x": 35,
+"y": 2
+},
+{
+"spr": "vent",
+"x": 37,
+"y": 2
+},
+{
+"spr": "cctv",
+"x": 39,
+"y": 2
+},
+{
+"spr": "cable0",
+"x": 31,
+"y": 7
+},
+{
+"spr": "cable2",
+"x": 33,
+"y": 6
+},
+{
+"spr": "cable1",
+"x": 36,
+"y": 12
+},
+{
+"spr": "pipes_h",
+"x": 23,
+"y": 22
+},
+{
+"spr": "pipes_h",
+"x": 24,
+"y": 22
+},
+{
+"spr": "pipes_h",
+"x": 36,
+"y": 22
+},
+{
+"spr": "pipes_h",
+"x": 37,
+"y": 22
+},
+{
+"spr": "server2",
+"x": 24,
+"y": 24
+},
+{
+"spr": "server0",
+"x": 25,
+"y": 24
+},
+{
+"spr": "drum_red",
+"x": 39,
+"y": 30
+},
+{
+"spr": "crate_stack",
+"x": 38,
+"y": 24
+},
+{
+"spr": "cable0",
+"x": 28,
+"y": 27
+},
+{
+"spr": "cable1",
+"x": 33,
+"y": 29
+},
+{
+"spr": "panel_wall",
+"x": 26,
+"y": 22
+},
+{
+"spr": "panel_wall",
+"x": 28,
+"y": 22
+},
+{
+"spr": "cctv",
+"x": 38,
+"y": 22
+},
+{
+"spr": "cable2",
+"x": 29,
+"y": 26
+},
+{
+"spr": "cable0",
+"x": 26,
+"y": 28
+}
+],
+"decals": [
+{
+"spr": "blood_trail",
+"x": 2,
+"y": 24,
+"rot": 90
+},
+{
+"spr": "footprints",
+"x": 3,
+"y": 10
+},
+{
+"spr": "puddle0",
+"x": 12,
+"y": 18
+},
+{
+"spr": "hazard",
+"x": 14,
+"y": 20
+},
+{
+"spr": "hazard",
+"x": 28,
+"y": 12
+},
+{
+"spr": "hazard",
+"x": 30,
+"y": 12
+},
+{
+"spr": "blood0",
+"x": 36,
+"y": 14
+},
+{
+"spr": "handprint",
+"x": 37,
+"y": 13
+},
+{
+"spr": "crack",
+"x": 25,
+"y": 8
+},
+{
+"spr": "crack",
+"x": 37,
+"y": 9
+},
+{
+"spr": "puddle0",
+"x": 26,
+"y": 15
+},
+{
+"spr": "papers1",
+"x": 32,
+"y": 6
+},
+{
+"spr": "footprints",
+"x": 26,
+"y": 17
+},
+{
+"spr": "puddle1",
+"x": 30,
+"y": 29
+},
+{
+"spr": "blood3",
+"x": 35,
+"y": 27
+},
+{
+"spr": "hazard",
+"x": 30,
+"y": 25
+},
+{
+"spr": "tape_circle",
+"x": 27,
+"y": 29
+},
+{
+"spr": "papers0",
+"x": 23,
+"y": 28
+},
+{
+"spr": "crack",
+"x": 36,
+"y": 26
+},
+{
+"spr": "crack",
+"x": 25,
+"y": 30
+}
+],
+"events": [
+{
+"id": "door_central",
+"x": 4,
+"y": 3,
+"name": "door_central",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"hint": "중앙 구역",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "power_chase"
+},
+"then": [
+{
+"op": "sw",
+"name": "power_chase_end",
+"value": true
+},
+{
+"op": "sw",
+"name": "chase_power_done",
+"value": true
+},
+{
+"op": "objective",
+"id": "c3_escape"
+}
+],
+"else": []
+},
+{
+"op": "transfer",
+"map": "central",
+"x": 45,
+"y": 23,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+]
+}
+]
+},
+{
+"id": "arrive",
+"x": 4,
+"y": 5,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cond": {
+"nsw": "power_arrived"
+},
+"cmds": [
+{
+"op": "sw",
+"name": "power_arrived",
+"value": true
+},
+{
+"op": "objective",
+"id": "c2_enter"
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "기계 기름 냄새. 아직 발전기가 식지 않은 것 같은 냄새야."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "순서대로 하자. 연료 라인의 공기를 빼고, 부하를 나누고, 그다음 시동."
+}
+]
+}
+]
+},
+{
+"id": "cor_locker",
+"x": 5,
+"y": 13,
+"name": "cor_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cor_locker2",
+"x": 5,
+"y": 24,
+"name": "cor_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "ambience",
+"x": 0,
+"y": 0,
+"name": "ambience",
+"pages": [
+{
+"trigger": "parallel",
+"priority": "below",
+"cmds": [
+{
+"op": "wait_rand",
+"min": 200,
+"max": 520
+},
+{
+"op": "se_rand",
+"names": [
+"mstep1",
+"mstep2",
+"mstep3",
+"drip1",
+"drip2",
+"metal"
+],
+"vol": 0.35
+}
+]
+}
+]
+},
+{
+"id": "save_power",
+"x": 10,
+"y": 4,
+"name": "save_power",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "shutdown_order",
+"x": 13,
+"y": 4,
+"name": "shutdown_order",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "shutdown_order"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "차단기가 떨어진 02:16:21. …그때 내 손은 패널 안에 있었어."
+}
+],
+"hint": "격리 기록"
+}
+]
+},
+{
+"id": "pw_trap",
+"x": 10,
+"y": 9,
+"name": "pw_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "pw_bat",
+"x": 17,
+"y": 10,
+"name": "pw_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "fuel_hint",
+"x": 12,
+"y": 14,
+"name": "fuel_hint",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "탱크의 연료에서 썩은 냄새가 난다. 물이 섞였다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "이 보관실의 연료는 쓸 수 없어. 중앙 창고의 밀봉 연료통을 써야 해."
+}
+],
+"hint": "연료 탱크"
+}
+]
+},
+{
+"id": "bleed",
+"x": 16,
+"y": 15,
+"name": "bleed",
+"pages": [
+{
+"img": "props/valve_red",
+"trigger": "action",
+"priority": "same",
+"hint": "압력 배출기",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "연료 라인 압력 배출기. 계기 바늘이 붉은 구간에 걸려 있다."
+},
+{
+"op": "puzzle",
+"kind": "bleed",
+"args": {
+"title": "연료 라인 압력 배출기"
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "bled",
+"value": true
+},
+{
+"op": "objective",
+"id": "c2_bleed"
+},
+{
+"op": "se",
+"name": "valve",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "라인의 공기가 빠졌다. 압력 안정."
+}
+],
+"fail": [],
+"cancel": []
+}
+}
+]
+},
+{
+"cond": {
+"sw": "bled"
+},
+"img": "props/valve_blue",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "압력은 안정 구간에 머물러 있다."
+}
+]
+}
+]
+},
+{
+"id": "loads",
+"x": 15,
+"y": 23,
+"name": "loads",
+"pages": [
+{
+"img": "props/panel_wall",
+"glow": "props/panel_wall_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"hint": "부하 배전반",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "비상 회선 부하 배전반. 명판: «출력 제한 6A — 냉각 보호 없이는 시동 불가»"
+},
+{
+"op": "puzzle",
+"kind": "breakers",
+"args": {
+"title": "비상 회선 부하 배전반",
+"hint": "스위치를 켜고 끈 뒤 «시동 검증»을 누른다. 냉각 보호는 필수, 연구 회선도 다시 살려야 한다."
+},
+"branches": {
+"ok": [
+{
+"op": "sw",
+"name": "loads_ok",
+"value": true
+},
+{
+"op": "objective",
+"id": "c2_loads"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "냉각 보호와 연구 회선만 남겼다. 5A. 제한 안쪽이야."
+}
+],
+"fail": [],
+"cancel": []
+}
+}
+]
+},
+{
+"cond": {
+"sw": "loads_ok"
+},
+"img": "props/panel_wall_on",
+"glow": "props/panel_wall_on_glow",
+"trigger": "action",
+"priority": "same",
+"offset_y": -6,
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "부하 배분 완료. 냉각 보호 2A · 연구 회선 3A."
+}
+]
+}
+]
+},
+{
+"id": "fuse_label",
+"x": 17,
+"y": 24,
+"name": "fuse_label",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "fuse_label"
+}
+],
+"hint": "퓨즈 표찰"
+}
+]
+},
+{
+"id": "generator",
+"x": 30,
+"y": 10,
+"name": "generator",
+"pages": [
+{
+"img": "props/generator",
+"glow": "props/generator_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "발전기 제어함",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": [
+"bled",
+"loads_ok"
+],
+"item": [
+"fuse",
+"fuel_can",
+"security_key"
+]
+},
+"then": [
+{
+"op": "checkpoint"
+},
+{
+"op": "foresee",
+"text": "…발전기가 돌았어. 서쪽 통로에서 그게 왔어. 남쪽 배전반 쪽으로 돌아서 정비 통로로 뛰었어.",
+"frames": 660,
+"show": true,
+"short": "서쪽 통로에서 그것이 온다 · 남쪽으로 돌아 정비 통로로"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…11초 뒤의 나야. 서쪽에서 온다. 남쪽으로 돌아서 정비 통로. 기억해."
+},
+{
+"op": "text",
+"who": "",
+"text": "제어함을 열고 퓨즈를 꽂는다. 밀봉 연료를 투입구에 붓는다."
+},
+{
+"op": "take",
+"item": "fuse",
+"n": 1
+},
+{
+"op": "take",
+"item": "fuel_can",
+"n": 1
+},
+{
+"op": "se",
+"name": "metal",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "",
+"text": "정비 열쇠를 꽂고 돌린다."
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 90,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 90
+},
+{
+"op": "sw",
+"name": "power_on",
+"value": true
+},
+{
+"op": "objective",
+"id": "c2_start"
+},
+{
+"op": "flash",
+"color": [
+255,
+240,
+200
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "bgs",
+"name": "tone_power",
+"vol": 1.0,
+"fade": 800
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…돌아간다. 비상 전원이 들어왔어."
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 0.7,
+"wait": false
+},
+{
+"op": "text",
+"who": "시설 방송",
+"face": "broadcast",
+"kind": "방송",
+"text": "관찰 세션을 계속하십시오. 관찰 세션을… 계속하십시오."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "연구동 방송? 누가 거기 있는 건가?"
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "mstep1",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 25
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep3",
+"vol": 1.0
+},
+{
+"op": "sw",
+"name": "power_chase",
+"value": true
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "hunter",
+"frames": 50
+},
+{
+"op": "se",
+"name": "monster_alert",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "서쪽 통로에 그것이 서 있다. 잡음으로 된 머리가 붉게 물들며 거세게 끓어오른다."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 30
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "저건…! 도망쳐야 해!"
+},
+{
+"op": "notify",
+"text": "Shift: 달리기 · 남쪽 배전반으로 돌아 정비 통로로 · 막히면 사물함에 숨는다",
+"icon": null
+},
+{
+"op": "chase",
+"on": true,
+"event": "hunter"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "비상 발전기. 제어함이 잠겨 있다."
+},
+{
+"op": "if",
+"cond": {
+"nsw": "bled"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "· 연료 라인에 공기가 차 있다. 연료 보관실의 압력 배출기부터."
+}
+],
+"else": []
+},
+{
+"op": "if",
+"cond": {
+"nsw": "loads_ok"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "· 부하가 정리되지 않았다. 전기 제어실의 배전반을 확인한다."
+}
+],
+"else": []
+},
+{
+"op": "if",
+"cond": {
+"noitem": "fuse"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "· 퓨즈가 없다."
+}
+],
+"else": []
+},
+{
+"op": "if",
+"cond": {
+"noitem": "fuel_can"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "· 밀봉 연료가 없다."
+}
+],
+"else": []
+}
+]
+}
+]
+},
+{
+"cond": {
+"sw": "power_on"
+},
+"img": "props/generator_on",
+"glow": "props/generator_on_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "발전기",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "발전기가 일정한 소리로 돌고 있다."
+}
+]
+}
+]
+},
+{
+"id": "gen_locker",
+"x": 39,
+"y": 10,
+"name": "gen_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "gen_console",
+"x": 34,
+"y": 4,
+"name": "gen_console",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "회선 감시 콘솔. «연구 회선: 분리 / 냉각 보호: 대기 / B-3: 응답 없음»"
+},
+{
+"op": "if",
+"cond": {
+"sw": "power_on"
+},
+"then": [
+{
+"op": "text",
+"who": "",
+"text": "«연구 회선: 통전 — 응답 수신 중»"
+},
+{
+"op": "glitch",
+"frames": 10,
+"power": 0.4,
+"wait": false
+}
+],
+"else": []
+}
+],
+"hint": "감시 콘솔"
+}
+]
+},
+{
+"id": "hunter",
+"x": 21,
+"y": 17,
+"name": "hunter",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "power_chase",
+"nsw": "power_chase_end"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.06,
+"monster": {
+"sight": 8,
+"speed": 1.6,
+"chase_speed": 2.35,
+"idle": "wander",
+"lose_time": 260,
+"despawn": true,
+"delay": 50,
+"track": 150
+}
+}
+]
+},
+{
+"id": "door_dist",
+"x": 31,
+"y": 23,
+"name": "door_dist",
+"pages": [
+{
+"img": "props/door_metal",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_metal_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "dist_locker",
+"x": 27,
+"y": 24,
+"name": "dist_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "dist_locker2",
+"x": 35,
+"y": 24,
+"name": "dist_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "power_panel",
+"x": 33,
+"y": 23,
+"name": "power_panel",
+"pages": [
+{
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "static",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "비상 전원은 별도다. 정비 열쇠로 제어함을 열고 연료와 퓨즈를 넣으면 된다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "통제팀은 무엇을 막으려고 회선을 분리했을까. 발전기실부터 확인하자."
+}
+],
+"hint": "연구 회선 배전반",
+"img": "props/panel_wall"
+}
+]
+}
+],
+"lights": [
+{
+"x": 3,
+"y": 6,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.25,
+"nsw": "power_on"
+},
+{
+"x": 3,
+"y": 6,
+"r": 130,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 3,
+"y": 14,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.25,
+"nsw": "power_on"
+},
+{
+"x": 3,
+"y": 14,
+"r": 130,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 3,
+"y": 22,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.25,
+"nsw": "power_on"
+},
+{
+"x": 3,
+"y": 22,
+"r": 130,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 3,
+"y": 29,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.25,
+"nsw": "power_on"
+},
+{
+"x": 3,
+"y": 29,
+"r": 130,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 13,
+"y": 6,
+"r": 120,
+"color": [
+255,
+200,
+140
+],
+"flicker": 0.05
+},
+{
+"x": 13,
+"y": 17,
+"r": 50,
+"color": [
+200,
+60,
+40
+],
+"flicker": 0.35,
+"nsw": "power_on"
+},
+{
+"x": 13,
+"y": 17,
+"r": 120,
+"color": [
+240,
+210,
+150
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 10,
+"y": 25,
+"r": 50,
+"color": [
+100,
+160,
+150
+],
+"flicker": 0.2
+},
+{
+"x": 13,
+"y": 28,
+"r": 130,
+"color": [
+220,
+230,
+240
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 30,
+"y": 12,
+"r": 60,
+"color": [
+220,
+60,
+40
+],
+"flicker": 0.5,
+"nsw": "power_on"
+},
+{
+"x": 30,
+"y": 12,
+"r": 220,
+"color": [
+255,
+220,
+160
+],
+"flicker": 0.03,
+"sw": "power_on"
+},
+{
+"x": 25,
+"y": 6,
+"r": 120,
+"color": [
+255,
+220,
+160
+],
+"flicker": 0.0,
+"sw": "power_on"
+},
+{
+"x": 37,
+"y": 17,
+"r": 120,
+"color": [
+255,
+220,
+160
+],
+"flicker": 0.2,
+"sw": "power_on"
+},
+{
+"x": 31,
+"y": 27,
+"r": 50,
+"color": [
+200,
+50,
+40
+],
+"flicker": 0.4,
+"nsw": "power_on"
+},
+{
+"x": 31,
+"y": 27,
+"r": 150,
+"color": [
+220,
+230,
+240
+],
+"flicker": 0.1,
+"sw": "power_on"
+}
+],
+"regions": [
+{
+"name": "정비 통로",
+"rect": [
+2,
+4,
+4,
+28
+]
+},
+{
+"name": "정비실",
+"rect": [
+9,
+4,
+10,
+7
+]
+},
+{
+"name": "연료 보관실",
+"rect": [
+9,
+14,
+10,
+7
+]
+},
+{
+"name": "전기 제어실",
+"rect": [
+9,
+24,
+10,
+8
+]
+},
+{
+"name": "발전기실",
+"rect": [
+22,
+4,
+18,
+17
+]
+},
+{
+"name": "배전반",
+"rect": [
+22,
+24,
+18,
+8
+]
+}
+],
+"block": [
+[
+29,
+9
+],
+[
+30,
+9
+],
+[
+31,
+9
+],
+[
+29,
+10
+],
+[
+31,
+10
+]
+],
+"ambient": [
+26,
+28,
+34
+],
+"bgm": "power",
+"bgs": "tone_power",
+"bgs_vol": 0.9,
+"card": [
+"발전 구역",
+"비상 발전 설비 · 정비 통로"
+],
+"ambient_by_sw": [
+[
+"power_on",
+[
+84,
+80,
+72
+]
+]
+]
+}

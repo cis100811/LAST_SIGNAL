@@ -1,0 +1,3182 @@
+{
+"id": "medical",
+"name": "의료동",
+"w": 42,
+"h": 31,
+"legend": {
+"a": "w_office",
+"b": "w_med",
+"c": "f_wood",
+"d": "f_med",
+"e": "f_carpet",
+"f": "f_checker",
+"g": "f_lab"
+},
+"terrain": [
+"                                          ",
+"         aaaaaaaaa   bbbbbbbbb   aaaaaaa  ",
+"  bbbb  aaaaaaaaaaa bbbbbbbbbbb aaaaaaaaa ",
+" bbbbbb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb accccccccca bdddddddddb aeeeeeeea ",
+" bddddb  aaaadaaaa   bbbbdbbbb   aaadaaa  ",
+" bddddbbbbbbbdbbbbbbbbbbbdbbbbbbbbbbdbbb  ",
+" bddddbbbbbbbdbbbbbbbbbbbdbbbbbbbbbbdbbbb ",
+" bddddddddddddddddddddddddddddddddddddddb ",
+" bddddddddddddddddddddddddddddddddddddddb ",
+" bddddddddddddddddddddddddddddddddddddddb ",
+"  bbbbbbbbbbbdbbbbbbbbbbbdbbbbbbbbbbdbbb  ",
+"  bbbbbbbbbbbdbbbbbbbbbbbdbbbbbbbbbbdbbb  ",
+"        bbbbbdbbbbb bbbbbdbbbbb bbbbdbbbb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"        bfffffffffb bdddddddddb bgggggggb ",
+"         bbbbbbbbb   bbbbbbbbb   bbbbbbb  ",
+"         bbbbbbbbb   bbbbbbbbb   bbbbbbb  ",
+"                                          "
+],
+"objects": [
+{
+"spr": "wheelchair",
+"x": 5,
+"y": 5
+},
+{
+"spr": "iv_stand",
+"x": 2,
+"y": 9
+},
+{
+"spr": "poster1",
+"x": 4,
+"y": 1
+},
+{
+"spr": "curtain",
+"x": 19,
+"y": 14
+},
+{
+"spr": "wheelchair",
+"x": 31,
+"y": 16
+},
+{
+"spr": "bed_messy",
+"x": 38,
+"y": 14
+},
+{
+"spr": "emergency_light",
+"x": 18,
+"y": 12
+},
+{
+"spr": "clock",
+"x": 28,
+"y": 12
+},
+{
+"spr": "extinguisher",
+"x": 8,
+"y": 12
+},
+{
+"spr": "sofa",
+"x": 13,
+"y": 8
+},
+{
+"spr": "table",
+"x": 13,
+"y": 6
+},
+{
+"spr": "locker",
+"x": 16,
+"y": 3
+},
+{
+"spr": "locker",
+"x": 17,
+"y": 3
+},
+{
+"spr": "cooler",
+"x": 9,
+"y": 8
+},
+{
+"spr": "board",
+"x": 12,
+"y": 1
+},
+{
+"spr": "bed",
+"x": 21,
+"y": 4
+},
+{
+"spr": "bed_messy",
+"x": 23,
+"y": 4
+},
+{
+"spr": "curtain",
+"x": 25,
+"y": 4
+},
+{
+"spr": "desk_pc",
+"x": 27,
+"y": 8
+},
+{
+"spr": "med_cabinet",
+"x": 29,
+"y": 3
+},
+{
+"spr": "iv_stand",
+"x": 22,
+"y": 9
+},
+{
+"spr": "shelf",
+"x": 33,
+"y": 3
+},
+{
+"spr": "shelf_b",
+"x": 35,
+"y": 3
+},
+{
+"spr": "filing",
+"x": 38,
+"y": 3
+},
+{
+"spr": "filing",
+"x": 39,
+"y": 3
+},
+{
+"spr": "desk_papers",
+"x": 34,
+"y": 8
+},
+{
+"spr": "op_table",
+"x": 12,
+"y": 23
+},
+{
+"spr": "iv_stand",
+"x": 15,
+"y": 22
+},
+{
+"spr": "med_cabinet",
+"x": 9,
+"y": 20
+},
+{
+"spr": "med_cabinet",
+"x": 10,
+"y": 20
+},
+{
+"spr": "table_small",
+"x": 16,
+"y": 25
+},
+{
+"spr": "curtain",
+"x": 17,
+"y": 20
+},
+{
+"spr": "bed_body",
+"x": 25,
+"y": 22
+},
+{
+"spr": "iv_stand",
+"x": 24,
+"y": 22
+},
+{
+"spr": "curtain",
+"x": 21,
+"y": 20
+},
+{
+"spr": "curtain",
+"x": 29,
+"y": 20
+},
+{
+"spr": "desk_papers",
+"x": 21,
+"y": 26
+},
+{
+"spr": "cctv",
+"x": 27,
+"y": 18
+},
+{
+"spr": "med_cabinet",
+"x": 33,
+"y": 20
+},
+{
+"spr": "med_cabinet",
+"x": 34,
+"y": 20
+},
+{
+"spr": "med_cabinet",
+"x": 35,
+"y": 20
+},
+{
+"spr": "shelf_b",
+"x": 37,
+"y": 20
+},
+{
+"spr": "crate",
+"x": 39,
+"y": 26
+},
+{
+"spr": "drum_blue",
+"x": 33,
+"y": 26
+}
+],
+"decals": [
+{
+"spr": "footprints",
+"x": 3,
+"y": 8
+},
+{
+"spr": "blood_trail",
+"x": 26,
+"y": 15,
+"dx": -10
+},
+{
+"spr": "blood0",
+"x": 24,
+"y": 16
+},
+{
+"spr": "papers1",
+"x": 10,
+"y": 15
+},
+{
+"spr": "blood3",
+"x": 24,
+"y": 8
+},
+{
+"spr": "papers0",
+"x": 37,
+"y": 6
+},
+{
+"spr": "papers2",
+"x": 36,
+"y": 8
+},
+{
+"spr": "blood1",
+"x": 13,
+"y": 25
+},
+{
+"spr": "blood2",
+"x": 11,
+"y": 26
+},
+{
+"spr": "handprint",
+"x": 15,
+"y": 24
+},
+{
+"spr": "tape_circle",
+"x": 25,
+"y": 24
+},
+{
+"spr": "blood_trail",
+"x": 26,
+"y": 25
+}
+],
+"events": [
+{
+"id": "door_central",
+"x": 3,
+"y": 3,
+"name": "door_central",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"hint": "중앙 구역",
+"cmds": [
+{
+"op": "if",
+"cond": {
+"sw": "med_chase"
+},
+"then": [
+{
+"op": "sw",
+"name": "med_chase_end",
+"value": true
+}
+],
+"else": []
+},
+{
+"op": "transfer",
+"map": "central",
+"x": 15,
+"y": 16,
+"fade": "black",
+"se": "door_open",
+"dir": "down"
+}
+]
+}
+]
+},
+{
+"id": "arrive",
+"x": 0,
+"y": 0,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_entered",
+"value": true
+},
+{
+"op": "objective",
+"id": "c4_enter"
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제4장",
+"title": "인계란의 서명",
+"sub": "의료동",
+"recap": [
+"연구동 수신기는 사람의 신호로 '무언가'를 다시 만들 수 있었다.",
+"그날 밤 07은 지하에서 실려 올라왔다. 그 뒤의 기록이 의료동에 있다."
+]
+}
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "소독약 냄새 아래로 다른 냄새가 섞여 있어. …피 냄새."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "릴레이 코일은 약품 보관실에 있다고 했지. 직원실 메모부터 확인하자."
+}
+],
+"cond": {
+"nsw": "medical_entered"
+}
+}
+]
+},
+{
+"id": "cor_locker",
+"x": 17,
+"y": 14,
+"name": "cor_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "cor_locker2",
+"x": 32,
+"y": 14,
+"name": "cor_locker2",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "door_staff",
+"x": 13,
+"y": 13,
+"name": "door_staff",
+"pages": [
+{
+"img": "props/door_office",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_office_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_exam",
+"x": 25,
+"y": 13,
+"name": "door_exam",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_med_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_rec",
+"x": 36,
+"y": 13,
+"name": "door_rec",
+"pages": [
+{
+"img": "props/door_office",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_office_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_op",
+"x": 13,
+"y": 19,
+"name": "door_op",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_med_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_iso",
+"x": 25,
+"y": 19,
+"name": "door_iso",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_heavy_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "door_medst",
+"x": 36,
+"y": 19,
+"name": "door_medst",
+"pages": [
+{
+"img": "props/door_med",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_med_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "nurse_ghost",
+"x": 8,
+"y": 15,
+"name": "nurse_ghost",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "nurse_on",
+"nsw": "nurse_off"
+},
+"sheet": "nurse",
+"priority": "same",
+"through": true,
+"dir": "right",
+"opacity": 150,
+"jitter": 0.15,
+"move": {
+"type": "fixed",
+"speed": 1.0
+}
+}
+]
+},
+{
+"id": "nurse_scene_6_14",
+"x": 6,
+"y": 14,
+"name": "nurse_scene_6_14",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_nurse_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "nurse_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:30",
+"turn_down",
+"wait:40"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사",
+"text": "07번 환자, 또 무전기를 찾네요. 책임자님이 올라오다 로비에 떨어뜨렸대요.",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "glitch",
+"frames": 14,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "sw",
+"name": "nurse_off",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…방금 그 사람, 나한테 말한 건가?"
+}
+],
+"cond": {
+"sw": "medical_entered",
+"nsw": "medical_nurse_scene_done"
+}
+}
+]
+},
+{
+"id": "nurse_scene_6_15",
+"x": 6,
+"y": 15,
+"name": "nurse_scene_6_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_nurse_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "nurse_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:30",
+"turn_down",
+"wait:40"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사",
+"text": "07번 환자, 또 무전기를 찾네요. 책임자님이 올라오다 로비에 떨어뜨렸대요.",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "glitch",
+"frames": 14,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "sw",
+"name": "nurse_off",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…방금 그 사람, 나한테 말한 건가?"
+}
+],
+"cond": {
+"sw": "medical_entered",
+"nsw": "medical_nurse_scene_done"
+}
+}
+]
+},
+{
+"id": "nurse_scene_6_16",
+"x": 6,
+"y": 16,
+"name": "nurse_scene_6_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_nurse_scene_done",
+"value": true
+},
+{
+"op": "sw",
+"name": "nurse_on",
+"value": true
+},
+{
+"op": "se",
+"name": "whisper",
+"vol": 0.7
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "balloon",
+"kind": "...",
+"target": "player",
+"wait": true
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right",
+"right",
+"wait:30",
+"turn_down",
+"wait:40"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사",
+"text": "07번 환자, 또 무전기를 찾네요. 책임자님이 올라오다 로비에 떨어뜨렸대요.",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "nurse_ghost",
+"route": [
+"right",
+"right",
+"right",
+"right",
+"right"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "glitch",
+"frames": 14,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "sw",
+"name": "nurse_off",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…방금 그 사람, 나한테 말한 건가?"
+}
+],
+"cond": {
+"sw": "medical_entered",
+"nsw": "medical_nurse_scene_done"
+}
+}
+]
+},
+{
+"id": "save_medical",
+"x": 10,
+"y": 3,
+"name": "save_medical",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "staff_relay",
+"x": 13,
+"y": 2,
+"name": "staff_relay",
+"pages": [
+{
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "doc",
+"id": "staff_relay"
+},
+{
+"op": "objective",
+"id": "c4_memo"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_normal",
+"text": "R은 코일 전원, L은 승강 모터, C는 냉각 보호 신호. 외워 두자."
+}
+],
+"hint": "릴레이 메모",
+"img": "props/poster0"
+}
+]
+},
+{
+"id": "st_bat",
+"x": 9,
+"y": 6,
+"name": "st_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "ex_trap",
+"x": 28,
+"y": 4,
+"name": "ex_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "exam_pc",
+"x": 27,
+"y": 8,
+"name": "exam_pc",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 0.5
+},
+{
+"op": "text",
+"who": "",
+"text": "진료 기록 화면. «07 — 이송 중 잠시 의식 회복. 무전기를 찾음. ‘대답하지 마’를 반복.»"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "07… 또 07이야."
+}
+],
+"hint": "진료 기록"
+}
+]
+},
+{
+"id": "rec_doc",
+"x": 34,
+"y": 8,
+"name": "rec_doc",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "medical_ghost"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "정비 기사는 그 시각 로비에 있었다… 그건 나잖아."
+}
+],
+"hint": "간호 기록"
+}
+]
+},
+{
+"id": "rec_bat",
+"x": 39,
+"y": 9,
+"name": "rec_bat",
+"pages": [
+{
+"img": "props/item_battery",
+"trigger": "action",
+"priority": "below",
+"hint": "배터리",
+"cmds": [
+{
+"op": "give",
+"item": "battery",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "op_locker",
+"x": 9,
+"y": 26,
+"name": "op_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "op_trap",
+"x": 16,
+"y": 25,
+"name": "op_trap",
+"pages": [
+{
+"img": "props/item_trap",
+"trigger": "action",
+"priority": "below",
+"hint": "잔향 덫",
+"cmds": [
+{
+"op": "give",
+"item": "trap",
+"n": 1,
+"notify": true
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "if",
+"cond": {
+"nsw": "trap_tut"
+},
+"then": [
+{
+"op": "sw",
+"name": "trap_tut",
+"value": true
+},
+{
+"op": "text",
+"who": "",
+"text": "무전기 부품과 콘덴서로 만든 손바닥만 한 장치. 스피커 옆에 매직으로 «07»이라고 적혀 있다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…내 필체야. 이걸 만든 기억은 없는데."
+},
+{
+"op": "notify",
+"text": "잔향 덫: G 키로 발밑에 설치 · 녹음된 목소리로 그것을 끌어들이고, 밟으면 약 11초 동안 쫓지 못한다",
+"icon": "trap"
+}
+],
+"else": []
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "op_table_ex",
+"x": 12,
+"y": 23,
+"name": "op_table_ex",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "수술대 위에 묶는 끈이 끊어져 있다. 끈 끝이 안쪽에서 뜯겨 나갔다."
+}
+],
+"hint": "수술대"
+}
+]
+},
+{
+"id": "iso_g_nurse",
+"x": 24,
+"y": 23,
+"name": "iso_g_nurse",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "iso_echo_on",
+"nsw": "iso_echo_off"
+},
+"sheet": "ghost_nurse",
+"priority": "same",
+"through": true,
+"trigger": "none",
+"dir": "right",
+"jitter": 0.15,
+"opacity": 170,
+"move": {
+"type": "fixed",
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "iso_g_lead",
+"x": 26,
+"y": 24,
+"name": "iso_g_lead",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "iso_echo_on",
+"nsw": "iso_echo_off"
+},
+"sheet": "ghost_controller",
+"priority": "same",
+"through": true,
+"trigger": "none",
+"dir": "left",
+"jitter": 0.15,
+"opacity": 170,
+"move": {
+"type": "fixed",
+"speed": 2.0
+}
+}
+]
+},
+{
+"id": "iso_echo_t_23_21",
+"x": 23,
+"y": 21,
+"name": "iso_echo_t_23_21",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_iso_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:51 · 격리실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "iso_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "심박… 멈췄어요. 02시 51분.",
+"style": "future",
+"voice": "e2_nurse1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "…공칠.",
+"style": "future",
+"voice": "e2_lead1",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "책상 위 무전기 · 잔상",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"turn_down",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "방금… 무전기에서 공칠 목소리가….",
+"style": "future",
+"voice": "e2_nurse2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "당장 꺼요. 그리고 아무도 대답하지 마세요.",
+"style": "future",
+"voice": "e2_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "iso_g_lead",
+"route": [
+"opacity:120",
+"wait:10",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"opacity:120",
+"wait:14",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "iso_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "iso_echo_seen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "02시 51분. 저 침대에서 07은 죽었어. 그런데 그 뒤에도… 무전은 왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…침대에 아직 누군가 누워 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "medical_iso_echo_t_done"
+}
+}
+]
+},
+{
+"id": "iso_echo_t_24_21",
+"x": 24,
+"y": 21,
+"name": "iso_echo_t_24_21",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_iso_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:51 · 격리실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "iso_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "심박… 멈췄어요. 02시 51분.",
+"style": "future",
+"voice": "e2_nurse1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "…공칠.",
+"style": "future",
+"voice": "e2_lead1",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "책상 위 무전기 · 잔상",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"turn_down",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "방금… 무전기에서 공칠 목소리가….",
+"style": "future",
+"voice": "e2_nurse2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "당장 꺼요. 그리고 아무도 대답하지 마세요.",
+"style": "future",
+"voice": "e2_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "iso_g_lead",
+"route": [
+"opacity:120",
+"wait:10",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"opacity:120",
+"wait:14",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "iso_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "iso_echo_seen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "02시 51분. 저 침대에서 07은 죽었어. 그런데 그 뒤에도… 무전은 왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…침대에 아직 누군가 누워 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "medical_iso_echo_t_done"
+}
+}
+]
+},
+{
+"id": "iso_echo_t_25_21",
+"x": 25,
+"y": 21,
+"name": "iso_echo_t_25_21",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_iso_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:51 · 격리실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "iso_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "심박… 멈췄어요. 02시 51분.",
+"style": "future",
+"voice": "e2_nurse1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "…공칠.",
+"style": "future",
+"voice": "e2_lead1",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "책상 위 무전기 · 잔상",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"turn_down",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "방금… 무전기에서 공칠 목소리가….",
+"style": "future",
+"voice": "e2_nurse2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "당장 꺼요. 그리고 아무도 대답하지 마세요.",
+"style": "future",
+"voice": "e2_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "iso_g_lead",
+"route": [
+"opacity:120",
+"wait:10",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"opacity:120",
+"wait:14",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "iso_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "iso_echo_seen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "02시 51분. 저 침대에서 07은 죽었어. 그런데 그 뒤에도… 무전은 왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…침대에 아직 누군가 누워 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "medical_iso_echo_t_done"
+}
+}
+]
+},
+{
+"id": "iso_echo_t_26_21",
+"x": 26,
+"y": 21,
+"name": "iso_echo_t_26_21",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_iso_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:51 · 격리실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "iso_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "심박… 멈췄어요. 02시 51분.",
+"style": "future",
+"voice": "e2_nurse1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "…공칠.",
+"style": "future",
+"voice": "e2_lead1",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "책상 위 무전기 · 잔상",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"turn_down",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "방금… 무전기에서 공칠 목소리가….",
+"style": "future",
+"voice": "e2_nurse2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "당장 꺼요. 그리고 아무도 대답하지 마세요.",
+"style": "future",
+"voice": "e2_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "iso_g_lead",
+"route": [
+"opacity:120",
+"wait:10",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"opacity:120",
+"wait:14",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "iso_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "iso_echo_seen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "02시 51분. 저 침대에서 07은 죽었어. 그런데 그 뒤에도… 무전은 왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…침대에 아직 누군가 누워 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "medical_iso_echo_t_done"
+}
+}
+]
+},
+{
+"id": "iso_echo_t_27_21",
+"x": 27,
+"y": 21,
+"name": "iso_echo_t_27_21",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "medical_iso_echo_t_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "tune_in",
+"vol": 0.9
+},
+{
+"op": "glitch",
+"frames": 24,
+"power": 0.9,
+"wait": false
+},
+{
+"op": "tint",
+"color": [
+20,
+60,
+110,
+70
+],
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "title_card",
+"text": "신호 잔상",
+"sub": "02:51 · 격리실"
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.4
+},
+{
+"op": "sw",
+"name": "iso_echo_on",
+"value": true
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "심박… 멈췄어요. 02시 51분.",
+"style": "future",
+"voice": "e2_nurse1"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "…공칠.",
+"style": "future",
+"voice": "e2_lead1",
+"face": "controller_worried"
+},
+{
+"op": "wait",
+"frames": 50
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 12,
+"power": 0.6,
+"wait": false
+},
+{
+"op": "text",
+"who": "책상 위 무전기 · 잔상",
+"face": "radio",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger"
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"turn_down",
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "간호사 · 잔상",
+"text": "방금… 무전기에서 공칠 목소리가….",
+"style": "future",
+"voice": "e2_nurse2"
+},
+{
+"op": "text",
+"who": "당직 책임자 · 잔상",
+"text": "당장 꺼요. 그리고 아무도 대답하지 마세요.",
+"style": "future",
+"voice": "e2_lead2",
+"face": "controller_worried"
+},
+{
+"op": "move",
+"target": "iso_g_lead",
+"route": [
+"opacity:120",
+"wait:10",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": false,
+"repeat": false,
+"skip": true
+},
+{
+"op": "move",
+"target": "iso_g_nurse",
+"route": [
+"opacity:120",
+"wait:14",
+"opacity:60",
+"wait:10",
+"hide"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.6
+},
+{
+"op": "glitch",
+"frames": 26,
+"power": 1.1,
+"wait": false
+},
+{
+"op": "sw",
+"name": "iso_echo_off",
+"value": true
+},
+{
+"op": "tint",
+"color": [
+0,
+0,
+0,
+0
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "sw",
+"name": "iso_echo_seen",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "02시 51분. 저 침대에서 07은 죽었어. 그런데 그 뒤에도… 무전은 왔어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "…침대에 아직 누군가 누워 있어."
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "medical_iso_echo_t_done"
+}
+}
+]
+},
+{
+"id": "patient_zero",
+"x": 21,
+"y": 26,
+"name": "patient_zero",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "patient_zero"
+},
+{
+"op": "objective",
+"id": "ev_patient"
+}
+],
+"hint": "관찰 기록"
+}
+]
+},
+{
+"id": "body",
+"x": 25,
+"y": 23,
+"name": "body",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "침대",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "침대 위의 시트 아래에 누군가 누워 있다. 시트 끝으로 작업복 소매가 보인다."
+},
+{
+"op": "choice",
+"options": [
+"시트를 걷는다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "paper",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "se",
+"name": "stinger",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "주황색 반사띠. 그을린 소매. 시트 아래의 사람은 숨을 쉬지 않는다."
+},
+{
+"op": "pic",
+"id": "cg",
+"img": "pictures/cg_tag",
+"fade": 40,
+"center": true,
+"wait": true,
+"opacity": 255
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "가슴의 이름표: «정비 07»."
+},
+{
+"op": "pic_hide",
+"id": "cg",
+"fade": 30,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "그 얼굴은 내 얼굴이다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "…이건 나야."
+},
+{
+"op": "doc",
+"id": "player_record"
+},
+{
+"op": "objective",
+"id": "c4_record"
+},
+{
+"op": "sw",
+"name": "c4_signed",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "02:51 사망 확인. 격납실에서 끝난 기억은… 이 사람의 기억이었어. 그런데 나는 로비에서 깨어났어."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "그럼 지금 여기 서 있는 나는… 뭐지?"
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "알 수 없는 무전",
+"face": "unknown",
+"text": "…지하에… 가지 마…",
+"style": "danger",
+"voice": "unknown_dontgo"
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…아니. 끝까지 확인해야 해. B-3에서 무슨 일이 있었는지."
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "다시 시트를 걷을 용기가 나지 않는다."
+}
+]
+}
+]
+},
+{
+"id": "st_locker",
+"x": 39,
+"y": 21,
+"name": "st_locker",
+"pages": [
+{
+"img": "props/locker",
+"trigger": "action",
+"priority": "same",
+"hint": "숨기",
+"cmds": [
+{
+"op": "hide"
+}
+]
+}
+]
+},
+{
+"id": "coil",
+"x": 38,
+"y": 24,
+"name": "coil",
+"pages": [
+{
+"img": "props/item_coil",
+"trigger": "action",
+"priority": "below",
+"hint": "릴레이 코일",
+"cmds": [
+{
+"op": "se",
+"name": "door_locked",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "잠긴 약품장 유리 너머에 릴레이 코일이 보인다. 잠금 패널: «격리실 인계 서명 확인 후 개방»"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "격리실에서 누가 인계 서명을 했는지부터 봐야 하나 봐."
+}
+]
+},
+{
+"cond": {
+"sw": "c4_signed"
+},
+"img": "props/item_coil",
+"trigger": "action",
+"priority": "below",
+"hint": "릴레이 코일",
+"cmds": [
+{
+"op": "checkpoint"
+},
+{
+"op": "give",
+"item": "relay_coil",
+"n": 1,
+"notify": true
+},
+{
+"op": "objective",
+"id": "c4_coil"
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "승강기 릴레이 코일. 이걸 중앙 승강기실 패널에 끼우면 돼."
+},
+{
+"op": "foresee",
+"text": "…복도 동쪽 끝에서 그게 일어났어. 서쪽 출구까지 멈추지 않고 뛰었어. 그래서 살았어.",
+"frames": 660,
+"show": true,
+"short": "동쪽 끝에서 그것이 깨어난다 · 서쪽 출구까지 달린다"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "무전이 길을 알려 줬어. 서쪽 출구까지, 멈추지 말고."
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "se",
+"name": "rumble",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "security_door",
+"vol": 0.9
+},
+{
+"op": "shake",
+"power": 3,
+"frames": 20,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 동쪽 끝에서 쇠붙이가 찢어지는 소리가 났다."
+},
+{
+"op": "sw",
+"name": "med_chase",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "wait",
+"frames": 10
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "med_hunter",
+"frames": 50
+},
+{
+"op": "se",
+"name": "monster_alert",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "복도 끝, 엎어진 침대 너머로 그것이 몸을 일으킨다. 붉은 빛이 이쪽을 향한다."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 30
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+},
+{
+"op": "balloon",
+"kind": "!",
+"target": "player",
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "놈이 복도 끝에 있어. 먼저 빠져나가야 해!"
+},
+{
+"op": "notify",
+"text": "Shift: 달리기 · 복도 서쪽 끝 출구로 · 막히면 사물함에 숨는다",
+"icon": null
+},
+{
+"op": "chase",
+"on": true,
+"event": "med_hunter"
+}
+]
+},
+{
+"cond": {
+"self": "A"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "med_hunter",
+"x": 39,
+"y": 15,
+"name": "med_hunter",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "med_chase",
+"nsw": "med_chase_end"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"footstep": "mstep",
+"jitter": 0.08,
+"dir": "left",
+"monster": {
+"sight": 8,
+"speed": 1.6,
+"chase_speed": 2.4,
+"idle": "wander",
+"lose_time": 240,
+"despawn": true,
+"delay": 150,
+"track": 150
+}
+}
+]
+}
+],
+"lights": [
+{
+"x": 3,
+"y": 6,
+"r": 110,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.08
+},
+{
+"x": 3,
+"y": 11,
+"r": 110,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.08
+},
+{
+"x": 6,
+"y": 15,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.03
+},
+{
+"x": 14,
+"y": 15,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.03
+},
+{
+"x": 22,
+"y": 15,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.25
+},
+{
+"x": 30,
+"y": 15,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.25
+},
+{
+"x": 38,
+"y": 15,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.03
+},
+{
+"x": 14,
+"y": 6,
+"r": 130,
+"color": [
+255,
+210,
+150
+],
+"flicker": 0.03
+},
+{
+"x": 25,
+"y": 6,
+"r": 120,
+"color": [
+210,
+240,
+230
+],
+"flicker": 0.1
+},
+{
+"x": 36,
+"y": 6,
+"r": 100,
+"color": [
+240,
+220,
+180
+],
+"flicker": 0.2
+},
+{
+"x": 13,
+"y": 23,
+"r": 140,
+"color": [
+230,
+245,
+240
+],
+"flicker": 0.35
+},
+{
+"x": 25,
+"y": 23,
+"r": 90,
+"color": [
+180,
+220,
+210
+],
+"flicker": 0.5
+},
+{
+"x": 36,
+"y": 23,
+"r": 110,
+"color": [
+230,
+240,
+240
+],
+"flicker": 0.15
+}
+],
+"regions": [
+{
+"name": "의료동 연결 통로",
+"rect": [
+2,
+4,
+4,
+10
+]
+},
+{
+"name": "의료동 복도",
+"rect": [
+2,
+14,
+38,
+3
+]
+},
+{
+"name": "직원실",
+"rect": [
+9,
+3,
+9,
+8
+]
+},
+{
+"name": "진료실",
+"rect": [
+21,
+3,
+9,
+8
+]
+},
+{
+"name": "환자 기록 보관실",
+"rect": [
+33,
+3,
+7,
+8
+]
+},
+{
+"name": "수술실",
+"rect": [
+9,
+20,
+9,
+8
+]
+},
+{
+"name": "격리실",
+"rect": [
+21,
+20,
+9,
+8
+]
+},
+{
+"name": "약품 보관실",
+"rect": [
+33,
+20,
+7,
+8
+]
+}
+],
+"block": [],
+"ambient": [
+44,
+56,
+52
+],
+"bgm": "medical",
+"bgs": "tone_medical",
+"bgs_vol": 0.9,
+"card": [
+"의료동",
+"격리 · 진료 구역"
+]
+}

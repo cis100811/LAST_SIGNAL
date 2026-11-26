@@ -1,0 +1,2822 @@
+{
+"id": "final",
+"name": "최종 구역",
+"w": 30,
+"h": 26,
+"legend": {
+"a": "w_core",
+"b": "f_core",
+"c": "w_metal",
+"d": "f_metal"
+},
+"terrain": [
+"                              ",
+"   aaaaaaaaaaaaaaaaaaaaaaaa   ",
+"  aaaaaaaaaaaaaaaaaaaaaaaaaa  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"  abbbbbbbbbbbbbbbbbbbbbbbba  ",
+"   aaaabaaaaaaaaaaaaaaaaaaa   ",
+"   aaaabaaaaaaaaacccccccccc   ",
+"  aaaaabaaaaaa  cccccccccccc  ",
+"  abbbbbbbbbba  cddddddddddc  ",
+"  abbbbbbbbbbaaaaddddddddddc  ",
+"  abbbbbbbbbbaaaaddddddddddc  ",
+"  abbbbbbbbbbbbbbddddddddddc  ",
+"  abbbbbbbbbbaaaaddddddddddc  ",
+"  abbbbbbbbbbaaacddddddddddc  ",
+"  abbbbbbbbbba  cddddddddddc  ",
+"  abbbbbbbbbba  cddddddddddc  ",
+"   aaaaaaaaaa    cccccccccc   ",
+"   aaaaaaaaaa    cccccccccc   ",
+"                              "
+],
+"objects": [
+{
+"spr": "server0",
+"x": 11,
+"y": 15
+},
+{
+"spr": "server1",
+"x": 12,
+"y": 15
+},
+{
+"spr": "cable0",
+"x": 6,
+"y": 18
+},
+{
+"spr": "cable2",
+"x": 9,
+"y": 20
+},
+{
+"spr": "console_off",
+"x": 18,
+"y": 15
+},
+{
+"spr": "crate",
+"x": 26,
+"y": 21
+},
+{
+"spr": "drum_red",
+"x": 17,
+"y": 21
+},
+{
+"spr": "emergency_light",
+"x": 22,
+"y": 13
+},
+{
+"spr": "pod",
+"x": 4,
+"y": 4
+},
+{
+"spr": "pod",
+"x": 24,
+"y": 4
+},
+{
+"spr": "console_wide",
+"x": 9,
+"y": 3
+},
+{
+"spr": "console_wide",
+"x": 17,
+"y": 3
+},
+{
+"spr": "cable2",
+"x": 6,
+"y": 8
+},
+{
+"spr": "cable1",
+"x": 10,
+"y": 9
+},
+{
+"spr": "cable0",
+"x": 18,
+"y": 9
+},
+{
+"spr": "cable0",
+"x": 22,
+"y": 8
+},
+{
+"spr": "cable1",
+"x": 12,
+"y": 10
+},
+{
+"spr": "cable2",
+"x": 16,
+"y": 10
+}
+],
+"decals": [
+{
+"spr": "crack",
+"x": 18,
+"y": 19
+},
+{
+"spr": "puddle0",
+"x": 23,
+"y": 20
+},
+{
+"spr": "footprints",
+"x": 19,
+"y": 18
+},
+{
+"spr": "papers1",
+"x": 25,
+"y": 18
+},
+{
+"spr": "tape_circle",
+"x": 14,
+"y": 9
+}
+],
+"events": [
+{
+"id": "arrive",
+"x": 0,
+"y": 0,
+"name": "arrive",
+"pages": [
+{
+"trigger": "auto",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_entered",
+"value": true
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "scene",
+"name": "chapter",
+"args": {
+"num": "제10장",
+"title": "마지막 신호",
+"sub": "최종 구역",
+"recap": [
+"11초 앞의 나를 따라 여기까지 왔다.",
+"이제 정해야 한다. 신호를 남길지, 끊을지, 세상에 알릴지."
+]
+}
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "여기가 끝이야. 신호가 시작된 곳."
+}
+],
+"cond": {
+"nsw": "final_entered"
+}
+}
+]
+},
+{
+"id": "save_final",
+"x": 4,
+"y": 15,
+"name": "save_final",
+"pages": [
+{
+"img": "props/terminal",
+"glow": "props/terminal_glow",
+"trigger": "action",
+"priority": "same",
+"hint": "비상 통신기",
+"light": {
+"r": 60,
+"color": [
+90,
+200,
+170
+]
+},
+"cmds": [
+{
+"op": "se",
+"name": "radio",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 통신기. 화면에 «기록 대기»가 깜빡인다."
+},
+{
+"op": "choice",
+"options": [
+"기록한다",
+"그만둔다"
+],
+"branches": [
+[
+{
+"op": "save"
+}
+],
+[]
+],
+"cancel": 1
+}
+]
+}
+]
+},
+{
+"id": "door_core",
+"x": 7,
+"y": 14,
+"name": "door_core",
+"pages": [
+{
+"img": "props/door_heavy",
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "self",
+"key": "A",
+"value": true
+}
+],
+"hint": null
+},
+{
+"cond": {
+"self": "A"
+},
+"img": "props/door_heavy_open",
+"trigger": "none",
+"priority": "below",
+"through": true
+}
+]
+},
+{
+"id": "back",
+"x": 7,
+"y": 22,
+"name": "back",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "돌아갈 길은 닫혔다. 앞으로 갈 수밖에 없다."
+}
+]
+}
+]
+},
+{
+"id": "protocol",
+"x": 18,
+"y": 15,
+"name": "protocol",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"cmds": [
+{
+"op": "doc",
+"id": "transmission_protocol"
+}
+],
+"hint": "외부 전송 절차"
+}
+]
+},
+{
+"id": "exit_door",
+"x": 22,
+"y": 14,
+"name": "exit_door",
+"pages": [
+{
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "비상 출구. 기계식 잠금은 핵심 제어 콘솔의 선택에 따라 풀린다."
+}
+],
+"hint": "비상 출구",
+"img": "props/door_heavy"
+}
+]
+},
+{
+"id": "send_term",
+"x": 25,
+"y": 15,
+"name": "send_term",
+"pages": [
+{
+"trigger": "action",
+"priority": "same",
+"cmds": [
+{
+"op": "text",
+"who": "",
+"text": "외부 전송 단말. 슬롯 네 개: 연구 기록 두 개, 의료 기록 하나, 원본 드라이브."
+},
+{
+"op": "if",
+"cond": {
+"doc": [
+"lab_warning",
+"reversal_log",
+"patient_zero"
+],
+"item": "archive_drive"
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "필요한 기록은 모두 있어. 콘솔에서 «증거 전송 후 차단»을 고를 수 있을 거야."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "아직 빠진 기록이 있어. 이대로는 바깥에서 검증할 수 없어."
+}
+]
+}
+],
+"hint": "외부 전송 단말",
+"img": "props/terminal",
+"glow": "props/terminal_glow"
+}
+]
+},
+{
+"id": "core",
+"x": 14,
+"y": 7,
+"name": "core",
+"pages": [
+{
+"img": "props/core",
+"glow": "props/core_glow",
+"trigger": "none",
+"priority": "same",
+"light": {
+"r": 160,
+"color": [
+120,
+200,
+220
+],
+"flicker": 0.2,
+"dy": -40
+}
+}
+]
+},
+{
+"id": "watcher",
+"x": 20,
+"y": 7,
+"name": "watcher",
+"pages": [
+{
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"dir": "left",
+"jitter": 0.1,
+"move": {
+"type": "fixed"
+}
+},
+{
+"cond": {
+"sw": "core_decided"
+},
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "run_escape"
+},
+"trigger": "none"
+}
+]
+},
+{
+"id": "run_a",
+"x": 20,
+"y": 7,
+"name": "run_a",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "final_run_show"
+},
+"sheet": "receiver_still",
+"priority": "same",
+"trigger": "none",
+"dir": "left"
+},
+{
+"cond": {
+"sw": "final_run"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"dir": "left",
+"footstep": "mstep",
+"monster": {
+"sight": 12,
+"speed": 1.7,
+"chase_speed": 2.25,
+"idle": "stalk",
+"lose_time": 600,
+"max_chase": 99999,
+"react": 150,
+"no_mimic": true
+}
+}
+]
+},
+{
+"id": "run_b",
+"x": 24,
+"y": 5,
+"name": "run_b",
+"pages": [
+{
+"trigger": "none"
+},
+{
+"cond": {
+"sw": "final_run"
+},
+"sheet": "receiver",
+"priority": "same",
+"trigger": "none",
+"dir": "down",
+"footstep": "mstep",
+"monster": {
+"sight": 12,
+"speed": 1.5,
+"chase_speed": 2.15,
+"idle": "stalk",
+"lose_time": 600,
+"max_chase": 99999,
+"react": 220,
+"no_mimic": true
+}
+}
+]
+},
+{
+"id": "run_hint",
+"x": 0,
+"y": 0,
+"name": "run_hint",
+"pages": [
+{
+"trigger": "parallel",
+"priority": "below",
+"cmds": [
+{
+"op": "wait",
+"frames": 2
+},
+{
+"op": "notify",
+"text": "비상 출구까지 달려라 — 핵심 전실을 지나 동쪽",
+"icon": null
+},
+{
+"op": "wait",
+"frames": 10000000
+}
+],
+"cond": {
+"sw": "final_run"
+}
+}
+]
+},
+{
+"id": "run_rumble",
+"x": 0,
+"y": 0,
+"name": "run_rumble",
+"pages": [
+{
+"trigger": "parallel",
+"priority": "below",
+"cmds": [
+{
+"op": "shake",
+"power": 3,
+"frames": 24,
+"wait": false
+},
+{
+"op": "se",
+"name": "rumble",
+"vol": 0.5
+},
+{
+"op": "glitch",
+"frames": 8,
+"power": 0.4,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 170
+}
+],
+"cond": {
+"sw": "final_run"
+}
+}
+]
+},
+{
+"id": "exit_run_20_15",
+"x": 20,
+"y": 15,
+"name": "exit_run_20_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_21_15",
+"x": 21,
+"y": 15,
+"name": "exit_run_21_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_22_15",
+"x": 22,
+"y": 15,
+"name": "exit_run_22_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_23_15",
+"x": 23,
+"y": 15,
+"name": "exit_run_23_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_24_15",
+"x": 24,
+"y": 15,
+"name": "exit_run_24_15",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_20_16",
+"x": 20,
+"y": 16,
+"name": "exit_run_20_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_21_16",
+"x": 21,
+"y": 16,
+"name": "exit_run_21_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_22_16",
+"x": 22,
+"y": 16,
+"name": "exit_run_22_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_23_16",
+"x": 23,
+"y": 16,
+"name": "exit_run_23_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "exit_run_24_16",
+"x": 24,
+"y": 16,
+"name": "exit_run_24_16",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_exit_run_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "비상 출구의 기계식 잠금이 풀려 있다. 문을 어깨로 밀어젖힌다."
+},
+{
+"op": "se",
+"name": "door_open",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 5,
+"frames": 30,
+"wait": false
+},
+{
+"op": "se",
+"name": "door_slam",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "등 뒤에서 문이 닫힌다. 문 너머에서 잡음이 문에 부딪혀 부서진다. 한 번. 두 번. 그리고 조용해진다."
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": false
+},
+{
+"op": "sw",
+"name": "ending_escape",
+"value": true
+},
+{
+"op": "fade_out",
+"frames": 90
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+"cond": {
+"sw": "final_run",
+"nsw": "final_exit_run_done"
+}
+}
+]
+},
+{
+"id": "watcher_scene_6_11",
+"x": 6,
+"y": 11,
+"name": "watcher_scene_6_11",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_watcher_scene_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 1.0
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "watcher",
+"frames": 60
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "그것이 코일 옆에 서 있다. 공격하지 않는다. 그저 이쪽을 보고 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "가슴의 이름표가 코일 빛을 받아 반짝인다. «정비 07»."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "너도… 나처럼 깨어난 거구나. 나보다 먼저. 그리고 실패했지."
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "그것의 잡음 머리가 한순간 맑아지며 목소리가 흘러나온다. 내 목소리다."
+},
+{
+"op": "text",
+"who": "수신체",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger",
+"face": "unknown"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…그건 내 대답이 아니야."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "final_watcher_scene_done"
+}
+}
+]
+},
+{
+"id": "watcher_scene_7_11",
+"x": 7,
+"y": 11,
+"name": "watcher_scene_7_11",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_watcher_scene_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 1.0
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "watcher",
+"frames": 60
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "그것이 코일 옆에 서 있다. 공격하지 않는다. 그저 이쪽을 보고 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "가슴의 이름표가 코일 빛을 받아 반짝인다. «정비 07»."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "너도… 나처럼 깨어난 거구나. 나보다 먼저. 그리고 실패했지."
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "그것의 잡음 머리가 한순간 맑아지며 목소리가 흘러나온다. 내 목소리다."
+},
+{
+"op": "text",
+"who": "수신체",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger",
+"face": "unknown"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…그건 내 대답이 아니야."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "final_watcher_scene_done"
+}
+}
+]
+},
+{
+"id": "watcher_scene_8_11",
+"x": 8,
+"y": 11,
+"name": "watcher_scene_8_11",
+"pages": [
+{
+"trigger": "touch",
+"priority": "below",
+"cmds": [
+{
+"op": "sw",
+"name": "final_watcher_scene_done",
+"value": true
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "se",
+"name": "chitter",
+"vol": 1.0
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "watcher",
+"frames": 60
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "그것이 코일 옆에 서 있다. 공격하지 않는다. 그저 이쪽을 보고 있다."
+},
+{
+"op": "text",
+"who": "",
+"text": "가슴의 이름표가 코일 빛을 받아 반짝인다. «정비 07»."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "너도… 나처럼 깨어난 거구나. 나보다 먼저. 그리고 실패했지."
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"wait:20"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "se",
+"name": "static",
+"vol": 0.6
+},
+{
+"op": "text",
+"who": "",
+"text": "그것의 잡음 머리가 한순간 맑아지며 목소리가 흘러나온다. 내 목소리다."
+},
+{
+"op": "text",
+"who": "수신체",
+"text": "통제실, 들립니까?",
+"voice": "p_hear",
+"style": "danger",
+"face": "unknown"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "…그건 내 대답이 아니야."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 40
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+"cond": {
+"nsw": "final_watcher_scene_done"
+}
+}
+]
+},
+{
+"id": "console",
+"x": 14,
+"y": 9,
+"name": "console",
+"pages": [
+{
+"trigger": "action",
+"priority": "below",
+"hint": "핵심 제어 콘솔",
+"cmds": [
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "",
+"text": "마지막 신호 제어 콘솔. «반복 신호 활성 — 외부 송신 대기 — 비상 출구 잠김»"
+},
+{
+"op": "text",
+"who": "",
+"text": "화면에 입력 대기 문장이 떠 있다. «통제실, 들립니까?» 그 아래 커서가 11초마다 깜빡인다."
+},
+{
+"op": "if",
+"cond": {
+"nsw": "heard_last"
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "핵심을 끄면 신호가 멈춘다. 신호로 만들어진 것들도… 아마."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_blank",
+"text": "07은 대답하지 말라고 했어. 그 목소리에. 그리고 나는 그 목소리로 만들어졌어."
+}
+]
+},
+{
+"op": "foresee",
+"text": "…레버를 내렸어. 코일이 꺼지고… 나도 같이 꺼졌어. 기록대로.",
+"frames": 660,
+"show": true,
+"short": "나는 핵심 회로를 차단한다 — 기록대로라면"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_worried",
+"text": "11초 뒤의 나는 레버를 내린다고 해. …정말 그래야 할까."
+},
+{
+"op": "if",
+"cond": {
+"doc": [
+"lab_warning",
+"reversal_log",
+"patient_zero"
+],
+"item": "archive_drive"
+},
+"then": [
+{
+"op": "choice",
+"options": [
+"출구에 전력 우회 공급",
+"핵심 회로 차단",
+"증거 전송 후 차단",
+"아직 정하지 않는다"
+],
+"branches": [
+[
+{
+"op": "var",
+"name": "dev",
+"value": 1,
+"set": "+"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "text",
+"who": "무전 · 11초 뒤의 나",
+"face": "radio",
+"text": "…지지직… 레버를… 내렸… 아니야… 기록이… 없…",
+"style": "normal"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "예고가 끊겼어. 지금부터는 기록에 없는 11초야."
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "출구 회로로 전력을 우회한다. 핵심 코일은 그대로 돈다."
+},
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "…나가자. 내가 누구든, 여기서는 확인할 수 없어."
+},
+{
+"op": "sw",
+"name": "core_decided",
+"value": true
+},
+{
+"op": "objective",
+"id": "c7_console"
+},
+{
+"op": "sw",
+"name": "run_escape",
+"value": true
+},
+{
+"op": "se",
+"name": "alarm",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+90,
+30,
+34
+],
+"frames": 40
+},
+{
+"op": "shake",
+"power": 4,
+"frames": 40,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "코일이 비명처럼 울린다. 우회된 전력이 격납 캡슐의 잠금까지 풀어 버렸다."
+},
+{
+"op": "se",
+"name": "metal",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.9
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "run_a",
+"frames": 50
+},
+{
+"op": "sw",
+"name": "final_run_show",
+"value": true
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "signal_lock",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 1.2,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "코일 옆에 서 있던 그것이 고개를 든다. 잡음이 붉게 끓어오른다. 캡슐 하나가 안에서 열린다."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…뛰어!"
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": true
+},
+{
+"op": "checkpoint"
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+[
+{
+"op": "if",
+"cond": {
+"var": [
+"dev",
+">=",
+1
+]
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "예고는 레버를 내린다고 했지. …예고 때문이 아니야. 내가 정해서 내리는 거야."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "11초 전에 들은 그대로, 레버에 손을 얹는다."
+}
+]
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "차단 레버를 내린다."
+},
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.4
+},
+{
+"op": "ambient",
+"color": [
+60,
+50,
+60
+],
+"frames": 60
+},
+{
+"op": "flash",
+"color": [
+255,
+255,
+255
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 40,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "text",
+"who": "",
+"text": "코일의 빛이 하나씩 꺼진다. 반복되던 잡음이 멎는다."
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"turn_down"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "",
+"text": "그것이 천천히 무릎을 꿇는다. 이름표가 바닥에 떨어진다."
+},
+{
+"op": "opacity",
+"target": "watcher",
+"value": 0,
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "",
+"text": "손끝이 저리다. 코일의 빛이 꺼질수록 내 몸도 가벼워진다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "…그렇구나. 나도 이 신호였어."
+},
+{
+"op": "sw",
+"name": "core_decided",
+"value": true
+},
+{
+"op": "sw",
+"name": "ending_shutdown",
+"value": true
+},
+{
+"op": "objective",
+"id": "c7_console"
+},
+{
+"op": "fade_out",
+"frames": 120
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+[
+{
+"op": "var",
+"name": "dev",
+"value": 1,
+"set": "+"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "text",
+"who": "무전 · 11초 뒤의 나",
+"face": "radio",
+"text": "…지지직… 레버를… 내렸… 아니야… 기록이… 없…",
+"style": "normal"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "예고가 끊겼어. 지금부터는 기록에 없는 11초야."
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "기록 세 개와 원본 드라이브를 전송 단말에 꽂는다."
+},
+{
+"op": "se",
+"name": "beep",
+"vol": 1.0
+},
+{
+"op": "pic",
+"id": "cg",
+"img": "pictures/cg_transmit",
+"fade": 40,
+"center": true,
+"wait": true,
+"opacity": 255
+},
+{
+"op": "wait",
+"frames": 60
+},
+{
+"op": "se",
+"name": "radio",
+"vol": 1.0
+},
+{
+"op": "text",
+"who": "외부 수신기",
+"text": "수신 확인. 기록을 보존합니다.",
+"face": "terminal"
+},
+{
+"op": "pic_hide",
+"id": "cg",
+"fade": 30,
+"wait": true
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "…처음으로, 내가 말한 뒤에 대답이 왔어."
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "",
+"text": "차단 레버를 내린다."
+},
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "flash",
+"color": [
+255,
+255,
+255
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "ambient",
+"color": [
+60,
+50,
+60
+],
+"frames": 60
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"turn_down"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "opacity",
+"target": "watcher",
+"value": 0,
+"frames": 90
+},
+{
+"op": "sw",
+"name": "core_decided",
+"value": true
+},
+{
+"op": "sw",
+"name": "ending_witness",
+"value": true
+},
+{
+"op": "objective",
+"id": "c7_console"
+},
+{
+"op": "fade_out",
+"frames": 120
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+[]
+],
+"cancel": 3,
+"prompt": "신호를 어떻게 처리할까."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "외부 전송에 필요한 기록이 모자라다. 증거 전송은 선택할 수 없다."
+},
+{
+"op": "choice",
+"options": [
+"출구에 전력 우회 공급",
+"핵심 회로 차단",
+"아직 정하지 않는다"
+],
+"branches": [
+[
+{
+"op": "var",
+"name": "dev",
+"value": 1,
+"set": "+"
+},
+{
+"op": "se",
+"name": "static_heavy",
+"vol": 0.7
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "text",
+"who": "무전 · 11초 뒤의 나",
+"face": "radio",
+"text": "…지지직… 레버를… 내렸… 아니야… 기록이… 없…",
+"style": "normal"
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "예고가 끊겼어. 지금부터는 기록에 없는 11초야."
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "출구 회로로 전력을 우회한다. 핵심 코일은 그대로 돈다."
+},
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "door_unlock",
+"vol": 1.0
+},
+{
+"op": "shake",
+"power": 2,
+"frames": 30,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_sad",
+"text": "…나가자. 내가 누구든, 여기서는 확인할 수 없어."
+},
+{
+"op": "sw",
+"name": "core_decided",
+"value": true
+},
+{
+"op": "objective",
+"id": "c7_console"
+},
+{
+"op": "sw",
+"name": "run_escape",
+"value": true
+},
+{
+"op": "se",
+"name": "alarm",
+"vol": 1.0
+},
+{
+"op": "ambient",
+"color": [
+90,
+30,
+34
+],
+"frames": 40
+},
+{
+"op": "shake",
+"power": 4,
+"frames": 40,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 30,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "text",
+"who": "",
+"text": "코일이 비명처럼 울린다. 우회된 전력이 격납 캡슐의 잠금까지 풀어 버렸다."
+},
+{
+"op": "se",
+"name": "metal",
+"vol": 1.0
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "se",
+"name": "mstep2",
+"vol": 0.9
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "run_a",
+"frames": 50
+},
+{
+"op": "sw",
+"name": "final_run_show",
+"value": true
+},
+{
+"op": "wait",
+"frames": 30
+},
+{
+"op": "se",
+"name": "signal_lock",
+"vol": 1.0
+},
+{
+"op": "glitch",
+"frames": 20,
+"power": 1.2,
+"wait": false
+},
+{
+"op": "text",
+"who": "",
+"text": "코일 옆에 서 있던 그것이 고개를 든다. 잡음이 붉게 끓어오른다. 캡슐 하나가 안에서 열린다."
+},
+{
+"op": "camera",
+"x": null,
+"y": null,
+"target": "player",
+"frames": 30
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_shocked",
+"text": "…뛰어!"
+},
+{
+"op": "sw",
+"name": "final_run",
+"value": true
+},
+{
+"op": "checkpoint"
+},
+{
+"op": "letterbox",
+"on": false,
+"wait": true
+}
+],
+[
+{
+"op": "if",
+"cond": {
+"var": [
+"dev",
+">=",
+1
+]
+},
+"then": [
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_determined",
+"text": "예고는 레버를 내린다고 했지. …예고 때문이 아니야. 내가 정해서 내리는 거야."
+}
+],
+"else": [
+{
+"op": "text",
+"who": "",
+"text": "11초 전에 들은 그대로, 레버에 손을 얹는다."
+}
+]
+},
+{
+"op": "letterbox",
+"on": true,
+"wait": true
+},
+{
+"op": "text",
+"who": "",
+"text": "차단 레버를 내린다."
+},
+{
+"op": "se",
+"name": "switch",
+"vol": 1.0
+},
+{
+"op": "se",
+"name": "generator",
+"vol": 0.4
+},
+{
+"op": "ambient",
+"color": [
+60,
+50,
+60
+],
+"frames": 60
+},
+{
+"op": "flash",
+"color": [
+255,
+255,
+255
+],
+"frames": 40,
+"wait": false
+},
+{
+"op": "glitch",
+"frames": 40,
+"power": 1.0,
+"wait": false
+},
+{
+"op": "wait",
+"frames": 40
+},
+{
+"op": "text",
+"who": "",
+"text": "코일의 빛이 하나씩 꺼진다. 반복되던 잡음이 멎는다."
+},
+{
+"op": "move",
+"target": "watcher",
+"route": [
+"turn_down"
+],
+"wait": true,
+"repeat": false,
+"skip": true
+},
+{
+"op": "text",
+"who": "",
+"text": "그것이 천천히 무릎을 꿇는다. 이름표가 바닥에 떨어진다."
+},
+{
+"op": "opacity",
+"target": "watcher",
+"value": 0,
+"frames": 120
+},
+{
+"op": "wait",
+"frames": 20
+},
+{
+"op": "text",
+"who": "",
+"text": "손끝이 저리다. 코일의 빛이 꺼질수록 내 몸도 가벼워진다."
+},
+{
+"op": "text",
+"who": "정비 기사",
+"face": "hero_closed",
+"text": "…그렇구나. 나도 이 신호였어."
+},
+{
+"op": "sw",
+"name": "core_decided",
+"value": true
+},
+{
+"op": "sw",
+"name": "ending_shutdown",
+"value": true
+},
+{
+"op": "objective",
+"id": "c7_console"
+},
+{
+"op": "fade_out",
+"frames": 120
+},
+{
+"op": "transfer",
+"map": "surface",
+"x": 7,
+"y": 5,
+"fade": "none",
+"se": null,
+"dir": "down"
+}
+],
+[]
+],
+"cancel": 2,
+"prompt": "신호를 어떻게 처리할까."
+}
+]
+}
+]
+}
+]
+}
+],
+"lights": [
+{
+"x": 8,
+"y": 18,
+"r": 90,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.2
+},
+{
+"x": 5,
+"y": 16,
+"r": 50,
+"color": [
+90,
+200,
+170
+],
+"flicker": 0.0
+},
+{
+"x": 22,
+"y": 18,
+"r": 90,
+"color": [
+200,
+70,
+50
+],
+"flicker": 0.3
+},
+{
+"x": 14,
+"y": 9,
+"r": 120,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.1
+},
+{
+"x": 9,
+"y": 5,
+"r": 90,
+"color": [
+90,
+180,
+200
+],
+"flicker": 0.15
+},
+{
+"x": 19,
+"y": 5,
+"r": 90,
+"color": [
+90,
+180,
+200
+],
+"flicker": 0.15
+},
+{
+"x": 5,
+"y": 9,
+"r": 70,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.3
+},
+{
+"x": 24,
+"y": 9,
+"r": 70,
+"color": [
+200,
+60,
+50
+],
+"flicker": 0.3
+}
+],
+"regions": [
+{
+"name": "핵심 전실",
+"rect": [
+3,
+15,
+10,
+8
+]
+},
+{
+"name": "신호 핵심",
+"rect": [
+3,
+3,
+24,
+9
+]
+},
+{
+"name": "비상 출구",
+"rect": [
+17,
+15,
+10,
+8
+]
+}
+],
+"block": [
+[
+13,
+6
+],
+[
+14,
+6
+],
+[
+15,
+6
+],
+[
+13,
+7
+],
+[
+15,
+7
+]
+],
+"ambient": [
+36,
+32,
+42
+],
+"bgm": "core",
+"bgs": "tone_final",
+"bgs_vol": 1.0,
+"card": [
+"최종 구역",
+"신호 핵심"
+]
+}

@@ -1,0 +1,104 @@
+{
+ "flashlight": {
+  "name": "손전등",
+  "icon": "flashlight",
+  "type": "key",
+  "desc": "정비용 손전등. F 키로 켜고 끈다. 빛은 길을 보여 주지만, 다른 것에게 나를 보여 주기도 한다.",
+  "max_stack": 1
+ },
+ "radio": {
+  "name": "무전기",
+  "icon": "radio",
+  "type": "key",
+  "desc": "로비 바닥에 떨어져 있던 내 무전기. 호출 번호 07. 11초 뒤의 내 목소리를 먼저 받는다(선행 신호). 그것이 가까워지면 잡음이 커지고, 위험이 닥치기 전에 미리 경고한다.",
+  "max_stack": 1
+ },
+ "security_key": {
+  "name": "정비 출입 열쇠",
+  "icon": "key",
+  "type": "key",
+  "desc": "보안실 데스크에서 회수한 기계식 열쇠. 승강기실 정비 출입문과 발전기실 제어함에 쓴다.",
+  "max_stack": 1
+ },
+ "fuse": {
+  "name": "예비 산업용 퓨즈",
+  "icon": "fuse",
+  "type": "quest",
+  "desc": "중앙 창고의 예비 퓨즈. 발전기 제어함에 연료와 함께 투입해 비상 회로를 복구한다.",
+  "max_stack": 1
+ },
+ "fuel_can": {
+  "name": "밀봉 연료통",
+  "icon": "fuel",
+  "type": "quest",
+  "desc": "중앙 창고의 밀봉 연료통. 발전 구역의 연료는 오염되어 쓸 수 없다.",
+  "max_stack": 1
+ },
+ "battery": {
+  "name": "손전등 배터리",
+  "icon": "battery",
+  "type": "use",
+  "use": "battery",
+  "max_stack": 5,
+  "desc": "손전등을 가득 충전하는 교체 배터리."
+ },
+ "trap": {
+  "name": "잔향 덫",
+  "icon": "trap",
+  "type": "use",
+  "use": "trap",
+  "max_stack": 5,
+  "desc": "무전기 부품과 콘덴서로 만든 덫. 스피커 옆에 «07»이라고 적혀 있다 — 내 필체다. G 키(또는 여기서 사용)로 발밑에 설치한다. 녹음된 목소리로 주변의 그것을 끌어들이고, 밟거나 바로 옆을 지나면 방전해 멈춰 세운다. 그 뒤로도 한동안 멍하니 서 있어서, 모두 합쳐 11초쯤 나를 쫓지 못한다."
+ },
+ "valve_handle": {
+  "name": "밸브 핸들",
+  "icon": "wheel",
+  "type": "quest",
+  "max_stack": 2,
+  "desc": "B-2 수문 제어반의 레버 손잡이. 침수 때 밸브실로 옮겨 두었다고 한다."
+ },
+ "toolbox": {
+  "name": "정비 공구함",
+  "icon": "tools",
+  "type": "key",
+  "desc": "그을음 묻은 절연 드라이버와 기본 공구. 내 이름이 손잡이에 새겨져 있다. 언제 여기 두었는지 기억나지 않는다.",
+  "max_stack": 1
+ },
+ "archive_drive": {
+  "name": "검증 기록 드라이브",
+  "icon": "drive",
+  "type": "quest",
+  "desc": "연구동 자료실의 원본 시각 기록. 외부 증언 전송에 필요하다.",
+  "max_stack": 1
+ },
+ "medical_card": {
+  "name": "의료동 출입 카드",
+  "icon": "card",
+  "type": "key",
+  "desc": "원본 기록 장치 인계함에 동봉되어 있던 의료동 출입 카드.",
+  "max_stack": 1
+ },
+ "relay_coil": {
+  "name": "승강기 릴레이 코일",
+  "icon": "coil",
+  "type": "quest",
+  "desc": "의료동에 분리 보관된 승강기 릴레이. 중앙 승강기실 회로 패널에 설치한다.",
+  "max_stack": 1
+ },
+ "core_key": {
+  "name": "핵심 제어 열쇠",
+  "icon": "key",
+  "type": "key",
+  "desc": "B-3 핵심 전실의 기계식 접근권.",
+  "max_stack": 1
+ },
+ "admin_code": {
+  "name": "금고 번호 메모",
+  "icon": "document",
+  "type": "doc",
+  "use": "read",
+  "doc": "admin_code",
+  "desc": "관리실 달력 뒤에 붙어 있던 쪽지.",
+  "max_stack": 1
+ }
+}

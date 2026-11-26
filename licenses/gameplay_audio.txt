@@ -1,0 +1,5 @@
+LAST SIGNAL gameplay PCM sounds and original procedural score
+Original local synthesis/composition by tools/create_gameplay_audio.py; no external recording, sample, paid API, voice model, or download.
+Six32-second stereo facility loops,48/40/32-second exploration/search/chase music,20floor-contact variants and3receiver cues are generated with --polish-only.
+All assets/audio/cinematic/gameplay_*.wav may be used, modified and distributed with LAST SIGNAL.
+Voices: re-synthesized in v2.5 with Microsoft Edge neural TTS (edge-tts); see VOICE-NOTICE_v25.md.
